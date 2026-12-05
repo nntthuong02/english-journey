@@ -1,0 +1,52 @@
+.track {
+  width: 100%;
+  max-width: 280px;
+  height: 22px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-primary);
+  background-color: var(--color-surface);
+  padding: 2px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  min-width: 0;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-success);
+  transition: width 220ms ease;
+}
+
+.dots {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.dot {
+  height: 14px;
+  border-radius: var(--radius-pill);
+  transition:
+    width 180ms ease,
+    background-color 180ms ease;
+}
+
+.dotTodo {
+  width: 14px;
+  background-color: var(--color-surface);
+  border: 2px solid rgba(47, 128, 237, 0.35);
+}
+
+.dotDone {
+  width: 14px;
+  background-color: var(--color-success);
+}
+
+.dotCurrent {
+  width: 28px;
+  background-color: var(--color-accent);
+}

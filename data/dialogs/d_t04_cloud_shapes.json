@@ -1,0 +1,52 @@
+{
+    "id":  "d_t04_cloud_shapes",
+    "topic":  "t04",
+    "title":  "Cloud Shapes Outside",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t04_cloud_shapes.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t04_cloud_shapes_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Đám mây kia trông giống hình trái tim.",
+                      "en":  "That cloud looks like a heart.",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t04_cloud_shapes_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Mình thấy rồi! Đám này trông giống hình bầu dục.",
+                      "en":  "I see it! This one looks like an oval.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t04_cloud_shapes_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Chúng mình tìm thêm một hình nữa nhé.",
+                      "en":  "Let\u0027s look for another shape.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "I see it! This one looks like an oval.",
+                                       "My book is in my bag.",
+                                       "I want a cookie."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

@@ -1,0 +1,187 @@
+.node {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  width: 196px;
+  padding: var(--space-4);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: center;
+  border-radius: var(--radius-card);
+  transition: transform 150ms ease;
+}
+
+.node:hover:not(:disabled) {
+  transform: translateY(-3px);
+}
+
+.node:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.node:disabled {
+  cursor: not-allowed;
+}
+
+.visualWrap {
+  position: relative;
+  width: 176px;
+  height: 142px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.islandRing {
+  width: 168px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+}
+
+.current .islandRing {
+  border-color: var(--color-accent);
+  background-color: rgba(255, 176, 32, 0.14);
+}
+
+.open .islandRing {
+  border-color: rgba(255, 255, 255, 0.65);
+}
+
+.islandArt {
+  width: 154px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.islandArt > div {
+  min-height: 100%;
+  padding: var(--space-4) var(--space-8);
+  gap: var(--space-4);
+}
+
+.islandSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.locked .islandArt {
+  opacity: 0.52;
+  filter: grayscale(0.2);
+}
+
+.starBadge {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.countBadge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 var(--space-8);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-error);
+  color: var(--color-surface);
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 34px;
+  font-weight: 700;
+  box-shadow: var(--shadow-card);
+}
+
+.lockBadge {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.labelPill {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: -10px;
+  padding: 5px 10px;
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.titleEn {
+  font-family: var(--font-title);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.titleVi {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 400;
+  color: var(--color-text-muted);
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 767px) {
+  .node {
+    width: 164px;
+  }
+
+  .visualWrap {
+    width: 132px;
+    height: 114px;
+  }
+
+  .islandRing {
+    width: 128px;
+    height: 112px;
+  }
+
+  .islandArt {
+    width: 114px;
+    height: 110px;
+  }
+
+  .starBadge,
+  .lockBadge {
+    width: 36px;
+    height: 36px;
+  }
+
+  .titleEn {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .titleVi {
+    font-size: 13px;
+    line-height: 17px;
+  }
+}

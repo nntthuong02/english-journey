@@ -1,0 +1,52 @@
+{
+    "id":  "d_t06_say_again",
+    "topic":  "t06",
+    "title":  "Please Say It Again",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t06_say_again.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t06_say_again_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Lily, bạn nói lại được không?",
+                      "en":  "Lily, can you say that again?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t06_say_again_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Được. Bạn hãy vẽ một ngôi sao lớn.",
+                      "en":  "Yes. Please draw a big star.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t06_say_again_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Giờ mình hiểu rồi. Cảm ơn bạn!",
+                      "en":  "Now I understand. Thank you!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Yes. Please draw a big star.",
+                                       "I have two cats.",
+                                       "The cake is yummy."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

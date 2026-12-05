@@ -1,0 +1,12 @@
+Children's flashcard illustration for 6-year-olds. Glossy flat vector style, soft rounded shapes, thick smooth dark-navy outlines (#1F2A44), bright friendly colors, one soft highlight and gentle inner shading, front or 3/4 view, readable at small size. Show only the named object or scene exactly as it looks in real life: no flowers, leaves, tropical decorations, faces on objects or other extras. Original design, no text, no letters, no numbers.
+
+Square 1:1 sprite sheet, 3 columns x 3 rows (9 equal cells), pure solid flat white background (#FFFFFF) everywhere. NO grid lines, NO borders, NO dividers, NO ground shadows spilling outside cells, NO text, NO letters, NO numbers anywhere in the image. Center each object inside its own cell with at least 12% pure white empty margin on all four sides of every cell. Row-major order (left to right, top to bottom):
+1. pen: a single classic click ballpoint pen with a glossy blue barrel and silver clip, angled 3/4 view, no text.
+2. pencil: a long classic wooden yellow hexagonal pencil with a pink eraser tip, silver ferrule, and sharpened wood/graphite point, angled 3/4 view, no text.
+3. ruler: a straight flat yellow school ruler angled slightly, with short clean measurement tick marks along one edge ONLY — strictly NO numbers and NO letters.
+4. eraser: a classic rectangular pink-and-blue two-tone rubber pencil eraser block, 3/4 view, clean blank surface, no text.
+5. book: a single thick closed hardcover red/blue school textbook in 3/4 view with crisp white pages visible and a plain clean cover, no text or letters.
+6. notebook: a spiral-bound green school notebook with clearly visible metal wire spiral rings along the left spine and rounded corners, clean plain cover, no text.
+7. bag: a simple handheld cloth tote bag with two loop handles at the top (distinct from a backpack, no shoulder straps), bright warm orange-yellow color.
+8. school_bag: a cute rounded kid's backpack with two padded shoulder straps, a front zipper pocket, and a small top carry handle (clearly a backpack, distinct from a tote bag), bright teal-blue and yellow accents.
+9. crayon: a single chubby bright red wax crayon with a blunt conical wax tip and plain colored paper band stripes (no letters or words), angled 3/4 view.

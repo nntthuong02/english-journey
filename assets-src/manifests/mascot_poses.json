@@ -1,0 +1,17 @@
+{
+    "size":  512,
+    "out":  "public/img/mascot",
+    "grid":  [
+                 2,
+                 2
+             ],
+    "pad":  0.06,
+    "items":  [
+                  "cheer",
+                  "hint",
+                  "sad_soft",
+                  "sleep"
+              ],
+    "mode":  "alpha",
+    "format":  "png"
+}

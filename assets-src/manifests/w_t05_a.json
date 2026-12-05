@@ -1,0 +1,19 @@
+{
+  "grid": [3, 3],
+  "mode": "flat",
+  "size": 320,
+  "pad": 0.08,
+  "format": "webp",
+  "out": "public/img/words",
+  "items": [
+    "pen",
+    "pencil",
+    "ruler",
+    "eraser",
+    "book",
+    "notebook",
+    "bag",
+    "school_bag",
+    "crayon"
+  ]
+}

@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+dev-dist/
+*.tsbuildinfo
+
+# Test & coverage
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Local & queue runs
+runs/
+*.local
+.env
+.env.*
+!.env.example
+
+# Logs & OS
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Anh nguon nang, anh chup, thu vien tam, file co thong tin ca nhan
+assets-src/.vendor/
+assets-src/sheets/
+assets-src/preview/
+reviews/screens/
+reviews/DS00-TRY-report.md
+.claude/

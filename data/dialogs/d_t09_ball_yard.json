@@ -1,0 +1,52 @@
+{
+    "id":  "d_t09_ball_yard",
+    "topic":  "t09",
+    "title":  "The Ball in the Yard",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t09_ball_yard.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t09_ball_yard_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Bạn có muốn chơi bóng cùng mình không?",
+                      "en":  "Do you want to play with my ball?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t09_ball_yard_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Có! Bạn ném cho mình nhé.",
+                      "en":  "Yes! Please throw it to me.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t09_ball_yard_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Bóng tới đây!",
+                      "en":  "Here it comes!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "I am in the kitchen.",
+                                       "The cat is black.",
+                                       "Yes! Please throw it to me."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

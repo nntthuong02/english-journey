@@ -1,0 +1,172 @@
+{
+    "id":  "st_t12_pancake_day",
+    "topic":  "t12",
+    "title":  "Pancake Day",
+    "knownWordRatio":  0.905,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t12_pancake_day/1.webp",
+                      "imagePrompt":  "A pancake with a small spoonful of honey sits on a breakfast table, with no text.",
+                      "text":  "Breakfast! A pancake and honey.",
+                      "words":  [
+                                    "a",
+                                    "and",
+                                    "breakfast",
+                                    "honey",
+                                    "pancake"
+                                ],
+                      "audio":  "audio/stories/st_t12_pancake_day_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t12_pancake_day/2.webp",
+                      "imagePrompt":  "A father cooks a pancake while a child helps safely at the table, with no text.",
+                      "text":  "Dad can cook. I can help.",
+                      "words":  [
+                                    "can",
+                                    "cook",
+                                    "dad",
+                                    "help",
+                                    "i"
+                                ],
+                      "audio":  "audio/stories/st_t12_pancake_day_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t12_pancake_day/3.webp",
+                      "imagePrompt":  "The child offers a pancake on a plate to Mom, with no text.",
+                      "text":  "A pancake for Mom, please.",
+                      "words":  [
+                                    "a",
+                                    "mom",
+                                    "pancake",
+                                    "please"
+                                ],
+                      "audio":  "audio/stories/st_t12_pancake_day_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t12_pancake_day/4.webp",
+                      "imagePrompt":  "Mom and Dad smile while sharing pancakes at the family table, with no text.",
+                      "text":  "Yummy! Mom and Dad smile.",
+                      "words":  [
+                                    "and",
+                                    "dad",
+                                    "mom",
+                                    "yummy"
+                                ],
+                      "audio":  "audio/stories/st_t12_pancake_day_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What food does Dad cook?",
+                     "qVi":  "Bố nấu món gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "a pancake",
+                                     "pizza",
+                                     "soup"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Who helps Dad cook?",
+                     "qVi":  "Ai giúp bố nấu ăn?",
+                     "type":  "who",
+                     "options":  [
+                                     "the child",
+                                     "the vet",
+                                     "the teacher"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "What goes on the pancake?",
+                     "qVi":  "Có gì trên bánh kếp?",
+                     "type":  "what",
+                     "options":  [
+                                     "cheese",
+                                     "honey",
+                                     "rice"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Pancakes",
+                                   "image":  "img/stories/st_t12_pancake_day/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "Mom, Dad, child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the kitchen"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "cook and share"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Dad can ___.",
+                                  "A pancake for ___.",
+                                  "The pancake tastes ___."
+                              ],
+                   "level2":  [
+                                  "breakfast",
+                                  "pancake",
+                                  "mom",
+                                  "yummy"
+                              ]
+               }
+}

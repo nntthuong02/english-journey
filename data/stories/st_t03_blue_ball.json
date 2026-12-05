@@ -1,0 +1,175 @@
+{
+    "id":  "st_t03_blue_ball",
+    "topic":  "t03",
+    "title":  "The Blue Ball",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t03_blue_ball/1.webp",
+                      "imagePrompt":  "A bright blue ball rests on green grass beside a child, with no text.",
+                      "text":  "Look! A blue ball!",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "blue",
+                                    "look"
+                                ],
+                      "audio":  "audio/stories/st_t03_blue_ball_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t03_blue_ball/2.webp",
+                      "imagePrompt":  "A girl throws the blue ball gently across a grassy yard, with no text.",
+                      "text":  "A girl can throw the ball.",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "can",
+                                    "girl",
+                                    "the",
+                                    "throw"
+                                ],
+                      "audio":  "audio/stories/st_t03_blue_ball_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t03_blue_ball/3.webp",
+                      "imagePrompt":  "A boy catches the same blue ball with both hands, with no text.",
+                      "text":  "A boy can catch the ball.",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "boy",
+                                    "can",
+                                    "catch",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t03_blue_ball_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t03_blue_ball/4.webp",
+                      "imagePrompt":  "The girl and boy hold the blue ball together and smile, with no text.",
+                      "text":  "The blue ball and two friends!",
+                      "words":  [
+                                    "and",
+                                    "ball",
+                                    "blue",
+                                    "the",
+                                    "two"
+                                ],
+                      "audio":  "audio/stories/st_t03_blue_ball_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What color is the ball?",
+                     "qVi":  "Quả bóng màu gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "blue",
+                                     "red",
+                                     "yellow"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Who throws the ball?",
+                     "qVi":  "Ai ném quả bóng?",
+                     "type":  "who",
+                     "options":  [
+                                     "a dog",
+                                     "a girl",
+                                     "a teacher"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What does the boy do?",
+                     "qVi":  "Cậu bé làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "draws a ball",
+                                     "hides the ball",
+                                     "catches the ball"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Blue ball",
+                                   "image":  "img/stories/st_t03_blue_ball/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a girl and a boy"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the yard"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "throw and catch"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The ball is ___.",
+                                  "The girl can ___.",
+                                  "The boy can ___."
+                              ],
+                   "level2":  [
+                                  "blue",
+                                  "throw",
+                                  "catch",
+                                  "friend"
+                              ]
+               }
+}

@@ -1,0 +1,52 @@
+{
+    "id":  "d_t07_touch_head",
+    "topic":  "t07",
+    "title":  "A Body Game in Class",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t07_touch_head.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t07_touch_head_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Ben, bạn chạm vào đầu mình đi!",
+                      "en":  "Touch your head, Ben!",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t07_touch_head_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Đầu mình đây!",
+                      "en":  "Here is my head!",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t07_touch_head_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Giờ hãy chạm vào đầu gối nhé.",
+                      "en":  "Now touch your knees.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "The book is red.",
+                                       "I want juice.",
+                                       "Here is my head!"
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

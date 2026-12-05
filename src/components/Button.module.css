@@ -1,0 +1,136 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-12);
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+  font-weight: var(--weight-ui);
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    background-color 120ms ease,
+    border-color 120ms ease,
+    opacity 120ms ease;
+}
+
+.kid {
+  min-height: var(--touch-min);
+  min-width: var(--touch-min);
+  padding: var(--space-12) var(--space-24);
+  max-width: 320px;
+}
+
+.compact {
+  min-height: var(--touch-min-mobile);
+  min-width: var(--touch-min-mobile);
+  padding: var(--space-8) var(--space-16);
+}
+
+.iconOnly {
+  padding: var(--space-12);
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+}
+
+.compact.iconOnly {
+  padding: var(--space-8);
+  min-width: var(--touch-min-mobile);
+  min-height: var(--touch-min-mobile);
+}
+
+.primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-surface);
+  box-shadow: 0 4px 0 var(--color-primary-pressed);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: #2573db;
+  transform: translateY(-1px);
+}
+
+.primary:active:not(:disabled),
+.primary.pressed:not(:disabled) {
+  background-color: var(--color-primary-pressed);
+  border-color: var(--color-primary-pressed);
+  transform: translateY(2px);
+  box-shadow: var(--shadow-card-pressed);
+}
+
+.secondary {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  color: var(--color-text);
+  box-shadow: var(--shadow-card);
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: #f0f6ff;
+  transform: translateY(-1px);
+}
+
+.secondary:active:not(:disabled),
+.secondary.pressed:not(:disabled) {
+  background-color: #e3efff;
+  transform: translateY(2px);
+  box-shadow: var(--shadow-card-pressed);
+}
+
+.icon {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-surface);
+  box-shadow: 0 4px 0 var(--color-primary-pressed);
+}
+
+.icon:hover:not(:disabled) {
+  background-color: #2573db;
+  transform: translateY(-1px);
+}
+
+.icon:active:not(:disabled),
+.icon.pressed:not(:disabled) {
+  background-color: var(--color-primary-pressed);
+  border-color: var(--color-primary-pressed);
+  transform: translateY(2px);
+  box-shadow: var(--shadow-card-pressed);
+}
+
+.button:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.iconImg {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.label {
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .kid {
+    min-height: var(--touch-min-mobile);
+    min-width: var(--touch-min-mobile);
+    padding: var(--space-8) var(--space-24);
+  }
+
+  .iconOnly {
+    min-height: var(--touch-min-mobile);
+    min-width: var(--touch-min-mobile);
+  }
+}

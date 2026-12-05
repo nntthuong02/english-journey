@@ -1,0 +1,52 @@
+{
+    "id":  "d_t02_ducks_pond",
+    "topic":  "t02",
+    "title":  "Ducks at the Pond",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t02_ducks_pond.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t02_ducks_pond_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Bạn nhìn thấy bao nhiêu con vịt?",
+                      "en":  "How many ducks can you see?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t02_ducks_pond_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Mình thấy bốn con vịt.",
+                      "en":  "I can see four ducks.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t02_ducks_pond_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Một con vịt đang bơi đi kìa!",
+                      "en":  "One duck is swimming away!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "It is my school bag.",
+                                       "I am wearing socks.",
+                                       "I can see four ducks."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

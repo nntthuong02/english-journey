@@ -1,0 +1,199 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 520px,
+      #0ea6d2 780px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-16) var(--margin-desktop);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  min-height: 620px;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-floating);
+  padding: var(--space-24) var(--space-48);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-24);
+}
+
+.headingGroup {
+  text-align: center;
+}
+
+.headingXl {
+  margin: 0 0 var(--space-4);
+  font-family: var(--font-title);
+  font-size: 44px;
+  line-height: 52px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.rewardsGrid {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: var(--space-24);
+}
+
+.rewardCard {
+  flex: 1 1 340px;
+  max-width: 400px;
+  min-height: 340px;
+  padding: var(--space-24);
+  border-radius: var(--radius-flashcard);
+  border: 3px solid var(--color-accent);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--space-16);
+}
+
+.artworkWrap {
+  width: 176px;
+  height: 176px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.starImg,
+.stickerSvg {
+  width: 168px;
+  height: 168px;
+  object-fit: contain;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.cardNote {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--color-text-muted);
+}
+
+.ctaRow {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--space-8);
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-16) var(--margin-tablet);
+  }
+
+  .cardShell {
+    padding: var(--space-24) var(--space-32);
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-24);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .container {
+    gap: var(--space-16);
+  }
+
+  .cardShell {
+    min-height: auto;
+    padding: var(--space-24) var(--space-16);
+    border-radius: var(--radius-card);
+    gap: var(--space-16);
+  }
+
+  .headingXl {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .rewardsGrid {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-16);
+  }
+
+  .rewardCard {
+    width: 100%;
+    flex: none;
+    min-height: 220px;
+    padding: var(--space-16);
+  }
+
+  .artworkWrap {
+    width: 112px;
+    height: 112px;
+  }
+
+  .starImg,
+  .stickerSvg {
+    width: 104px;
+    height: 104px;
+  }
+
+  .cardTitle {
+    font-size: 24px;
+    line-height: 30px;
+  }
+}

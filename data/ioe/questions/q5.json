@@ -1,0 +1,1082 @@
+[
+    {
+        "id":  "q5_0001",
+        "type":  "Q5",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "your / What / name / is / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "What your name is?",
+                        "What is your name?",
+                        "Is what your name?",
+                        "Your name what is?"
+                    ],
+        "answer":  1,
+        "explainVi":  "Câu hỏi tên có trật tự What is your name?"
+    },
+    {
+        "id":  "q5_0002",
+        "type":  "Q5",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "am / I / Lily / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Am I Lily.",
+                        "Lily I am.",
+                        "I am Lily.",
+                        "I Lily am."
+                    ],
+        "answer":  2,
+        "explainVi":  "Câu kể bắt đầu bằng chủ ngữ I rồi đến am."
+    },
+    {
+        "id":  "q5_0003",
+        "type":  "Q5",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "you / How / are / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "How you are?",
+                        "How are you?",
+                        "Are how you?",
+                        "You are how?"
+                    ],
+        "answer":  1,
+        "explainVi":  "Câu hỏi thăm dùng How are you?"
+    },
+    {
+        "id":  "q5_0004",
+        "type":  "Q5",
+        "topic":  "t02",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "old / are / How / you / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "How old are you?",
+                        "How are old you?",
+                        "Old how are you?",
+                        "Are you how old?"
+                    ],
+        "answer":  0,
+        "explainVi":  "How old đứng đầu câu hỏi tuổi."
+    },
+    {
+        "id":  "q5_0005",
+        "type":  "Q5",
+        "topic":  "t02",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "many / are / there / How / cats / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "How cats many are there?",
+                        "There are how many cats?",
+                        "How many cats are there?",
+                        "How are many cats there?"
+                    ],
+        "answer":  2,
+        "explainVi":  "How many đứng ngay trước danh từ đếm được cats."
+    },
+    {
+        "id":  "q5_0006",
+        "type":  "Q5",
+        "topic":  "t03",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "is / What / it / color / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "What is color it?",
+                        "What color is it?",
+                        "Color what is it?",
+                        "What it is color?"
+                    ],
+        "answer":  1,
+        "explainVi":  "Hỏi màu sắc dùng What color is it?"
+    },
+    {
+        "id":  "q5_0007",
+        "type":  "Q5",
+        "topic":  "t04",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "a / It / circle / is / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "It a circle is.",
+                        "A circle it is.",
+                        "It is a circle.",
+                        "Circle is it a."
+                    ],
+        "answer":  2,
+        "explainVi":  "Câu kể dùng It is a trước danh từ số ít."
+    },
+    {
+        "id":  "q5_0008",
+        "type":  "Q5",
+        "topic":  "t05",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "this / What / is / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This is what?",
+                        "Is this what?",
+                        "What this is?",
+                        "What is this?"
+                    ],
+        "answer":  3,
+        "explainVi":  "What is this? hỏi về vật ở gần."
+    },
+    {
+        "id":  "q5_0009",
+        "type":  "Q5",
+        "topic":  "t05",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "is / my / This / ruler / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This my ruler is.",
+                        "This is my ruler.",
+                        "My this is ruler.",
+                        "Is this my ruler."
+                    ],
+        "answer":  1,
+        "explainVi":  "This is my ruler là câu giới thiệu đồ vật."
+    },
+    {
+        "id":  "q5_0010",
+        "type":  "Q5",
+        "topic":  "t06",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "book / Open / your / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Open your book.",
+                        "Your open book.",
+                        "Book open your.",
+                        "Open book your."
+                    ],
+        "answer":  0,
+        "explainVi":  "Câu mệnh lệnh bắt đầu bằng động từ Open."
+    },
+    {
+        "id":  "q5_0011",
+        "type":  "Q5",
+        "topic":  "t06",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "please / down / Sit / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Down sit please.",
+                        "Please down sit.",
+                        "Sit down, please.",
+                        "Sit please down."
+                    ],
+        "answer":  2,
+        "explainVi":  "Sit down là cụm mệnh lệnh; please ở cuối."
+    },
+    {
+        "id":  "q5_0012",
+        "type":  "Q5",
+        "topic":  "t07",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "my / This / nose / is / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This my nose is.",
+                        "This is my nose.",
+                        "My nose is this?",
+                        "Is my this nose."
+                    ],
+        "answer":  1,
+        "explainVi":  "This is my nose giới thiệu bộ phận cơ thể."
+    },
+    {
+        "id":  "q5_0013",
+        "type":  "Q5",
+        "topic":  "t08",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "my / is / She / sister / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "She my sister is.",
+                        "My is she sister.",
+                        "She is my sister.",
+                        "Is she my sister."
+                    ],
+        "answer":  2,
+        "explainVi":  "She đi với is, rồi đến my sister."
+    },
+    {
+        "id":  "q5_0014",
+        "type":  "Q5",
+        "topic":  "t09",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "a / have / I / kite / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I have a kite.",
+                        "I a kite have.",
+                        "Have I a kite.",
+                        "A kite I have."
+                    ],
+        "answer":  0,
+        "explainVi":  "Câu kể dùng I have a kite."
+    },
+    {
+        "id":  "q5_0015",
+        "type":  "Q5",
+        "topic":  "t10",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "a / has / The / dog / tail / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The dog a tail has.",
+                        "The dog has a tail.",
+                        "Has the dog a tail.",
+                        "A tail dog has the."
+                    ],
+        "answer":  1,
+        "explainVi":  "Chủ ngữ The dog đi với has."
+    },
+    {
+        "id":  "q5_0016",
+        "type":  "Q5",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "can / tiger / run / A / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A tiger can run.",
+                        "A can tiger run.",
+                        "Tiger a can run.",
+                        "Can a tiger run."
+                    ],
+        "answer":  0,
+        "explainVi":  "Can đứng trước động từ nguyên mẫu run."
+    },
+    {
+        "id":  "q5_0017",
+        "type":  "Q5",
+        "topic":  "t12",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "some / want / I / rice / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Some rice I want?",
+                        "I some want rice.",
+                        "I want some rice.",
+                        "Want I rice some."
+                    ],
+        "answer":  2,
+        "explainVi":  "I want some rice là trật tự câu kể."
+    },
+    {
+        "id":  "q5_0018",
+        "type":  "Q5",
+        "topic":  "t13",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "an / is / This / onion / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This is an onion.",
+                        "This an onion is.",
+                        "This is a onion.",
+                        "An onion this is."
+                    ],
+        "answer":  0,
+        "explainVi":  "Onion bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+        "id":  "q5_0019",
+        "type":  "Q5",
+        "topic":  "t14",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "wearing / a / I / am / hat / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I wearing am a hat.",
+                        "I am wearing a hat.",
+                        "Am I wearing a hat.",
+                        "I am a wearing hat."
+                    ],
+        "answer":  1,
+        "explainVi":  "Am wearing diễn tả việc đang mặc."
+    },
+    {
+        "id":  "q5_0020",
+        "type":  "Q5",
+        "topic":  "t15",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "under / is / The / the / cat / table / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The cat under is the table.",
+                        "The cat is under the table.",
+                        "Under the table cat is the.",
+                        "Is the cat under the table."
+                    ],
+        "answer":  1,
+        "explainVi":  "Under the table chỉ vị trí ở dưới bàn."
+    },
+    {
+        "id":  "q5_0021",
+        "type":  "Q5",
+        "topic":  "t16",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "happy / am / I / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Happy I am?",
+                        "I happy am.",
+                        "Am I happy.",
+                        "I am happy."
+                    ],
+        "answer":  3,
+        "explainVi":  "I đi với am trước tính từ happy."
+    },
+    {
+        "id":  "q5_0022",
+        "type":  "Q5",
+        "topic":  "t17",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "today / sunny / is / It / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "It sunny is today.",
+                        "Today it sunny is.",
+                        "It is sunny today.",
+                        "Is it sunny today."
+                    ],
+        "answer":  2,
+        "explainVi":  "It is sunny today là câu kể về thời tiết."
+    },
+    {
+        "id":  "q5_0023",
+        "type":  "Q5",
+        "topic":  "t18",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "a / is / My / doctor / mom / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "My mom is a doctor.",
+                        "My is mom a doctor.",
+                        "A doctor my mom is?",
+                        "My mom a doctor is."
+                    ],
+        "answer":  0,
+        "explainVi":  "Nghề nghiệp số ít có mạo từ a."
+    },
+    {
+        "id":  "q5_0024",
+        "type":  "Q5",
+        "topic":  "t19",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "by / go / I / bus / to / school / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I go by school to bus.",
+                        "I go to school by bus.",
+                        "By bus I to school go.",
+                        "I school go to by bus."
+                    ],
+        "answer":  1,
+        "explainVi":  "By bus nói phương tiện đi học."
+    },
+    {
+        "id":  "q5_0025",
+        "type":  "Q5",
+        "topic":  "t20",
+        "level":  1,
+        "skill":  "grammar:word_order",
+        "stem":  "to / go / the / Let\u0027s / park / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Let\u0027s go the to park.",
+                        "Go let\u0027s to the park.",
+                        "Let\u0027s go to the park.",
+                        "Let\u0027s to the park go."
+                    ],
+        "answer":  2,
+        "explainVi":  "Let\u0027s go to the park là lời rủ đi công viên."
+    },
+    {
+        "id":  "q5_0026",
+        "type":  "Q5",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "up / at / I / six / get / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I get up at six.",
+                        "I at six get up?",
+                        "I get at up six.",
+                        "At six I get up?"
+                    ],
+        "answer":  0,
+        "explainVi":  "Get up là cụm động từ, at đứng trước giờ."
+    },
+    {
+        "id":  "q5_0027",
+        "type":  "Q5",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "on / We / Monday / read / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "We on Monday read?",
+                        "We read on Monday.",
+                        "Monday read we on.",
+                        "Read we on Monday."
+                    ],
+        "answer":  1,
+        "explainVi":  "On đi trước thứ trong tuần."
+    },
+    {
+        "id":  "q5_0028",
+        "type":  "Q5",
+        "topic":  "t22",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "you / swim / Can / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "You can swim?",
+                        "Can swim you?",
+                        "Can you swim?",
+                        "Swim can you?"
+                    ],
+        "answer":  2,
+        "explainVi":  "Câu hỏi khả năng đưa Can lên trước you."
+    },
+    {
+        "id":  "q5_0029",
+        "type":  "Q5",
+        "topic":  "t22",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "like / I / chess / playing / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I like playing chess.",
+                        "I playing like chess.",
+                        "I like chess playing?",
+                        "Like I playing chess."
+                    ],
+        "answer":  0,
+        "explainVi":  "Like có thể đi với động từ thêm -ing."
+    },
+    {
+        "id":  "q5_0030",
+        "type":  "Q5",
+        "topic":  "t23",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "has / curly / She / hair / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "She curly has hair.",
+                        "She has curly hair.",
+                        "Curly she hair has.",
+                        "Has she curly hair."
+                    ],
+        "answer":  1,
+        "explainVi":  "Curly là tính từ đứng trước hair."
+    },
+    {
+        "id":  "q5_0031",
+        "type":  "Q5",
+        "topic":  "t23",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "is / too / soup / salty / The / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The soup too is salty.",
+                        "The salty soup too is.",
+                        "The soup is too salty.",
+                        "The soup is salty too?"
+                    ],
+        "answer":  2,
+        "explainVi":  "Too đứng trước tính từ salty để chỉ quá mặn."
+    },
+    {
+        "id":  "q5_0032",
+        "type":  "Q5",
+        "topic":  "t24",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "are / books / These / my / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "These are my books.",
+                        "These my books are?",
+                        "Are these books my.",
+                        "My these are books."
+                    ],
+        "answer":  0,
+        "explainVi":  "These đi với are và danh từ số nhiều books."
+    },
+    {
+        "id":  "q5_0033",
+        "type":  "Q5",
+        "topic":  "t24",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "in / are / There / two / box / the / toys / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "There two toys are in the box.",
+                        "There are two toys in the box.",
+                        "In the box there two toys are.",
+                        "There are in two toys the box."
+                    ],
+        "answer":  1,
+        "explainVi":  "There are đi với two toys, rồi đến nơi chốn."
+    },
+    {
+        "id":  "q5_0034",
+        "type":  "Q5",
+        "topic":  "t05",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "borrow / I / your / May / eraser / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "May I borrow your eraser?",
+                        "I may your eraser borrow?",
+                        "May borrow I your eraser?",
+                        "May I your borrow eraser?"
+                    ],
+        "answer":  0,
+        "explainVi":  "May I borrow...? là lời hỏi mượn lịch sự."
+    },
+    {
+        "id":  "q5_0035",
+        "type":  "Q5",
+        "topic":  "t06",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "hand / your / Raise / please / , / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Raise your hand, please.",
+                        "Your hand raise, please.",
+                        "Please your hand raise.",
+                        "Raise please your hand."
+                    ],
+        "answer":  0,
+        "explainVi":  "Raise your hand là cụm mệnh lệnh đúng."
+    },
+    {
+        "id":  "q5_0036",
+        "type":  "Q5",
+        "topic":  "t08",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "who / this / is / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Who this is?",
+                        "Who is this?",
+                        "Is this who?",
+                        "This is who?"
+                    ],
+        "answer":  1,
+        "explainVi":  "Who is this? dùng để hỏi người ở gần."
+    },
+    {
+        "id":  "q5_0037",
+        "type":  "Q5",
+        "topic":  "t10",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "the / farm / lives / on / cow / A / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A cow lives the on farm.",
+                        "On farm a cow lives the.",
+                        "A cow lives on the farm.",
+                        "A cow on lives the farm."
+                    ],
+        "answer":  2,
+        "explainVi":  "On the farm là cụm chỉ nơi sống của bò."
+    },
+    {
+        "id":  "q5_0038",
+        "type":  "Q5",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "eight / has / An / arms / octopus / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "An octopus has eight arms.",
+                        "An has octopus eight arms.",
+                        "Eight arms has an octopus?",
+                        "Octopus an has arms eight."
+                    ],
+        "answer":  0,
+        "explainVi":  "Chủ ngữ An octopus đi với has."
+    },
+    {
+        "id":  "q5_0039",
+        "type":  "Q5",
+        "topic":  "t12",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "for / yogurt / I / snack / eat / a / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I yogurt eat for a snack.",
+                        "I eat yogurt for a snack.",
+                        "For snack a I eat yogurt.",
+                        "I eat for yogurt a snack."
+                    ],
+        "answer":  1,
+        "explainVi":  "For a snack chỉ bữa ăn nhẹ."
+    },
+    {
+        "id":  "q5_0040",
+        "type":  "Q5",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "green / are / The / peas / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The peas green are.",
+                        "Are the peas green.",
+                        "The peas are green.",
+                        "The green are peas."
+                    ],
+        "answer":  2,
+        "explainVi":  "Peas số nhiều nên dùng are."
+    },
+    {
+        "id":  "q5_0041",
+        "type":  "Q5",
+        "topic":  "t14",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "in / closet / my / is / coat / The / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The coat is in my closet.",
+                        "The coat my in is closet.",
+                        "In my is the coat closet.",
+                        "The closet is in my coat."
+                    ],
+        "answer":  0,
+        "explainVi":  "In my closet cho biết áo khoác ở trong tủ."
+    },
+    {
+        "id":  "q5_0042",
+        "type":  "Q5",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "table / set / the / I / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I the table set.",
+                        "I set the table.",
+                        "Set I the table.",
+                        "The set I table."
+                    ],
+        "answer":  1,
+        "explainVi":  "Set the table nghĩa là dọn bàn ăn."
+    },
+    {
+        "id":  "q5_0043",
+        "type":  "Q5",
+        "topic":  "t16",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "feel / you / do / How / ?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "How you do feel?",
+                        "How feel do you?",
+                        "How do you feel?",
+                        "Do how you feel?"
+                    ],
+        "answer":  2,
+        "explainVi":  "How do you feel? hỏi cảm giác của người nghe."
+    },
+    {
+        "id":  "q5_0044",
+        "type":  "Q5",
+        "topic":  "t17",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "the / shines / sun / The / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The sun shines.",
+                        "The shines sun.",
+                        "Sun the shines.",
+                        "Shines the sun."
+                    ],
+        "answer":  0,
+        "explainVi":  "The sun là chủ ngữ, shines là động từ."
+    },
+    {
+        "id":  "q5_0045",
+        "type":  "Q5",
+        "topic":  "t18",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "want / a / be / pilot / to / I / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I want a pilot to be.",
+                        "I want to be a pilot.",
+                        "I to want be pilot a.",
+                        "To be I want a pilot."
+                    ],
+        "answer":  1,
+        "explainVi":  "Want to be diễn tả nghề muốn làm."
+    },
+    {
+        "id":  "q5_0046",
+        "type":  "Q5",
+        "topic":  "t19",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "at / bus / the / stop / Wait / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "At the bus wait stop.",
+                        "Wait the at bus stop.",
+                        "Wait at the bus stop.",
+                        "The bus stop wait at."
+                    ],
+        "answer":  2,
+        "explainVi":  "Wait at the bus stop là trật tự mệnh lệnh."
+    },
+    {
+        "id":  "q5_0047",
+        "type":  "Q5",
+        "topic":  "t20",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "library / the / going / to / is / She / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "She is going to the library.",
+                        "She going is to the library.",
+                        "She is the library to going.",
+                        "Is going she to the library."
+                    ],
+        "answer":  0,
+        "explainVi":  "Is going to chỉ nơi bạn ấy đang đi tới."
+    },
+    {
+        "id":  "q5_0048",
+        "type":  "Q5",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "one / Wait / minute / please / , / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "One wait minute, please.",
+                        "Wait one minute, please.",
+                        "Please wait minute one.",
+                        "Wait please one minute."
+                    ],
+        "answer":  1,
+        "explainVi":  "Wait one minute là lời yêu cầu đợi một phút."
+    },
+    {
+        "id":  "q5_0049",
+        "type":  "Q5",
+        "topic":  "t22",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "violin / the / plays / My / sister / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "My sister the violin plays.",
+                        "My plays sister the violin.",
+                        "My sister plays the violin.",
+                        "Plays my sister the violin."
+                    ],
+        "answer":  2,
+        "explainVi":  "Tên nhạc cụ đi với the trong plays the violin."
+    },
+    {
+        "id":  "q5_0050",
+        "type":  "Q5",
+        "topic":  "t23",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "bridge / narrow / is / The / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The bridge is narrow.",
+                        "Narrow the bridge is.",
+                        "The narrow is bridge.",
+                        "Is bridge the narrow."
+                    ],
+        "answer":  0,
+        "explainVi":  "Narrow là tính từ đứng sau is trong câu này."
+    },
+    {
+        "id":  "q5_0051",
+        "type":  "Q5",
+        "topic":  "t24",
+        "level":  2,
+        "skill":  "grammar:word_order",
+        "stem":  "under / bin / is / The / desk / the / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Under the desk bin is the.",
+                        "The bin is under the desk.",
+                        "The desk is under the bin.",
+                        "The bin under is the desk."
+                    ],
+        "answer":  1,
+        "explainVi":  "Under the desk chỉ thùng ở dưới bàn."
+    },
+    {
+        "id":  "q5_0052",
+        "type":  "Q5",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "the / dictionary / Find / in / word / the / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Find in the word the dictionary.",
+                        "Find the word the in dictionary.",
+                        "Find the word in the dictionary.",
+                        "The word find in dictionary the."
+                    ],
+        "answer":  2,
+        "explainVi":  "Find the word in the dictionary là câu mệnh lệnh."
+    },
+    {
+        "id":  "q5_0053",
+        "type":  "Q5",
+        "topic":  "t08",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "Grandma / on / visit / We / Saturday / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "We visit Grandma on Saturday.",
+                        "We on Saturday visit Grandma?",
+                        "Visit we Grandma on Saturday.",
+                        "We Grandma visit on Saturday."
+                    ],
+        "answer":  0,
+        "explainVi":  "On Saturday là cụm chỉ thời gian đặt cuối câu."
+    },
+    {
+        "id":  "q5_0054",
+        "type":  "Q5",
+        "topic":  "t10",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "sideways / crab / The / walks / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The crab sideways walks?",
+                        "The crab walks sideways.",
+                        "Sideways the walks crab.",
+                        "Walks the crab sideways."
+                    ],
+        "answer":  1,
+        "explainVi":  "Sideways là trạng từ đứng sau walks."
+    },
+    {
+        "id":  "q5_0055",
+        "type":  "Q5",
+        "topic":  "t11",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "its / opens / peacock / The / tail / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The peacock tail opens its.",
+                        "Opens the peacock its tail.",
+                        "The peacock opens its tail.",
+                        "Its tail the peacock opens?"
+                    ],
+        "answer":  2,
+        "explainVi":  "Its tail nghĩa là chiếc đuôi của nó."
+    },
+    {
+        "id":  "q5_0056",
+        "type":  "Q5",
+        "topic":  "t12",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "soup / stir / the / Please / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Please stir the soup.",
+                        "Stir please the soup.",
+                        "The soup please stir?",
+                        "Please the stir soup."
+                    ],
+        "answer":  0,
+        "explainVi":  "Please stir the soup là lời nhờ khuấy súp."
+    },
+    {
+        "id":  "q5_0057",
+        "type":  "Q5",
+        "topic":  "t13",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "avocado / a / seed / has / large / An / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "An avocado a large seed has.",
+                        "An avocado has a large seed.",
+                        "A large avocado has seed a.",
+                        "Has an avocado a large seed."
+                    ],
+        "answer":  1,
+        "explainVi":  "An avocado là chủ ngữ, has là động từ."
+    },
+    {
+        "id":  "q5_0058",
+        "type":  "Q5",
+        "topic":  "t15",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "the / lid / jar / on / Put / the / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Put the jar on the lid.",
+                        "Put on the lid the jar.",
+                        "Put the lid on the jar.",
+                        "The lid put the jar on."
+                    ],
+        "answer":  2,
+        "explainVi":  "Put the lid on the jar nghĩa là đậy nắp lọ."
+    },
+    {
+        "id":  "q5_0059",
+        "type":  "Q5",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "the / flows / river / past / village / our / The / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The river flows past our village.",
+                        "The river past flows our village.",
+                        "Our village the river flows past.",
+                        "Flows the river past our village."
+                    ],
+        "answer":  0,
+        "explainVi":  "Past our village chỉ dòng sông chảy qua làng."
+    },
+    {
+        "id":  "q5_0060",
+        "type":  "Q5",
+        "topic":  "t21",
+        "level":  3,
+        "skill":  "grammar:word_order",
+        "stem":  "each / make / bed / morning / my / I / .",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I my bed make each morning.",
+                        "I make my bed each morning.",
+                        "Each my morning I make bed.",
+                        "I make each morning my bed?"
+                    ],
+        "answer":  1,
+        "explainVi":  "Make my bed nghĩa là dọn giường của mình."
+    }
+]

@@ -1,0 +1,52 @@
+{
+    "id":  "d_t05_borrow_eraser",
+    "topic":  "t05",
+    "title":  "Borrowing an Eraser",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t05_borrow_eraser.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t05_borrow_eraser_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Lily ơi, mình mượn cục tẩy của bạn được không?",
+                      "en":  "Lily, may I borrow your eraser?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t05_borrow_eraser_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Được chứ. Của bạn đây.",
+                      "en":  "Sure. Here you are.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t05_borrow_eraser_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Cảm ơn bạn. Mình sẽ trả lại.",
+                      "en":  "Thank you. I will give it back.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Sure. Here you are.",
+                                       "I am six years old.",
+                                       "It is a banana."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

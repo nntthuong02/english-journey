@@ -1,0 +1,59 @@
+{
+    "id":  "d_t01_hello",
+    "topic":  "t01",
+    "title":  "At the Classroom Door",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t01_hello.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t01_hello_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Chào buổi sáng, Lily!",
+                      "en":  "Good morning, Lily!",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t01_hello_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Chào buổi sáng, Ben!",
+                      "en":  "Good morning, Ben!",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t01_hello_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Bạn sẵn sàng vào lớp chưa?",
+                      "en":  "Are you ready for school?",
+                      "id":  "l3"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t01_hello_l4.mp3",
+                      "by":  "lily",
+                      "vi":  "Rồi, mình sẵn sàng rồi!",
+                      "en":  "Yes, I am!",
+                      "id":  "l4"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Yes, I am!",
+                                       "I have a cat.",
+                                       "It is blue."
+                                   ],
+                       "after":  "l3"
+                   }
+               ]
+}

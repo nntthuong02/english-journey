@@ -1,0 +1,174 @@
+{
+    "id":  "st_t10_duck_and_chick",
+    "topic":  "t10",
+    "title":  "Duck and Chick",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t10_duck_and_chick/1.webp",
+                      "imagePrompt":  "A duck and a little yellow chick walk beside a farm pond, with no text.",
+                      "text":  "A duck and a chick walk.",
+                      "words":  [
+                                    "a",
+                                    "and",
+                                    "chick",
+                                    "duck",
+                                    "walk"
+                                ],
+                      "audio":  "audio/stories/st_t10_duck_and_chick_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t10_duck_and_chick/2.webp",
+                      "imagePrompt":  "The duck swims in the calm shallow pond while the chick watches, with no text.",
+                      "text":  "The duck can swim.",
+                      "words":  [
+                                    "can",
+                                    "duck",
+                                    "swim",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t10_duck_and_chick_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t10_duck_and_chick/3.webp",
+                      "imagePrompt":  "The chick walks safely on grass while the duck stays near, with no text.",
+                      "text":  "The chick can walk. No swim!",
+                      "words":  [
+                                    "can",
+                                    "chick",
+                                    "no",
+                                    "swim",
+                                    "the",
+                                    "walk"
+                                ],
+                      "audio":  "audio/stories/st_t10_duck_and_chick_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t10_duck_and_chick/4.webp",
+                      "imagePrompt":  "The duck and chick walk back toward a cozy farm shelter, with no text.",
+                      "text":  "Duck and chick go home.",
+                      "words":  [
+                                    "and",
+                                    "chick",
+                                    "duck",
+                                    "go",
+                                    "home"
+                                ],
+                      "audio":  "audio/stories/st_t10_duck_and_chick_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Who can swim?",
+                     "qVi":  "Con nào có thể bơi?",
+                     "type":  "who",
+                     "options":  [
+                                     "the chick",
+                                     "the hen",
+                                     "the duck"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Who can walk but cannot swim?",
+                     "qVi":  "Ai đi bộ được nhưng không bơi được?",
+                     "type":  "who",
+                     "options":  [
+                                     "the chick",
+                                     "the duck",
+                                     "the fish"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Where do Duck and Chick go at the end?",
+                     "qVi":  "Cuối truyện vịt và gà con đi đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "to school",
+                                     "home",
+                                     "to the zoo"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Duck and chick",
+                                   "image":  "img/stories/st_t10_duck_and_chick/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a duck and chick"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the farm pond"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "swim and walk"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The duck can ___.",
+                                  "The chick can ___.",
+                                  "They go ___."
+                              ],
+                   "level2":  [
+                                  "duck",
+                                  "chick",
+                                  "swim",
+                                  "walk"
+                              ]
+               }
+}

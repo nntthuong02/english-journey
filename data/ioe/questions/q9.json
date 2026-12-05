@@ -1,0 +1,1082 @@
+[
+    {
+        "id":  "q9_0001",
+        "type":  "Q9",
+        "topic":  "t10",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ says moo.",
+        "image":  "img/words/cow.webp",
+        "audio":  null,
+        "options":  [
+                        "cow",
+                        "goat",
+                        "horse",
+                        "duck"
+                    ],
+        "answer":  0,
+        "explainVi":  "Con bò kêu moo."
+    },
+    {
+        "id":  "q9_0002",
+        "type":  "Q9",
+        "topic":  "t10",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has long ears.",
+        "image":  "img/words/rabbit.webp",
+        "audio":  null,
+        "options":  [
+                        "cat",
+                        "rabbit",
+                        "fish",
+                        "hen"
+                    ],
+        "answer":  1,
+        "explainVi":  "Con thỏ có đôi tai dài."
+    },
+    {
+        "id":  "q9_0003",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. An ___ has eight arms.",
+        "image":  "img/words/octopus.webp",
+        "audio":  null,
+        "options":  [
+                        "crab",
+                        "seal",
+                        "octopus",
+                        "shrimp"
+                    ],
+        "answer":  2,
+        "explainVi":  "Bạch tuộc có tám xúc tu."
+    },
+    {
+        "id":  "q9_0004",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ walks sideways.",
+        "image":  "img/words/crab.webp",
+        "audio":  null,
+        "options":  [
+                        "whale",
+                        "eagle",
+                        "snail",
+                        "crab"
+                    ],
+        "answer":  3,
+        "explainVi":  "Con cua thường đi ngang."
+    },
+    {
+        "id":  "q9_0005",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ swims near the coral.",
+        "image":  "img/words/seahorse.webp",
+        "audio":  null,
+        "options":  [
+                        "seahorse",
+                        "camel",
+                        "bat",
+                        "goose"
+                    ],
+        "answer":  0,
+        "explainVi":  "Cá ngựa bơi gần san hô."
+    },
+    {
+        "id":  "q9_0006",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ floats in the sea.",
+        "image":  "img/words/jellyfish.webp",
+        "audio":  null,
+        "options":  [
+                        "grasshopper",
+                        "jellyfish",
+                        "turkey",
+                        "peacock"
+                    ],
+        "answer":  1,
+        "explainVi":  "Con sứa trôi nổi dưới biển."
+    },
+    {
+        "id":  "q9_0007",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ has five arms.",
+        "image":  "img/words/starfish.webp",
+        "audio":  null,
+        "options":  [
+                        "lobster",
+                        "shark",
+                        "starfish",
+                        "goat"
+                    ],
+        "answer":  2,
+        "explainVi":  "Sao biển thường có năm cánh tay."
+    },
+    {
+        "id":  "q9_0008",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ is on a rock.",
+        "image":  "img/words/seal.webp",
+        "audio":  null,
+        "options":  [
+                        "eagle",
+                        "ant",
+                        "fox",
+                        "seal"
+                    ],
+        "answer":  3,
+        "explainVi":  "Hải cẩu ở trên tảng đá."
+    },
+    {
+        "id":  "q9_0009",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ carries a crumb.",
+        "image":  "img/words/ant.webp",
+        "audio":  null,
+        "options":  [
+                        "ant",
+                        "spider",
+                        "owl",
+                        "deer"
+                    ],
+        "answer":  0,
+        "explainVi":  "Con kiến tha mẩu bánh vụn."
+    },
+    {
+        "id":  "q9_0010",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has spots on its back.",
+        "image":  "img/words/ladybug.webp",
+        "audio":  null,
+        "options":  [
+                        "snail",
+                        "ladybug",
+                        "fly",
+                        "worm"
+                    ],
+        "answer":  1,
+        "explainVi":  "Bọ rùa có những đốm trên lưng."
+    },
+    {
+        "id":  "q9_0011",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ makes a web.",
+        "image":  "img/words/spider.webp",
+        "audio":  null,
+        "options":  [
+                        "butterfly",
+                        "goose",
+                        "spider",
+                        "whale"
+                    ],
+        "answer":  2,
+        "explainVi":  "Con nhện giăng tơ."
+    },
+    {
+        "id":  "q9_0012",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ hops on the grass.",
+        "image":  "img/words/grasshopper.webp",
+        "audio":  null,
+        "options":  [
+                        "dolphin",
+                        "penguin",
+                        "snake",
+                        "grasshopper"
+                    ],
+        "answer":  3,
+        "explainVi":  "Châu chấu nhảy trên cỏ."
+    },
+    {
+        "id":  "q9_0013",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ flies over the pond.",
+        "image":  "img/words/dragonfly.webp",
+        "audio":  null,
+        "options":  [
+                        "dragonfly",
+                        "starfish",
+                        "clam",
+                        "camel"
+                    ],
+        "answer":  0,
+        "explainVi":  "Chuồn chuồn bay trên mặt ao."
+    },
+    {
+        "id":  "q9_0014",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ eats a leaf.",
+        "image":  "img/words/caterpillar.webp",
+        "audio":  null,
+        "options":  [
+                        "seal",
+                        "caterpillar",
+                        "lobster",
+                        "frog"
+                    ],
+        "answer":  1,
+        "explainVi":  "Sâu bướm ăn lá."
+    },
+    {
+        "id":  "q9_0015",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ carries its shell.",
+        "image":  "img/words/snail.webp",
+        "audio":  null,
+        "options":  [
+                        "bat",
+                        "eagle",
+                        "snail",
+                        "rhino"
+                    ],
+        "answer":  2,
+        "explainVi":  "Ốc sên mang chiếc vỏ trên lưng."
+    },
+    {
+        "id":  "q9_0016",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ sleeps upside down.",
+        "image":  "img/words/bat.webp",
+        "audio":  null,
+        "options":  [
+                        "deer",
+                        "kangaroo",
+                        "fox",
+                        "bat"
+                    ],
+        "answer":  3,
+        "explainVi":  "Con dơi ngủ treo ngược."
+    },
+    {
+        "id":  "q9_0017",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has colorful tail feathers.",
+        "image":  "img/words/peacock.webp",
+        "audio":  null,
+        "options":  [
+                        "peacock",
+                        "ostrich",
+                        "turkey",
+                        "eagle"
+                    ],
+        "answer":  0,
+        "explainVi":  "Con công có lông đuôi nhiều màu."
+    },
+    {
+        "id":  "q9_0018",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ walks in the desert.",
+        "image":  "img/words/camel.webp",
+        "audio":  null,
+        "options":  [
+                        "seal",
+                        "camel",
+                        "penguin",
+                        "frog"
+                    ],
+        "answer":  1,
+        "explainVi":  "Lạc đà đi trong sa mạc."
+    },
+    {
+        "id":  "q9_0019",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has a horn on its nose.",
+        "image":  "img/words/rhino.webp",
+        "audio":  null,
+        "options":  [
+                        "zebra",
+                        "hippo",
+                        "rhino",
+                        "lion"
+                    ],
+        "answer":  2,
+        "explainVi":  "Tê giác có sừng trên mũi."
+    },
+    {
+        "id":  "q9_0020",
+        "type":  "Q9",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ can run very fast.",
+        "image":  "img/words/cheetah.webp",
+        "audio":  null,
+        "options":  [
+                        "turtle",
+                        "snail",
+                        "clam",
+                        "cheetah"
+                    ],
+        "answer":  3,
+        "explainVi":  "Báo săn chạy rất nhanh."
+    },
+    {
+        "id":  "q9_0021",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Mom cuts an ___ for soup.",
+        "image":  "img/words/onion.webp",
+        "audio":  null,
+        "options":  [
+                        "onion",
+                        "plum",
+                        "apricot",
+                        "avocado"
+                    ],
+        "answer":  0,
+        "explainVi":  "Hành tây được thái để nấu súp."
+    },
+    {
+        "id":  "q9_0022",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has many green leaves.",
+        "image":  "img/words/cabbage.webp",
+        "audio":  null,
+        "options":  [
+                        "corn",
+                        "cabbage",
+                        "potato",
+                        "peach"
+                    ],
+        "answer":  1,
+        "explainVi":  "Bắp cải có nhiều lá xanh."
+    },
+    {
+        "id":  "q9_0023",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Green ___ are in the bowl.",
+        "image":  "img/words/peas.webp",
+        "audio":  null,
+        "options":  [
+                        "grapes",
+                        "cherries",
+                        "peas",
+                        "beans"
+                    ],
+        "answer":  2,
+        "explainVi":  "Đậu Hà Lan tròn và xanh trong bát."
+    },
+    {
+        "id":  "q9_0024",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. This ___ looks like a little tree.",
+        "image":  "img/words/broccoli.webp",
+        "audio":  null,
+        "options":  [
+                        "cucumber",
+                        "beet",
+                        "radish",
+                        "broccoli"
+                    ],
+        "answer":  3,
+        "explainVi":  "Bông cải xanh giống một cái cây nhỏ."
+    },
+    {
+        "id":  "q9_0025",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ is long and green.",
+        "image":  "img/words/cucumber.webp",
+        "audio":  null,
+        "options":  [
+                        "cucumber",
+                        "pumpkin",
+                        "onion",
+                        "lime"
+                    ],
+        "answer":  0,
+        "explainVi":  "Dưa leo dài và xanh."
+    },
+    {
+        "id":  "q9_0026",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ is orange inside.",
+        "image":  "img/words/pumpkin.webp",
+        "audio":  null,
+        "options":  [
+                        "cabbage",
+                        "pumpkin",
+                        "lettuce",
+                        "garlic"
+                    ],
+        "answer":  1,
+        "explainVi":  "Bí đỏ có ruột màu cam."
+    },
+    {
+        "id":  "q9_0027",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Dad cuts a ___ into slices.",
+        "image":  "img/words/mushroom.webp",
+        "audio":  null,
+        "options":  [
+                        "yogurt",
+                        "oatmeal",
+                        "mushroom",
+                        "tea"
+                    ],
+        "answer":  2,
+        "explainVi":  "Nấm có thể được thái thành lát."
+    },
+    {
+        "id":  "q9_0028",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ is a dark red root.",
+        "image":  "img/words/beet.webp",
+        "audio":  null,
+        "options":  [
+                        "spinach",
+                        "celery",
+                        "pepper",
+                        "beet"
+                    ],
+        "answer":  3,
+        "explainVi":  "Củ dền là loại củ màu đỏ đậm."
+    },
+    {
+        "id":  "q9_0029",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ is small and purple.",
+        "image":  "img/words/plum.webp",
+        "audio":  null,
+        "options":  [
+                        "plum",
+                        "watermelon",
+                        "pineapple",
+                        "coconut"
+                    ],
+        "answer":  0,
+        "explainVi":  "Quả mận nhỏ và thường màu tím."
+    },
+    {
+        "id":  "q9_0030",
+        "type":  "Q9",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ has green skin and a big seed.",
+        "image":  "img/words/avocado.webp",
+        "audio":  null,
+        "options":  [
+                        "strawberry",
+                        "avocado",
+                        "cherry",
+                        "lemon"
+                    ],
+        "answer":  1,
+        "explainVi":  "Quả bơ có vỏ xanh và hạt lớn."
+    },
+    {
+        "id":  "q9_0031",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. I eat soup with a ___.",
+        "image":  "img/words/spoon.webp",
+        "audio":  null,
+        "options":  [
+                        "fork",
+                        "plate",
+                        "spoon",
+                        "knife"
+                    ],
+        "answer":  2,
+        "explainVi":  "Thìa dùng để ăn súp."
+    },
+    {
+        "id":  "q9_0032",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has four prongs.",
+        "image":  "img/words/fork.webp",
+        "audio":  null,
+        "options":  [
+                        "spoon",
+                        "bowl",
+                        "cup",
+                        "fork"
+                    ],
+        "answer":  3,
+        "explainVi":  "Nĩa thường có bốn đầu nhọn."
+    },
+    {
+        "id":  "q9_0033",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Rice is in the ___.",
+        "image":  "img/words/bowl.webp",
+        "audio":  null,
+        "options":  [
+                        "bowl",
+                        "jar",
+                        "tray",
+                        "kettle"
+                    ],
+        "answer":  0,
+        "explainVi":  "Cơm được đựng trong bát."
+    },
+    {
+        "id":  "q9_0034",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. I drink from a ___.",
+        "image":  "img/words/cup.webp",
+        "audio":  null,
+        "options":  [
+                        "pan",
+                        "cup",
+                        "pot",
+                        "plate"
+                    ],
+        "answer":  1,
+        "explainVi":  "Cốc là vật dùng để uống."
+    },
+    {
+        "id":  "q9_0035",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The cake is on a ___.",
+        "image":  "img/words/plate.webp",
+        "audio":  null,
+        "options":  [
+                        "towel",
+                        "broom",
+                        "plate",
+                        "curtain"
+                    ],
+        "answer":  2,
+        "explainVi":  "Bánh được đặt trên đĩa."
+    },
+    {
+        "id":  "q9_0036",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A ___ hangs in the bathroom.",
+        "image":  "img/words/towel.webp",
+        "audio":  null,
+        "options":  [
+                        "drawer",
+                        "stove",
+                        "oven",
+                        "towel"
+                    ],
+        "answer":  3,
+        "explainVi":  "Khăn lau thường treo trong phòng tắm."
+    },
+    {
+        "id":  "q9_0037",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The soup cooks in a ___.",
+        "image":  "img/words/pot.webp",
+        "audio":  null,
+        "options":  [
+                        "pot",
+                        "rug",
+                        "jar",
+                        "bottle"
+                    ],
+        "answer":  0,
+        "explainVi":  "Nồi dùng để nấu súp."
+    },
+    {
+        "id":  "q9_0038",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The egg cooks in a ___.",
+        "image":  "img/words/pan.webp",
+        "audio":  null,
+        "options":  [
+                        "closet",
+                        "pan",
+                        "bucket",
+                        "broom"
+                    ],
+        "answer":  1,
+        "explainVi":  "Chảo dùng để chiên trứng."
+    },
+    {
+        "id":  "q9_0039",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The cake bakes in an ___.",
+        "image":  "img/words/oven.webp",
+        "audio":  null,
+        "options":  [
+                        "apron",
+                        "drawer",
+                        "oven",
+                        "soap"
+                    ],
+        "answer":  2,
+        "explainVi":  "Lò nướng dùng để nướng bánh."
+    },
+    {
+        "id":  "q9_0040",
+        "type":  "Q9",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ is on the teapot.",
+        "image":  "img/words/lid.webp",
+        "audio":  null,
+        "options":  [
+                        "rug",
+                        "fork",
+                        "broom",
+                        "lid"
+                    ],
+        "answer":  3,
+        "explainVi":  "Nắp đậy ở trên ấm trà."
+    },
+    {
+        "id":  "q9_0041",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ flows past the town.",
+        "image":  "img/words/river.webp",
+        "audio":  null,
+        "options":  [
+                        "river",
+                        "hill",
+                        "sky",
+                        "leaf"
+                    ],
+        "answer":  0,
+        "explainVi":  "Sông là dòng nước chảy qua thị trấn."
+    },
+    {
+        "id":  "q9_0042",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Snow sits on the ___.",
+        "image":  "img/words/mountain.webp",
+        "audio":  null,
+        "options":  [
+                        "pond",
+                        "mountain",
+                        "grass",
+                        "soil"
+                    ],
+        "answer":  1,
+        "explainVi":  "Tuyết có thể phủ trên núi."
+    },
+    {
+        "id":  "q9_0043",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ is blue and full of clouds.",
+        "image":  "img/words/sky.webp",
+        "audio":  null,
+        "options":  [
+                        "river",
+                        "forest",
+                        "sky",
+                        "desert"
+                    ],
+        "answer":  2,
+        "explainVi":  "Bầu trời có mây và màu xanh."
+    },
+    {
+        "id":  "q9_0044",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. A bird sits in the ___.",
+        "image":  "img/words/tree.webp",
+        "audio":  null,
+        "options":  [
+                        "lake",
+                        "stone",
+                        "sea",
+                        "tree"
+                    ],
+        "answer":  3,
+        "explainVi":  "Chim đậu trên cây."
+    },
+    {
+        "id":  "q9_0045",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Ducks swim in the ___.",
+        "image":  "img/words/lake.webp",
+        "audio":  null,
+        "options":  [
+                        "lake",
+                        "desert",
+                        "forest",
+                        "hill"
+                    ],
+        "answer":  0,
+        "explainVi":  "Vịt bơi trong hồ."
+    },
+    {
+        "id":  "q9_0046",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Water falls over the rocks at a ___.",
+        "image":  "img/words/waterfall.webp",
+        "audio":  null,
+        "options":  [
+                        "valley",
+                        "waterfall",
+                        "island",
+                        "branch"
+                    ],
+        "answer":  1,
+        "explainVi":  "Thác nước đổ qua những tảng đá."
+    },
+    {
+        "id":  "q9_0047",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. We climb the green ___.",
+        "image":  "img/words/hill.webp",
+        "audio":  null,
+        "options":  [
+                        "river",
+                        "pond",
+                        "hill",
+                        "soil"
+                    ],
+        "answer":  2,
+        "explainVi":  "Đồi xanh là nơi có thể leo lên."
+    },
+    {
+        "id":  "q9_0048",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The boat reaches an ___.",
+        "image":  "img/words/island.webp",
+        "audio":  null,
+        "options":  [
+                        "forest",
+                        "desert",
+                        "branch",
+                        "island"
+                    ],
+        "answer":  3,
+        "explainVi":  "Đảo là vùng đất được nước bao quanh."
+    },
+    {
+        "id":  "q9_0049",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. Tall trees fill the ___.",
+        "image":  "img/words/forest.webp",
+        "audio":  null,
+        "options":  [
+                        "forest",
+                        "sea",
+                        "pond",
+                        "sky"
+                    ],
+        "answer":  0,
+        "explainVi":  "Rừng có nhiều cây cao."
+    },
+    {
+        "id":  "q9_0050",
+        "type":  "Q9",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has sand and little rain.",
+        "image":  "img/words/desert.webp",
+        "audio":  null,
+        "options":  [
+                        "lake",
+                        "desert",
+                        "river",
+                        "valley"
+                    ],
+        "answer":  1,
+        "explainVi":  "Sa mạc có cát và rất ít mưa."
+    },
+    {
+        "id":  "q9_0051",
+        "type":  "Q9",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. I use a ___ to find a word.",
+        "image":  "img/words/dictionary.webp",
+        "audio":  null,
+        "options":  [
+                        "calendar",
+                        "worksheet",
+                        "dictionary",
+                        "ruler"
+                    ],
+        "answer":  2,
+        "explainVi":  "Từ điển giúp tra từ."
+    },
+    {
+        "id":  "q9_0052",
+        "type":  "Q9",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. We mark today\u0027s date on the ___.",
+        "image":  "img/words/calendar.webp",
+        "audio":  null,
+        "options":  [
+                        "textbook",
+                        "notebook",
+                        "board",
+                        "calendar"
+                    ],
+        "answer":  3,
+        "explainVi":  "Lịch cho biết ngày tháng."
+    },
+    {
+        "id":  "q9_0053",
+        "type":  "Q9",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. My sister plays the ___.",
+        "image":  "img/words/violin.webp",
+        "audio":  null,
+        "options":  [
+                        "violin",
+                        "flute",
+                        "trumpet",
+                        "drum"
+                    ],
+        "answer":  0,
+        "explainVi":  "Đàn vi ô lông có dây và được kéo bằng vĩ."
+    },
+    {
+        "id":  "q9_0054",
+        "type":  "Q9",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has a long narrow body.",
+        "image":  "img/words/flute.webp",
+        "audio":  null,
+        "options":  [
+                        "guitar",
+                        "flute",
+                        "keyboard",
+                        "drum"
+                    ],
+        "answer":  1,
+        "explainVi":  "Sáo là nhạc cụ dài, thổi bằng hơi."
+    },
+    {
+        "id":  "q9_0055",
+        "type":  "Q9",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The ___ has black and white keys.",
+        "image":  "img/words/keyboard.webp",
+        "audio":  null,
+        "options":  [
+                        "violin",
+                        "trumpet",
+                        "keyboard",
+                        "flute"
+                    ],
+        "answer":  2,
+        "explainVi":  "Đàn phím điện tử có phím đen và trắng."
+    },
+    {
+        "id":  "q9_0056",
+        "type":  "Q9",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. We fold a paper bird in ___.",
+        "image":  "img/words/origami.webp",
+        "audio":  null,
+        "options":  [
+                        "chess",
+                        "fishing",
+                        "camping",
+                        "origami"
+                    ],
+        "answer":  3,
+        "explainVi":  "Origami là nghệ thuật gấp giấy."
+    },
+    {
+        "id":  "q9_0057",
+        "type":  "Q9",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The girl has ___ hair.",
+        "image":  "img/words/curly.webp",
+        "audio":  null,
+        "options":  [
+                        "curly",
+                        "straight",
+                        "short",
+                        "gray"
+                    ],
+        "answer":  0,
+        "explainVi":  "Mái tóc trong tranh xoăn."
+    },
+    {
+        "id":  "q9_0058",
+        "type":  "Q9",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The bridge is very ___.",
+        "image":  "img/words/narrow.webp",
+        "audio":  null,
+        "options":  [
+                        "wide",
+                        "narrow",
+                        "long",
+                        "strong"
+                    ],
+        "answer":  1,
+        "explainVi":  "Cây cầu trong tranh hẹp."
+    },
+    {
+        "id":  "q9_0059",
+        "type":  "Q9",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. This stone feels ___.",
+        "image":  "img/words/rock.webp",
+        "audio":  null,
+        "options":  [
+                        "smooth",
+                        "soft",
+                        "rough",
+                        "wet"
+                    ],
+        "answer":  2,
+        "explainVi":  "Bề mặt đá trong tranh thô ráp."
+    },
+    {
+        "id":  "q9_0060",
+        "type":  "Q9",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:picture_cloze",
+        "stem":  "Look at the picture. The path is ___ for two bikes.",
+        "image":  "img/words/road.webp",
+        "audio":  null,
+        "options":  [
+                        "narrow",
+                        "short",
+                        "new",
+                        "wide"
+                    ],
+        "answer":  3,
+        "explainVi":  "Lối đi trong tranh rộng đủ cho hai xe."
+    }
+]

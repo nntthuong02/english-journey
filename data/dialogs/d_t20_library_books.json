@@ -1,0 +1,52 @@
+{
+    "id":  "d_t20_library_books",
+    "topic":  "t20",
+    "title":  "At the Library",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t20_library_books.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t20_library_books_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Chúng mình tìm sách về mèo ở đâu?",
+                      "en":  "Where can we find a book about cats?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t20_library_books_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Chúng mình xem trên kệ kia nhé.",
+                      "en":  "Let\u0027s look on that shelf.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t20_library_books_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Đây có một quyển có mèo con này!",
+                      "en":  "Here is one with a kitten!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Let\u0027s look on that shelf.",
+                                       "I want to run fast.",
+                                       "It is a red shirt."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

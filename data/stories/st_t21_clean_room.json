@@ -1,0 +1,175 @@
+{
+    "id":  "st_t21_clean_room",
+    "topic":  "t21",
+    "title":  "A Clean Room",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t21_clean_room/1.webp",
+                      "imagePrompt":  "Toys and blocks lie scattered on the bedroom floor of a child, with no text.",
+                      "text":  "Toys on the floor. No room!",
+                      "words":  [
+                                    "floor",
+                                    "no",
+                                    "on",
+                                    "room",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t21_clean_room_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t21_clean_room/2.webp",
+                      "imagePrompt":  "The child gathers toys into a large box, with no text.",
+                      "text":  "The girl can tidy up the toys.",
+                      "words":  [
+                                    "can",
+                                    "girl",
+                                    "the",
+                                    "tidy",
+                                    "up"
+                                ],
+                      "audio":  "audio/stories/st_t21_clean_room_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t21_clean_room/3.webp",
+                      "imagePrompt":  "The child puts a picture book on a low shelf, with no readable text.",
+                      "text":  "A book can go on the shelf.",
+                      "words":  [
+                                    "a",
+                                    "book",
+                                    "can",
+                                    "go",
+                                    "on",
+                                    "shelf",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t21_clean_room_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t21_clean_room/4.webp",
+                      "imagePrompt":  "The child smiles in the tidy room with clear floor space, with no text.",
+                      "text":  "A clean room! Play!",
+                      "words":  [
+                                    "a",
+                                    "clean",
+                                    "play",
+                                    "room"
+                                ],
+                      "audio":  "audio/stories/st_t21_clean_room_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Where does the book go?",
+                     "qVi":  "Quyển sách được đặt ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "under the bed",
+                                     "in the bag",
+                                     "on the shelf"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Who tidies the toys?",
+                     "qVi":  "Ai dọn đồ chơi?",
+                     "type":  "who",
+                     "options":  [
+                                     "the girl",
+                                     "the boy",
+                                     "Dad"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "What is on the floor at the start?",
+                     "qVi":  "Đầu truyện vật gì ở trên sàn?",
+                     "type":  "what",
+                     "options":  [
+                                     "books",
+                                     "toys",
+                                     "shoes"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Clean room",
+                                   "image":  "img/stories/st_t21_clean_room/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the bedroom"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "tidy toys and book"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Toys go in a ___.",
+                                  "A book goes on a ___.",
+                                  "Now the room is ___."
+                              ],
+                   "level2":  [
+                                  "toy",
+                                  "box",
+                                  "shelf",
+                                  "clean"
+                              ]
+               }
+}

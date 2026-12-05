@@ -1,0 +1,52 @@
+{
+    "id":  "d_t09_show_toy",
+    "topic":  "t09",
+    "title":  "Show Your Toy",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t09_show_toy.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t09_show_toy_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Bạn mang đồ chơi gì đến lớp?",
+                      "en":  "What toy did you bring to class?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t09_show_toy_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Mình mang chú rô-bốt nhỏ.",
+                      "en":  "I brought my little robot.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t09_show_toy_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Nó cử động được hai cánh tay kìa!",
+                      "en":  "It can move its arms!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "I brought my little robot.",
+                                       "I am thirsty.",
+                                       "It is a carrot."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

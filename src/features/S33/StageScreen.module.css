@@ -1,0 +1,359 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-12);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+}
+
+.stageGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: var(--space-16);
+  align-items: stretch;
+  flex: 1;
+}
+
+.spotlightCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.spotlightCard {
+  flex: 1;
+  background-color: #fff9ec;
+  border: 3px solid #ffd470;
+  border-radius: var(--radius-card);
+  padding: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.curtainSvg {
+  width: 100%;
+  max-width: 280px;
+  max-height: 150px;
+  margin: 0 auto;
+  height: auto;
+}
+
+.spotlightMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.badgesRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.kindBadge,
+.topicBadge {
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 800;
+  border: 2px solid #1f2a44;
+}
+
+.kindBadge {
+  background-color: #ffe082;
+  color: var(--color-text);
+}
+
+.topicBadge {
+  background-color: #e0f2fe;
+  color: var(--color-text);
+}
+
+.dateText {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.spotlightTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.starsRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.starSvg {
+  width: 28px;
+  height: 28px;
+}
+
+.durationText {
+  margin-left: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.scriptBox {
+  background-color: #ffffff;
+  border: 2px solid #dbeafe;
+  border-radius: 16px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.scriptText {
+  margin: 0;
+  font-family: var(--font-word);
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--color-text);
+  flex: 1;
+}
+
+.waveSvg {
+  width: 96px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.spotlightActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  margin-top: auto;
+}
+
+.listCol {
+  background-color: #f6fbff;
+  border: 3px solid #d5e8fb;
+  border-radius: var(--radius-card);
+  padding: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.listHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.listTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 22px;
+  line-height: 28px;
+  color: var(--color-text);
+}
+
+.perfList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 490px;
+  overflow-y: auto;
+}
+
+.perfItemBtn {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 16px;
+  border: 2px solid #dbeafe;
+  background-color: #ffffff;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.perfItemActive {
+  background-color: #eef6ff;
+  border-color: var(--color-primary);
+}
+
+.perfItemTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.perfKind {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--color-primary);
+  text-transform: uppercase;
+}
+
+.perfDate {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.perfItemTitle {
+  font-family: var(--font-word);
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.perfItemBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.miniStars {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.miniStarSvg {
+  width: 20px;
+  height: 20px;
+}
+
+.viewLabel {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.emptyStage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--space-12);
+  padding: var(--space-24);
+  background-color: #fff9ec;
+  border: 3px solid #ffd470;
+  border-radius: var(--radius-card);
+}
+
+.emptyCurtainSvg {
+  width: 260px;
+  height: auto;
+}
+
+.emptyTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 32px;
+  line-height: 38px;
+  color: var(--color-text);
+}
+
+.emptyDesc {
+  margin: 0;
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.emptyActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-12);
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-16);
+  }
+
+  .stageGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-16);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .cardShell {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .scriptBox {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .spotlightActions button {
+    width: 100%;
+  }
+}

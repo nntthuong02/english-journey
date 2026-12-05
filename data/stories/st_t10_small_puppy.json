@@ -1,0 +1,171 @@
+{
+    "id":  "st_t10_small_puppy",
+    "topic":  "t10",
+    "title":  "The Small Puppy",
+    "knownWordRatio":  0.947,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t10_small_puppy/1.webp",
+                      "imagePrompt":  "A little brown puppy watches a large blue ball on grass, with no text.",
+                      "text":  "A small puppy. A big ball.",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "big",
+                                    "puppy",
+                                    "small"
+                                ],
+                      "audio":  "audio/stories/st_t10_small_puppy_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t10_small_puppy/2.webp",
+                      "imagePrompt":  "The puppy runs beside the large blue ball in a safe yard, with no text.",
+                      "text":  "The puppy can run.",
+                      "words":  [
+                                    "can",
+                                    "puppy",
+                                    "run",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t10_small_puppy_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t10_small_puppy/3.webp",
+                      "imagePrompt":  "The ball rolls slowly and the puppy catches it with gentle paws, with no text.",
+                      "text":  "The ball can roll. Catch!",
+                      "words":  [
+                                    "ball",
+                                    "can",
+                                    "catch",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t10_small_puppy_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t10_small_puppy/4.webp",
+                      "imagePrompt":  "A child praises the puppy and plays with the ball again, with no text.",
+                      "text":  "Good puppy! Play ball!",
+                      "words":  [
+                                    "ball",
+                                    "good",
+                                    "play",
+                                    "puppy"
+                                ],
+                      "audio":  "audio/stories/st_t10_small_puppy_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What does the puppy catch?",
+                     "qVi":  "Chú chó con bắt được gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "a kite",
+                                     "a ball",
+                                     "a book"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Who runs after the big ball?",
+                     "qVi":  "Ai chạy theo quả bóng to?",
+                     "type":  "who",
+                     "options":  [
+                                     "the chick",
+                                     "the lion",
+                                     "the puppy"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "What can the ball do?",
+                     "qVi":  "Quả bóng có thể làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "roll",
+                                     "fly",
+                                     "swim"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Puppy",
+                                   "image":  "img/stories/st_t10_small_puppy/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a puppy and child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the yard"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "run and catch"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "A small ___.",
+                                  "The puppy can ___.",
+                                  "The puppy catches a ___."
+                              ],
+                   "level2":  [
+                                  "puppy",
+                                  "run",
+                                  "ball",
+                                  "play"
+                              ]
+               }
+}

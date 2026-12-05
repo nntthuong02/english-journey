@@ -1,0 +1,52 @@
+{
+    "id":  "d_t19_bus_stop",
+    "topic":  "t19",
+    "title":  "Waiting at the Bus Stop",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t19_bus_stop.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t19_bus_stop_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Bạn đến trường bằng gì, Ben?",
+                      "en":  "How do you go to school, Ben?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t19_bus_stop_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Mình đi xe buýt cùng bố.",
+                      "en":  "I go by bus with my dad.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t19_bus_stop_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Xe buýt của bạn đến rồi kìa!",
+                      "en":  "Here comes your bus!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "My bag is purple.",
+                                       "I have a pet fish.",
+                                       "I go by bus with my dad."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

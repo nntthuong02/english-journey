@@ -1,0 +1,52 @@
+{
+    "id":  "d_t02_count_claps",
+    "topic":  "t02",
+    "title":  "Clap and Count",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t02_count_claps.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t02_count_claps_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Ben, bạn có thể vỗ tay năm lần không?",
+                      "en":  "Ben, can you clap five times?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t02_count_claps_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Được! Một, hai, ba, bốn, năm!",
+                      "en":  "Yes! One, two, three, four, five!",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t02_count_claps_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Giỏi lắm!",
+                      "en":  "Good job!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Yes! One, two, three, four, five!",
+                                       "The bag is green.",
+                                       "I like soup."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

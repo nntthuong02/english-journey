@@ -1,0 +1,98 @@
+.tile {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 92px;
+  border-radius: var(--radius-card);
+  border: 2.5px solid var(--color-primary);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-word);
+  font-size: 44px;
+  line-height: 52px;
+  font-weight: var(--weight-word-l);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  user-select: none;
+  flex-shrink: 0;
+  transition:
+    transform 120ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 120ms ease;
+}
+
+.tile:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.tile:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: var(--shadow-card-pressed);
+}
+
+.default {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  color: var(--color-text);
+}
+
+.selected {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.correct {
+  background-color: var(--color-success);
+  border-color: var(--color-success);
+  color: var(--color-surface);
+}
+
+.wrong {
+  background-color: var(--color-error);
+  border-color: var(--color-error);
+  color: var(--color-surface);
+}
+
+.hidden-slot {
+  background-color: var(--color-surface);
+  border-color: var(--color-text-muted);
+  border-style: dashed;
+  color: var(--color-text);
+  box-shadow: none;
+}
+
+.disabled {
+  background-color: var(--color-surface);
+  border-color: rgba(47, 128, 237, 0.35);
+  color: rgba(31, 42, 68, 0.4);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.char {
+  line-height: 1;
+}
+
+.statusIcon {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .tile {
+    width: 56px;
+    height: 68px;
+    font-size: 32px;
+    line-height: 38px;
+  }
+}

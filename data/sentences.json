@@ -1,0 +1,1418 @@
+[
+    {
+        "id":  "p_t01_hello_hi",
+        "topic":  "t01",
+        "pattern":  "Hello! / Hi!",
+        "lines":  [
+                      {
+                          "id":  "s_t01_hello_hi_1",
+                          "en":  "Hello, Mom!",
+                          "vi":  "Con chào mẹ!"
+                      },
+                      {
+                          "id":  "s_t01_hello_hi_2",
+                          "en":  "Hi, Dad!",
+                          "vi":  "Con chào bố!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_your_name",
+        "topic":  "t01",
+        "pattern":  "What\u0027s your name? → My name is ___. / I\u0027m ___.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_your_name_1",
+                          "en":  "What\u0027s your name?",
+                          "vi":  "Bạn tên là gì?"
+                      },
+                      {
+                          "id":  "s_t01_your_name_2",
+                          "en":  "My name is Ben.",
+                          "vi":  "Mình tên là Ben."
+                      },
+                      {
+                          "id":  "s_t01_your_name_3",
+                          "en":  "What\u0027s your name?",
+                          "vi":  "Bạn tên là gì?"
+                      },
+                      {
+                          "id":  "s_t01_your_name_4",
+                          "en":  "I\u0027m Lily.",
+                          "vi":  "Mình là Lily."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_how_are_you",
+        "topic":  "t01",
+        "pattern":  "How are you? → I\u0027m fine, thank you.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_how_are_you_1",
+                          "en":  "How are you?",
+                          "vi":  "Bạn khỏe không?"
+                      },
+                      {
+                          "id":  "s_t01_how_are_you_2",
+                          "en":  "I\u0027m fine, thank you.",
+                          "vi":  "Mình khỏe, cảm ơn bạn."
+                      },
+                      {
+                          "id":  "s_t01_how_are_you_3",
+                          "en":  "How are you, Mom?",
+                          "vi":  "Mẹ có khỏe không ạ?"
+                      },
+                      {
+                          "id":  "s_t01_how_are_you_4",
+                          "en":  "I\u0027m fine, thank you.",
+                          "vi":  "Mẹ khỏe, cảm ơn con."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_goodbye_later",
+        "topic":  "t01",
+        "pattern":  "Goodbye! See you later.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_goodbye_later_1",
+                          "en":  "Goodbye, Grandma!",
+                          "vi":  "Tạm biệt bà ạ!"
+                      },
+                      {
+                          "id":  "s_t01_goodbye_later_2",
+                          "en":  "See you later, Grandpa!",
+                          "vi":  "Lát nữa gặp lại ông ạ!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_nice_to_meet",
+        "topic":  "t01",
+        "pattern":  "Nice to meet you.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_nice_to_meet_1",
+                          "en":  "Nice to meet you, Ben.",
+                          "vi":  "Rất vui được gặp bạn, Ben."
+                      },
+                      {
+                          "id":  "s_t01_nice_to_meet_2",
+                          "en":  "Nice to meet you, Lily.",
+                          "vi":  "Rất vui được gặp bạn, Lily."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_thank_you_welcome",
+        "topic":  "t01",
+        "pattern":  "Thank you. → You\u0027re welcome.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_thank_you_welcome_1",
+                          "en":  "Thank you, Dad.",
+                          "vi":  "Con cảm ơn bố."
+                      },
+                      {
+                          "id":  "s_t01_thank_you_welcome_2",
+                          "en":  "You\u0027re welcome, Ben.",
+                          "vi":  "Không có gì, Ben."
+                      },
+                      {
+                          "id":  "s_t01_thank_you_welcome_3",
+                          "en":  "Thank you, Mom.",
+                          "vi":  "Con cảm ơn mẹ."
+                      },
+                      {
+                          "id":  "s_t01_thank_you_welcome_4",
+                          "en":  "You\u0027re welcome, Lily.",
+                          "vi":  "Không có gì, Lily."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_sorry_ok",
+        "topic":  "t01",
+        "pattern":  "Sorry! → That\u0027s OK.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_sorry_ok_1",
+                          "en":  "Sorry, Ben!",
+                          "vi":  "Mình xin lỗi, Ben!"
+                      },
+                      {
+                          "id":  "s_t01_sorry_ok_2",
+                          "en":  "That\u0027s OK, Lily.",
+                          "vi":  "Không sao đâu, Lily."
+                      },
+                      {
+                          "id":  "s_t01_sorry_ok_3",
+                          "en":  "Sorry, Mom!",
+                          "vi":  "Con xin lỗi mẹ!"
+                      },
+                      {
+                          "id":  "s_t01_sorry_ok_4",
+                          "en":  "That\u0027s OK, Ben.",
+                          "vi":  "Không sao đâu, Ben."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t02_how_old",
+        "topic":  "t02",
+        "pattern":  "How old are you? → I\u0027m six.",
+        "lines":  [
+                      {
+                          "id":  "s_t02_how_old_1",
+                          "en":  "How old are you?",
+                          "vi":  "Bạn mấy tuổi?"
+                      },
+                      {
+                          "id":  "s_t02_how_old_2",
+                          "en":  "I\u0027m six.",
+                          "vi":  "Mình sáu tuổi."
+                      },
+                      {
+                          "id":  "s_t02_how_old_3",
+                          "en":  "How old is your sister?",
+                          "vi":  "Em gái bạn mấy tuổi?"
+                      },
+                      {
+                          "id":  "s_t02_how_old_4",
+                          "en":  "She\u0027s seven.",
+                          "vi":  "Em ấy bảy tuổi."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t02_how_many",
+        "topic":  "t02",
+        "pattern":  "How many ___? → ___ (number).",
+        "lines":  [
+                      {
+                          "id":  "s_t02_how_many_1",
+                          "en":  "How many cats?",
+                          "vi":  "Có bao nhiêu con mèo?"
+                      },
+                      {
+                          "id":  "s_t02_how_many_2",
+                          "en":  "Three cats.",
+                          "vi":  "Ba con mèo."
+                      },
+                      {
+                          "id":  "s_t02_how_many_3",
+                          "en":  "How many pencils?",
+                          "vi":  "Có bao nhiêu cây bút chì?"
+                      },
+                      {
+                          "id":  "s_t02_how_many_4",
+                          "en":  "Five pencils.",
+                          "vi":  "Năm cây bút chì."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t02_lets_count",
+        "topic":  "t02",
+        "pattern":  "Let\u0027s count!",
+        "lines":  [
+                      {
+                          "id":  "s_t02_lets_count_1",
+                          "en":  "Let\u0027s count the red balls!",
+                          "vi":  "Mình cùng đếm những quả bóng đỏ nhé!"
+                      },
+                      {
+                          "id":  "s_t02_lets_count_2",
+                          "en":  "Let\u0027s count the blue cars!",
+                          "vi":  "Mình cùng đếm những chiếc xe màu xanh nhé!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t03_what_color",
+        "topic":  "t03",
+        "pattern":  "What color is it? → It\u0027s red.",
+        "lines":  [
+                      {
+                          "id":  "s_t03_what_color_1",
+                          "en":  "What color is it?",
+                          "vi":  "Nó có màu gì?"
+                      },
+                      {
+                          "id":  "s_t03_what_color_2",
+                          "en":  "It\u0027s red.",
+                          "vi":  "Nó màu đỏ."
+                      },
+                      {
+                          "id":  "s_t03_what_color_3",
+                          "en":  "What color is the bag?",
+                          "vi":  "Chiếc cặp màu gì?"
+                      },
+                      {
+                          "id":  "s_t03_what_color_4",
+                          "en":  "It\u0027s blue.",
+                          "vi":  "Nó màu xanh dương."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t03_favorite_color",
+        "topic":  "t03",
+        "pattern":  "What\u0027s your favorite color? → I like blue.",
+        "lines":  [
+                      {
+                          "id":  "s_t03_favorite_color_1",
+                          "en":  "What\u0027s your favorite color?",
+                          "vi":  "Bạn thích màu nào nhất?"
+                      },
+                      {
+                          "id":  "s_t03_favorite_color_2",
+                          "en":  "I like blue.",
+                          "vi":  "Mình thích màu xanh dương."
+                      },
+                      {
+                          "id":  "s_t03_favorite_color_3",
+                          "en":  "What\u0027s your favorite color?",
+                          "vi":  "Bạn thích màu nào nhất?"
+                      },
+                      {
+                          "id":  "s_t03_favorite_color_4",
+                          "en":  "I like pink.",
+                          "vi":  "Mình thích màu hồng."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t04_what_shape",
+        "topic":  "t04",
+        "pattern":  "What shape is it? → It\u0027s a circle.",
+        "lines":  [
+                      {
+                          "id":  "s_t04_what_shape_1",
+                          "en":  "What shape is it?",
+                          "vi":  "Đó là hình gì?"
+                      },
+                      {
+                          "id":  "s_t04_what_shape_2",
+                          "en":  "It\u0027s a circle.",
+                          "vi":  "Đó là hình tròn."
+                      },
+                      {
+                          "id":  "s_t04_what_shape_3",
+                          "en":  "What shape is the window?",
+                          "vi":  "Cửa sổ có hình gì?"
+                      },
+                      {
+                          "id":  "s_t04_what_shape_4",
+                          "en":  "It\u0027s a square.",
+                          "vi":  "Nó là hình vuông."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t05_whats_this",
+        "topic":  "t05",
+        "pattern":  "What\u0027s this? → It\u0027s a ___.",
+        "lines":  [
+                      {
+                          "id":  "s_t05_whats_this_1",
+                          "en":  "What\u0027s this?",
+                          "vi":  "Đây là cái gì?"
+                      },
+                      {
+                          "id":  "s_t05_whats_this_2",
+                          "en":  "It\u0027s a pencil.",
+                          "vi":  "Đó là cây bút chì."
+                      },
+                      {
+                          "id":  "s_t05_whats_this_3",
+                          "en":  "What\u0027s this?",
+                          "vi":  "Đây là cái gì?"
+                      },
+                      {
+                          "id":  "s_t05_whats_this_4",
+                          "en":  "It\u0027s a ruler.",
+                          "vi":  "Đó là cây thước."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t05_is_this_book",
+        "topic":  "t05",
+        "pattern":  "Is this a book? → Yes, it is. / No, it isn\u0027t.",
+        "lines":  [
+                      {
+                          "id":  "s_t05_is_this_book_1",
+                          "en":  "Is this a book?",
+                          "vi":  "Đây có phải là quyển sách không?"
+                      },
+                      {
+                          "id":  "s_t05_is_this_book_2",
+                          "en":  "Yes, it is.",
+                          "vi":  "Đúng rồi."
+                      },
+                      {
+                          "id":  "s_t05_is_this_book_3",
+                          "en":  "Is this a book?",
+                          "vi":  "Đây có phải là quyển sách không?"
+                      },
+                      {
+                          "id":  "s_t05_is_this_book_4",
+                          "en":  "No, it isn\u0027t. It\u0027s a notebook.",
+                          "vi":  "Không, đây là quyển vở."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t05_i_have_ruler",
+        "topic":  "t05",
+        "pattern":  "I have a ruler.",
+        "lines":  [
+                      {
+                          "id":  "s_t05_i_have_ruler_1",
+                          "en":  "I have a ruler.",
+                          "vi":  "Mình có một cây thước."
+                      },
+                      {
+                          "id":  "s_t05_i_have_ruler_2",
+                          "en":  "I have a blue ruler.",
+                          "vi":  "Mình có một cây thước màu xanh dương."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t05_borrow_eraser",
+        "topic":  "t05",
+        "pattern":  "May I borrow your eraser?",
+        "lines":  [
+                      {
+                          "id":  "s_t05_borrow_eraser_1",
+                          "en":  "May I borrow your eraser?",
+                          "vi":  "Mình mượn cục tẩy của bạn được không?"
+                      },
+                      {
+                          "id":  "s_t05_borrow_eraser_2",
+                          "en":  "May I borrow your pencil?",
+                          "vi":  "Mình mượn bút chì của bạn được không?"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_stand_up",
+        "topic":  "t06",
+        "pattern":  "Stand up, please.",
+        "lines":  [
+                      {
+                          "id":  "s_t06_stand_up_1",
+                          "en":  "Stand up, please.",
+                          "vi":  "Em đứng lên nhé."
+                      },
+                      {
+                          "id":  "s_t06_stand_up_2",
+                          "en":  "Stand up, Ben, please.",
+                          "vi":  "Ben, em đứng lên nhé."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_may_come_in",
+        "topic":  "t06",
+        "pattern":  "May I come in?",
+        "lines":  [
+                      {
+                          "id":  "s_t06_may_come_in_1",
+                          "en":  "May I come in, Teacher?",
+                          "vi":  "Thưa cô, em vào lớp được không ạ?"
+                      },
+                      {
+                          "id":  "s_t06_may_come_in_2",
+                          "en":  "May I come in, Dad?",
+                          "vi":  "Bố ơi, con vào được không ạ?"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_may_go_out",
+        "topic":  "t06",
+        "pattern":  "May I go out? → Yes, you can.",
+        "lines":  [
+                      {
+                          "id":  "s_t06_may_go_out_1",
+                          "en":  "May I go out?",
+                          "vi":  "Em ra ngoài được không ạ?"
+                      },
+                      {
+                          "id":  "s_t06_may_go_out_2",
+                          "en":  "Yes, you can.",
+                          "vi":  "Được, em ra ngoài đi."
+                      },
+                      {
+                          "id":  "s_t06_may_go_out_3",
+                          "en":  "May I go out, Teacher?",
+                          "vi":  "Thưa cô, em ra ngoài được không ạ?"
+                      },
+                      {
+                          "id":  "s_t06_may_go_out_4",
+                          "en":  "Yes, you can.",
+                          "vi":  "Được, em ra ngoài đi."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_open_book",
+        "topic":  "t06",
+        "pattern":  "Open your book.",
+        "lines":  [
+                      {
+                          "id":  "s_t06_open_book_1",
+                          "en":  "Open your book, please.",
+                          "vi":  "Em mở sách ra nhé."
+                      },
+                      {
+                          "id":  "s_t06_open_book_2",
+                          "en":  "Open your notebook, please.",
+                          "vi":  "Em mở vở ra nhé."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_dont_understand",
+        "topic":  "t06",
+        "pattern":  "I don\u0027t understand.",
+        "lines":  [
+                      {
+                          "id":  "s_t06_dont_understand_1",
+                          "en":  "I don\u0027t understand, Teacher.",
+                          "vi":  "Thưa cô, em chưa hiểu ạ."
+                      },
+                      {
+                          "id":  "s_t06_dont_understand_2",
+                          "en":  "I don\u0027t understand this word.",
+                          "vi":  "Mình chưa hiểu từ này."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_say_again",
+        "topic":  "t06",
+        "pattern":  "Can you say it again?",
+        "lines":  [
+                      {
+                          "id":  "s_t06_say_again_1",
+                          "en":  "Can you say it again, please?",
+                          "vi":  "Bạn nói lại được không?"
+                      },
+                      {
+                          "id":  "s_t06_say_again_2",
+                          "en":  "Can you say my name again?",
+                          "vi":  "Bạn nói lại tên mình được không?"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t07_my_nose",
+        "topic":  "t07",
+        "pattern":  "This is my nose.",
+        "lines":  [
+                      {
+                          "id":  "s_t07_my_nose_1",
+                          "en":  "This is my nose.",
+                          "vi":  "Đây là mũi của mình."
+                      },
+                      {
+                          "id":  "s_t07_my_nose_2",
+                          "en":  "This is my ear.",
+                          "vi":  "Đây là tai của mình."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t07_touch_head",
+        "topic":  "t07",
+        "pattern":  "Touch your head.",
+        "lines":  [
+                      {
+                          "id":  "s_t07_touch_head_1",
+                          "en":  "Touch your head, please.",
+                          "vi":  "Em chạm vào đầu mình nhé."
+                      },
+                      {
+                          "id":  "s_t07_touch_head_2",
+                          "en":  "Touch your nose, please.",
+                          "vi":  "Em chạm vào mũi mình nhé."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t07_tummy_hurts",
+        "topic":  "t07",
+        "pattern":  "My tummy hurts.",
+        "lines":  [
+                      {
+                          "id":  "s_t07_tummy_hurts_1",
+                          "en":  "My tummy hurts.",
+                          "vi":  "Mình đau bụng."
+                      },
+                      {
+                          "id":  "s_t07_tummy_hurts_2",
+                          "en":  "My head hurts.",
+                          "vi":  "Mình đau đầu."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t08_whos_this",
+        "topic":  "t08",
+        "pattern":  "Who\u0027s this? → This is my mom.",
+        "lines":  [
+                      {
+                          "id":  "s_t08_whos_this_1",
+                          "en":  "Who\u0027s this?",
+                          "vi":  "Đây là ai?"
+                      },
+                      {
+                          "id":  "s_t08_whos_this_2",
+                          "en":  "This is my mom.",
+                          "vi":  "Đây là mẹ mình."
+                      },
+                      {
+                          "id":  "s_t08_whos_this_3",
+                          "en":  "Who\u0027s this?",
+                          "vi":  "Đây là ai?"
+                      },
+                      {
+                          "id":  "s_t08_whos_this_4",
+                          "en":  "This is my dad.",
+                          "vi":  "Đây là bố mình."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t08_whos_she_he",
+        "topic":  "t08",
+        "pattern":  "Who\u0027s she/he? → She\u0027s my sister.",
+        "lines":  [
+                      {
+                          "id":  "s_t08_whos_she_he_1",
+                          "en":  "Who\u0027s she?",
+                          "vi":  "Cô ấy là ai?"
+                      },
+                      {
+                          "id":  "s_t08_whos_she_he_2",
+                          "en":  "She\u0027s my sister.",
+                          "vi":  "Đó là chị gái mình."
+                      },
+                      {
+                          "id":  "s_t08_whos_she_he_3",
+                          "en":  "Who\u0027s he?",
+                          "vi":  "Chú ấy là ai?"
+                      },
+                      {
+                          "id":  "s_t08_whos_she_he_4",
+                          "en":  "He\u0027s my uncle.",
+                          "vi":  "Đó là chú của mình."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t09_i_have_ball",
+        "topic":  "t09",
+        "pattern":  "I have a ball.",
+        "lines":  [
+                      {
+                          "id":  "s_t09_i_have_ball_1",
+                          "en":  "I have a ball.",
+                          "vi":  "Mình có một quả bóng."
+                      },
+                      {
+                          "id":  "s_t09_i_have_ball_2",
+                          "en":  "I have a red kite.",
+                          "vi":  "Mình có một chiếc diều màu đỏ."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t09_have_kite",
+        "topic":  "t09",
+        "pattern":  "Do you have a kite? → Yes, I do. / No, I don\u0027t.",
+        "lines":  [
+                      {
+                          "id":  "s_t09_have_kite_1",
+                          "en":  "Do you have a kite?",
+                          "vi":  "Bạn có diều không?"
+                      },
+                      {
+                          "id":  "s_t09_have_kite_2",
+                          "en":  "Yes, I do.",
+                          "vi":  "Có, mình có."
+                      },
+                      {
+                          "id":  "s_t09_have_kite_3",
+                          "en":  "Do you have a robot?",
+                          "vi":  "Bạn có rô-bốt không?"
+                      },
+                      {
+                          "id":  "s_t09_have_kite_4",
+                          "en":  "No, I don\u0027t.",
+                          "vi":  "Không, mình không có."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t09_lets_play",
+        "topic":  "t09",
+        "pattern":  "Let\u0027s play!",
+        "lines":  [
+                      {
+                          "id":  "s_t09_lets_play_1",
+                          "en":  "Let\u0027s play with the ball!",
+                          "vi":  "Mình cùng chơi bóng nhé!"
+                      },
+                      {
+                          "id":  "s_t09_lets_play_2",
+                          "en":  "Let\u0027s play hide and seek!",
+                          "vi":  "Mình cùng chơi trốn tìm nhé!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t11_whats_that",
+        "topic":  "t11",
+        "pattern":  "What\u0027s that? → It\u0027s a tiger.",
+        "lines":  [
+                      {
+                          "id":  "s_t11_whats_that_1",
+                          "en":  "What\u0027s that?",
+                          "vi":  "Đằng kia là con gì?"
+                      },
+                      {
+                          "id":  "s_t11_whats_that_2",
+                          "en":  "It\u0027s a tiger.",
+                          "vi":  "Đó là con hổ."
+                      },
+                      {
+                          "id":  "s_t11_whats_that_3",
+                          "en":  "What\u0027s that?",
+                          "vi":  "Đằng kia là con gì?"
+                      },
+                      {
+                          "id":  "s_t11_whats_that_4",
+                          "en":  "It\u0027s a panda.",
+                          "vi":  "Đó là gấu trúc."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t10_animal_big_can_run",
+        "topic":  "t10",
+        "pattern":  "It\u0027s big. It can run.",
+        "lines":  [
+                      {
+                          "id":  "s_t10_animal_big_can_run_1",
+                          "en":  "It\u0027s big. It can run.",
+                          "vi":  "Nó to. Nó có thể chạy."
+                      },
+                      {
+                          "id":  "s_t10_animal_big_can_run_2",
+                          "en":  "It\u0027s small. It can swim.",
+                          "vi":  "Nó nhỏ. Nó có thể bơi."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t10_like_cats",
+        "topic":  "t10",
+        "pattern":  "I like cats.",
+        "lines":  [
+                      {
+                          "id":  "s_t10_like_cats_1",
+                          "en":  "I like cats.",
+                          "vi":  "Mình thích mèo."
+                      },
+                      {
+                          "id":  "s_t10_like_cats_2",
+                          "en":  "I like rabbits.",
+                          "vi":  "Mình thích thỏ."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t12_hungry",
+        "topic":  "t12",
+        "pattern":  "I\u0027m hungry.",
+        "lines":  [
+                      {
+                          "id":  "s_t12_hungry_1",
+                          "en":  "I\u0027m hungry.",
+                          "vi":  "Mình đói rồi."
+                      },
+                      {
+                          "id":  "s_t12_hungry_2",
+                          "en":  "I\u0027m hungry after school.",
+                          "vi":  "Mình đói sau giờ học."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t12_what_want",
+        "topic":  "t12",
+        "pattern":  "What do you want? → I want rice, please.",
+        "lines":  [
+                      {
+                          "id":  "s_t12_what_want_1",
+                          "en":  "What do you want?",
+                          "vi":  "Bạn muốn ăn gì?"
+                      },
+                      {
+                          "id":  "s_t12_what_want_2",
+                          "en":  "I want rice, please.",
+                          "vi":  "Mình muốn ăn cơm ạ."
+                      },
+                      {
+                          "id":  "s_t12_what_want_3",
+                          "en":  "What do you want?",
+                          "vi":  "Bạn muốn ăn gì?"
+                      },
+                      {
+                          "id":  "s_t12_what_want_4",
+                          "en":  "I want soup, please.",
+                          "vi":  "Mình muốn ăn súp ạ."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t13_like_apples",
+        "topic":  "t13",
+        "pattern":  "Do you like apples? → Yes, I do. / No, I don\u0027t.",
+        "lines":  [
+                      {
+                          "id":  "s_t13_like_apples_1",
+                          "en":  "Do you like apples?",
+                          "vi":  "Bạn thích táo không?"
+                      },
+                      {
+                          "id":  "s_t13_like_apples_2",
+                          "en":  "Yes, I do.",
+                          "vi":  "Có, mình thích."
+                      },
+                      {
+                          "id":  "s_t13_like_apples_3",
+                          "en":  "Do you like lemons?",
+                          "vi":  "Bạn thích chanh không?"
+                      },
+                      {
+                          "id":  "s_t13_like_apples_4",
+                          "en":  "No, I don\u0027t.",
+                          "vi":  "Không, mình không thích."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t12_yummy",
+        "topic":  "t12",
+        "pattern":  "Yummy!",
+        "lines":  [
+                      {
+                          "id":  "s_t12_yummy_1",
+                          "en":  "Yummy! This cake is good!",
+                          "vi":  "Ngon quá! Bánh này ngon thật!"
+                      },
+                      {
+                          "id":  "s_t12_yummy_2",
+                          "en":  "Yummy! I like this soup!",
+                          "vi":  "Ngon quá! Mình thích món súp này!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t13_have_water",
+        "topic":  "t13",
+        "pattern":  "Can I have some water, please?",
+        "lines":  [
+                      {
+                          "id":  "s_t13_have_water_1",
+                          "en":  "Can I have some water, please?",
+                          "vi":  "Cho mình xin ít nước được không ạ?"
+                      },
+                      {
+                          "id":  "s_t13_have_water_2",
+                          "en":  "Can I have some milk, please?",
+                          "vi":  "Cho mình xin ít sữa được không ạ?"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t14_wearing_hat",
+        "topic":  "t14",
+        "pattern":  "I\u0027m wearing a hat.",
+        "lines":  [
+                      {
+                          "id":  "s_t14_wearing_hat_1",
+                          "en":  "I\u0027m wearing a hat.",
+                          "vi":  "Mình đang đội mũ."
+                      },
+                      {
+                          "id":  "s_t14_wearing_hat_2",
+                          "en":  "I\u0027m wearing a blue shirt.",
+                          "vi":  "Mình đang mặc áo sơ mi màu xanh dương."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t14_put_on_shoes",
+        "topic":  "t14",
+        "pattern":  "Put on your shoes.",
+        "lines":  [
+                      {
+                          "id":  "s_t14_put_on_shoes_1",
+                          "en":  "Put on your shoes, please.",
+                          "vi":  "Con mang giày vào nhé."
+                      },
+                      {
+                          "id":  "s_t14_put_on_shoes_2",
+                          "en":  "Put on your coat, please.",
+                          "vi":  "Con mặc áo khoác vào nhé."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t15_where_cat",
+        "topic":  "t15",
+        "pattern":  "Where is the cat? → It\u0027s in the box.",
+        "lines":  [
+                      {
+                          "id":  "s_t15_where_cat_1",
+                          "en":  "Where is the cat?",
+                          "vi":  "Con mèo ở đâu?"
+                      },
+                      {
+                          "id":  "s_t15_where_cat_2",
+                          "en":  "It\u0027s in the box.",
+                          "vi":  "Nó ở trong hộp."
+                      },
+                      {
+                          "id":  "s_t15_where_cat_3",
+                          "en":  "Where is the dog?",
+                          "vi":  "Con chó ở đâu?"
+                      },
+                      {
+                          "id":  "s_t15_where_cat_4",
+                          "en":  "It\u0027s under the table.",
+                          "vi":  "Nó ở dưới bàn."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t15_my_bedroom",
+        "topic":  "t15",
+        "pattern":  "This is my bedroom.",
+        "lines":  [
+                      {
+                          "id":  "s_t15_my_bedroom_1",
+                          "en":  "This is my bedroom.",
+                          "vi":  "Đây là phòng ngủ của mình."
+                      },
+                      {
+                          "id":  "s_t15_my_bedroom_2",
+                          "en":  "This is my kitchen.",
+                          "vi":  "Đây là nhà bếp của mình."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t16_how_feel",
+        "topic":  "t16",
+        "pattern":  "How do you feel? → I\u0027m happy.",
+        "lines":  [
+                      {
+                          "id":  "s_t16_how_feel_1",
+                          "en":  "How do you feel?",
+                          "vi":  "Bạn cảm thấy thế nào?"
+                      },
+                      {
+                          "id":  "s_t16_how_feel_2",
+                          "en":  "I\u0027m happy.",
+                          "vi":  "Mình vui."
+                      },
+                      {
+                          "id":  "s_t16_how_feel_3",
+                          "en":  "How do you feel today?",
+                          "vi":  "Hôm nay bạn cảm thấy thế nào?"
+                      },
+                      {
+                          "id":  "s_t16_how_feel_4",
+                          "en":  "I\u0027m tired.",
+                          "vi":  "Mình mệt."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t16_are_ok",
+        "topic":  "t16",
+        "pattern":  "Are you OK?",
+        "lines":  [
+                      {
+                          "id":  "s_t16_are_ok_1",
+                          "en":  "Are you OK, Ben?",
+                          "vi":  "Ben, bạn ổn chứ?"
+                      },
+                      {
+                          "id":  "s_t16_are_ok_2",
+                          "en":  "Are you OK, Lily?",
+                          "vi":  "Lily, bạn ổn chứ?"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t17_weather_like",
+        "topic":  "t17",
+        "pattern":  "What\u0027s the weather like? → It\u0027s sunny.",
+        "lines":  [
+                      {
+                          "id":  "s_t17_weather_like_1",
+                          "en":  "What\u0027s the weather like?",
+                          "vi":  "Thời tiết thế nào?"
+                      },
+                      {
+                          "id":  "s_t17_weather_like_2",
+                          "en":  "It\u0027s sunny.",
+                          "vi":  "Trời nắng."
+                      },
+                      {
+                          "id":  "s_t17_weather_like_3",
+                          "en":  "What\u0027s the weather like today?",
+                          "vi":  "Hôm nay thời tiết thế nào?"
+                      },
+                      {
+                          "id":  "s_t17_weather_like_4",
+                          "en":  "It\u0027s rainy.",
+                          "vi":  "Trời mưa."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t17_cold_coat",
+        "topic":  "t17",
+        "pattern":  "It\u0027s cold. Put on your coat.",
+        "lines":  [
+                      {
+                          "id":  "s_t17_cold_coat_1",
+                          "en":  "It\u0027s cold. Put on your coat.",
+                          "vi":  "Trời lạnh. Con mặc áo khoác vào nhé."
+                      },
+                      {
+                          "id":  "s_t17_cold_coat_2",
+                          "en":  "It\u0027s hot. Put on your hat.",
+                          "vi":  "Trời nóng. Con đội mũ vào nhé."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t18_what_he_do",
+        "topic":  "t18",
+        "pattern":  "What does he do? → He\u0027s a doctor.",
+        "lines":  [
+                      {
+                          "id":  "s_t18_what_he_do_1",
+                          "en":  "What does he do?",
+                          "vi":  "Chú ấy làm nghề gì?"
+                      },
+                      {
+                          "id":  "s_t18_what_he_do_2",
+                          "en":  "He\u0027s a doctor.",
+                          "vi":  "Chú ấy là bác sĩ."
+                      },
+                      {
+                          "id":  "s_t18_what_he_do_3",
+                          "en":  "What does she do?",
+                          "vi":  "Cô ấy làm nghề gì?"
+                      },
+                      {
+                          "id":  "s_t18_what_he_do_4",
+                          "en":  "She\u0027s a nurse.",
+                          "vi":  "Cô ấy là y tá."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t18_be_pilot",
+        "topic":  "t18",
+        "pattern":  "I want to be a pilot.",
+        "lines":  [
+                      {
+                          "id":  "s_t18_be_pilot_1",
+                          "en":  "I want to be a pilot.",
+                          "vi":  "Mình muốn làm phi công."
+                      },
+                      {
+                          "id":  "s_t18_be_pilot_2",
+                          "en":  "I want to be a vet.",
+                          "vi":  "Mình muốn làm bác sĩ thú y."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t19_go_school",
+        "topic":  "t19",
+        "pattern":  "How do you go to school? → I go to school by bus.",
+        "lines":  [
+                      {
+                          "id":  "s_t19_go_school_1",
+                          "en":  "How do you go to school?",
+                          "vi":  "Bạn đến trường bằng gì?"
+                      },
+                      {
+                          "id":  "s_t19_go_school_2",
+                          "en":  "I go to school by bus.",
+                          "vi":  "Mình đến trường bằng xe buýt."
+                      },
+                      {
+                          "id":  "s_t19_go_school_3",
+                          "en":  "How do you go to school?",
+                          "vi":  "Bạn đến trường bằng gì?"
+                      },
+                      {
+                          "id":  "s_t19_go_school_4",
+                          "en":  "I go to school by bike.",
+                          "vi":  "Mình đến trường bằng xe đạp."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t20_lets_go_park",
+        "topic":  "t20",
+        "pattern":  "Let\u0027s go to the park!",
+        "lines":  [
+                      {
+                          "id":  "s_t20_lets_go_park_1",
+                          "en":  "Let\u0027s go to the park!",
+                          "vi":  "Mình đến công viên nhé!"
+                      },
+                      {
+                          "id":  "s_t20_lets_go_park_2",
+                          "en":  "Let\u0027s go to the beach!",
+                          "vi":  "Mình ra bãi biển nhé!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t20_where_going",
+        "topic":  "t20",
+        "pattern":  "Where are you going? → I\u0027m going to the library.",
+        "lines":  [
+                      {
+                          "id":  "s_t20_where_going_1",
+                          "en":  "Where are you going?",
+                          "vi":  "Bạn đang đi đâu?"
+                      },
+                      {
+                          "id":  "s_t20_where_going_2",
+                          "en":  "I\u0027m going to the library.",
+                          "vi":  "Mình đang đến thư viện."
+                      },
+                      {
+                          "id":  "s_t20_where_going_3",
+                          "en":  "Where are you going?",
+                          "vi":  "Bạn đang đi đâu?"
+                      },
+                      {
+                          "id":  "s_t20_where_going_4",
+                          "en":  "I\u0027m going to the park.",
+                          "vi":  "Mình đang đến công viên."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t21_what_time",
+        "topic":  "t21",
+        "pattern":  "What time is it? → It\u0027s seven o\u0027clock.",
+        "lines":  [
+                      {
+                          "id":  "s_t21_what_time_1",
+                          "en":  "What time is it?",
+                          "vi":  "Mấy giờ rồi?"
+                      },
+                      {
+                          "id":  "s_t21_what_time_2",
+                          "en":  "It\u0027s seven o\u0027clock.",
+                          "vi":  "Bảy giờ rồi."
+                      },
+                      {
+                          "id":  "s_t21_what_time_3",
+                          "en":  "What time is it?",
+                          "vi":  "Mấy giờ rồi?"
+                      },
+                      {
+                          "id":  "s_t21_what_time_4",
+                          "en":  "It\u0027s eight o\u0027clock.",
+                          "vi":  "Tám giờ rồi."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t21_get_up_six",
+        "topic":  "t21",
+        "pattern":  "I get up at six.",
+        "lines":  [
+                      {
+                          "id":  "s_t21_get_up_six_1",
+                          "en":  "I get up at six.",
+                          "vi":  "Mình thức dậy lúc sáu giờ."
+                      },
+                      {
+                          "id":  "s_t21_get_up_six_2",
+                          "en":  "I get up at seven.",
+                          "vi":  "Mình thức dậy lúc bảy giờ."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t21_brush_teeth",
+        "topic":  "t21",
+        "pattern":  "I brush my teeth every day.",
+        "lines":  [
+                      {
+                          "id":  "s_t21_brush_teeth_1",
+                          "en":  "I brush my teeth every day.",
+                          "vi":  "Mình đánh răng mỗi ngày."
+                      },
+                      {
+                          "id":  "s_t21_brush_teeth_2",
+                          "en":  "I wash my face every day.",
+                          "vi":  "Mình rửa mặt mỗi ngày."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t22_can_swim",
+        "topic":  "t22",
+        "pattern":  "Can you swim? → Yes, I can. / No, I can\u0027t.",
+        "lines":  [
+                      {
+                          "id":  "s_t22_can_swim_1",
+                          "en":  "Can you swim?",
+                          "vi":  "Bạn biết bơi không?"
+                      },
+                      {
+                          "id":  "s_t22_can_swim_2",
+                          "en":  "Yes, I can.",
+                          "vi":  "Có, mình biết bơi."
+                      },
+                      {
+                          "id":  "s_t22_can_swim_3",
+                          "en":  "Can you fly?",
+                          "vi":  "Bạn biết bay không?"
+                      },
+                      {
+                          "id":  "s_t22_can_swim_4",
+                          "en":  "No, I can\u0027t.",
+                          "vi":  "Không, mình không biết bay."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t22_playing_football",
+        "topic":  "t22",
+        "pattern":  "I like playing football.",
+        "lines":  [
+                      {
+                          "id":  "s_t22_playing_football_1",
+                          "en":  "I like playing football.",
+                          "vi":  "Mình thích chơi bóng đá."
+                      },
+                      {
+                          "id":  "s_t22_playing_football_2",
+                          "en":  "I like playing basketball.",
+                          "vi":  "Mình thích chơi bóng rổ."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t23_its_big",
+        "topic":  "t23",
+        "pattern":  "It\u0027s big.",
+        "lines":  [
+                      {
+                          "id":  "s_t23_its_big_1",
+                          "en":  "It\u0027s big.",
+                          "vi":  "Nó to."
+                      },
+                      {
+                          "id":  "s_t23_its_big_2",
+                          "en":  "It\u0027s small.",
+                          "vi":  "Nó nhỏ."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t23_elephant_mouse",
+        "topic":  "t23",
+        "pattern":  "The elephant is big, but the mouse is small.",
+        "lines":  [
+                      {
+                          "id":  "s_t23_elephant_mouse_1",
+                          "en":  "The elephant is big, but cats are small.",
+                          "vi":  "Con voi to, còn những con mèo thì nhỏ."
+                      },
+                      {
+                          "id":  "s_t23_elephant_mouse_2",
+                          "en":  "The giraffe is tall, but frogs are short.",
+                          "vi":  "Con hươu cao cổ cao, còn những con ếch thì thấp."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t24_there_is_bird",
+        "topic":  "t24",
+        "pattern":  "There is a bird.",
+        "lines":  [
+                      {
+                          "id":  "s_t24_there_is_bird_1",
+                          "en":  "There is a bird.",
+                          "vi":  "Có một con chim."
+                      },
+                      {
+                          "id":  "s_t24_there_is_bird_2",
+                          "en":  "There is a cat in the box.",
+                          "vi":  "Có một con mèo trong hộp."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t24_there_are_cats",
+        "topic":  "t24",
+        "pattern":  "There are two cats.",
+        "lines":  [
+                      {
+                          "id":  "s_t24_there_are_cats_1",
+                          "en":  "There are two cats.",
+                          "vi":  "Có hai con mèo."
+                      },
+                      {
+                          "id":  "s_t24_there_are_cats_2",
+                          "en":  "There are three dogs.",
+                          "vi":  "Có ba con chó."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t24_this_these",
+        "topic":  "t24",
+        "pattern":  "This is my pen. These are my books.",
+        "lines":  [
+                      {
+                          "id":  "s_t24_this_these_1",
+                          "en":  "This is my pen. These are my books.",
+                          "vi":  "Đây là bút của mình. Đây là những quyển sách của mình."
+                      },
+                      {
+                          "id":  "s_t24_this_these_2",
+                          "en":  "This is my bag. These are my pencils.",
+                          "vi":  "Đây là cặp của mình. Đây là những cây bút chì của mình."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_excuse_me",
+        "topic":  "t01",
+        "pattern":  "Excuse me.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_excuse_me_1",
+                          "en":  "Excuse me, Teacher.",
+                          "vi":  "Thưa cô ạ."
+                      },
+                      {
+                          "id":  "s_t01_excuse_me_2",
+                          "en":  "Excuse me, Dad.",
+                          "vi":  "Bố ơi, cho con hỏi ạ."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_help_me",
+        "topic":  "t06",
+        "pattern":  "Help me, please!",
+        "lines":  [
+                      {
+                          "id":  "s_t06_help_me_1",
+                          "en":  "Help me, please!",
+                          "vi":  "Giúp mình với!"
+                      },
+                      {
+                          "id":  "s_t06_help_me_2",
+                          "en":  "Help me with this puzzle, please!",
+                          "vi":  "Giúp mình xếp bộ ghép hình này nhé!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_here_you_are",
+        "topic":  "t01",
+        "pattern":  "Here you are.",
+        "lines":  [
+                      {
+                          "id":  "s_t01_here_you_are_1",
+                          "en":  "Here you are, Mom.",
+                          "vi":  "Của mẹ đây ạ."
+                      },
+                      {
+                          "id":  "s_t01_here_you_are_2",
+                          "en":  "Here you are, Ben.",
+                          "vi":  "Của bạn đây, Ben."
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t01_happy_birthday",
+        "topic":  "t01",
+        "pattern":  "Happy birthday!",
+        "lines":  [
+                      {
+                          "id":  "s_t01_happy_birthday_1",
+                          "en":  "Happy birthday, Lily!",
+                          "vi":  "Chúc mừng sinh nhật Lily!"
+                      },
+                      {
+                          "id":  "s_t01_happy_birthday_2",
+                          "en":  "Happy birthday, Grandma!",
+                          "vi":  "Chúc mừng sinh nhật bà ạ!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_good_job",
+        "topic":  "t06",
+        "pattern":  "Good job!",
+        "lines":  [
+                      {
+                          "id":  "s_t06_good_job_1",
+                          "en":  "Good job, Ben!",
+                          "vi":  "Ben làm tốt lắm!"
+                      },
+                      {
+                          "id":  "s_t06_good_job_2",
+                          "en":  "Good job, Lily!",
+                          "vi":  "Lily làm tốt lắm!"
+                      }
+                  ]
+    },
+    {
+        "id":  "p_t06_be_careful",
+        "topic":  "t06",
+        "pattern":  "Be careful!",
+        "lines":  [
+                      {
+                          "id":  "s_t06_be_careful_1",
+                          "en":  "Be careful on the stairs!",
+                          "vi":  "Cẩn thận khi đi trên cầu thang nhé!"
+                      },
+                      {
+                          "id":  "s_t06_be_careful_2",
+                          "en":  "Be careful with the scissors!",
+                          "vi":  "Cẩn thận khi dùng kéo nhé!"
+                      }
+                  ]
+    }
+]

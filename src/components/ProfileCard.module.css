@@ -1,0 +1,74 @@
+.card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-12);
+  padding: var(--space-12);
+  border-radius: var(--radius-card);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 140ms ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.card:active {
+  transform: translateY(1px);
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: var(--shadow-card);
+  transition: background-color 150ms ease;
+}
+
+.selected .circle {
+  background-color: var(--color-accent);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+  background-color: var(--color-surface);
+}
+
+.plus {
+  font-family: var(--font-title);
+  font-size: 52px;
+  line-height: 1;
+  font-weight: 800;
+  color: var(--color-surface);
+}
+
+.name {
+  font-family: var(--font-title);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+@media (max-width: 767px) {
+  .circle {
+    width: 96px;
+    height: 96px;
+    padding: 8px;
+  }
+
+  .name {
+    font-size: 20px;
+    line-height: 26px;
+  }
+}

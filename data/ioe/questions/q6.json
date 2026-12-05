@@ -1,0 +1,1082 @@
+[
+    {
+        "id":  "q6_0001",
+        "type":  "Q6",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:be",
+        "stem":  "My name ___ Mai.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "am",
+                        "is",
+                        "are",
+                        "be"
+                    ],
+        "answer":  1,
+        "explainVi":  "Chủ ngữ My name là số ít nên dùng is."
+    },
+    {
+        "id":  "q6_0002",
+        "type":  "Q6",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:be",
+        "stem":  "I ___ six years old.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "am",
+                        "is",
+                        "are",
+                        "be"
+                    ],
+        "answer":  0,
+        "explainVi":  "Chủ ngữ I đi với am."
+    },
+    {
+        "id":  "q6_0003",
+        "type":  "Q6",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:be",
+        "stem":  "How ___ you today?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "am",
+                        "is",
+                        "are",
+                        "be"
+                    ],
+        "answer":  2,
+        "explainVi":  "Trong câu hỏi How are you?, you đi với are."
+    },
+    {
+        "id":  "q6_0004",
+        "type":  "Q6",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:pronoun",
+        "stem":  "___ is my friend Ben.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "She",
+                        "He",
+                        "They",
+                        "We"
+                    ],
+        "answer":  1,
+        "explainVi":  "Ben là một bạn nam nên dùng He."
+    },
+    {
+        "id":  "q6_0005",
+        "type":  "Q6",
+        "topic":  "t02",
+        "level":  1,
+        "skill":  "grammar:plural",
+        "stem":  "I have three ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "ball",
+                        "balls",
+                        "a ball",
+                        "balles"
+                    ],
+        "answer":  1,
+        "explainVi":  "Sau three, danh từ ball thêm s."
+    },
+    {
+        "id":  "q6_0006",
+        "type":  "Q6",
+        "topic":  "t02",
+        "level":  1,
+        "skill":  "grammar:number",
+        "stem":  "What number comes after nine?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Eight",
+                        "Ten",
+                        "Seven",
+                        "Six"
+                    ],
+        "answer":  1,
+        "explainVi":  "Số đứng sau nine là ten."
+    },
+    {
+        "id":  "q6_0007",
+        "type":  "Q6",
+        "topic":  "t02",
+        "level":  2,
+        "skill":  "grammar:how_many",
+        "stem":  "___ pencils are in your bag?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "How old",
+                        "How many",
+                        "What color",
+                        "Where"
+                    ],
+        "answer":  1,
+        "explainVi":  "Hỏi số lượng bút chì dùng How many."
+    },
+    {
+        "id":  "q6_0008",
+        "type":  "Q6",
+        "topic":  "t03",
+        "level":  1,
+        "skill":  "grammar:color",
+        "stem":  "The sky is ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "blue",
+                        "green",
+                        "pink",
+                        "brown"
+                    ],
+        "answer":  0,
+        "explainVi":  "Bầu trời ban ngày thường có màu xanh dương."
+    },
+    {
+        "id":  "q6_0009",
+        "type":  "Q6",
+        "topic":  "t03",
+        "level":  2,
+        "skill":  "grammar:be",
+        "stem":  "These flowers ___ yellow.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "is",
+                        "am",
+                        "are",
+                        "be"
+                    ],
+        "answer":  2,
+        "explainVi":  "These flowers là số nhiều nên dùng are."
+    },
+    {
+        "id":  "q6_0010",
+        "type":  "Q6",
+        "topic":  "t04",
+        "level":  1,
+        "skill":  "grammar:a_an",
+        "stem":  "It is ___ oval.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "a",
+                        "an",
+                        "the",
+                        "two"
+                    ],
+        "answer":  1,
+        "explainVi":  "Oval bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+        "id":  "q6_0011",
+        "type":  "Q6",
+        "topic":  "t04",
+        "level":  2,
+        "skill":  "grammar:shape",
+        "stem":  "A ball is ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "square",
+                        "round",
+                        "long",
+                        "flat"
+                    ],
+        "answer":  1,
+        "explainVi":  "Quả bóng có dạng tròn, tức round."
+    },
+    {
+        "id":  "q6_0012",
+        "type":  "Q6",
+        "topic":  "t05",
+        "level":  1,
+        "skill":  "grammar:a_an",
+        "stem":  "I need ___ eraser.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "a",
+                        "an",
+                        "two",
+                        "many"
+                    ],
+        "answer":  1,
+        "explainVi":  "Eraser bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+        "id":  "q6_0013",
+        "type":  "Q6",
+        "topic":  "t05",
+        "level":  1,
+        "skill":  "grammar:this_these",
+        "stem":  "___ is my pencil.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "These",
+                        "Those",
+                        "This",
+                        "They"
+                    ],
+        "answer":  2,
+        "explainVi":  "Nói về một cây bút chì ở gần dùng This."
+    },
+    {
+        "id":  "q6_0014",
+        "type":  "Q6",
+        "topic":  "t05",
+        "level":  2,
+        "skill":  "grammar:this_these",
+        "stem":  "___ are my books here.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This",
+                        "That",
+                        "These",
+                        "It"
+                    ],
+        "answer":  2,
+        "explainVi":  "Nhiều quyển sách ở gần dùng These."
+    },
+    {
+        "id":  "q6_0015",
+        "type":  "Q6",
+        "topic":  "t06",
+        "level":  1,
+        "skill":  "grammar:imperative",
+        "stem":  "Please ___ your book.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "opens",
+                        "open",
+                        "opening",
+                        "opened"
+                    ],
+        "answer":  1,
+        "explainVi":  "Sau please trong câu yêu cầu dùng động từ nguyên mẫu open."
+    },
+    {
+        "id":  "q6_0016",
+        "type":  "Q6",
+        "topic":  "t06",
+        "level":  2,
+        "skill":  "grammar:can",
+        "stem":  "May I come in? Yes, you ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "can",
+                        "are",
+                        "do",
+                        "have"
+                    ],
+        "answer":  0,
+        "explainVi":  "Câu hỏi May I...? có thể đáp Yes, you can."
+    },
+    {
+        "id":  "q6_0017",
+        "type":  "Q6",
+        "topic":  "t07",
+        "level":  1,
+        "skill":  "grammar:body",
+        "stem":  "I hear with my ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "ears",
+                        "eyes",
+                        "nose",
+                        "hands"
+                    ],
+        "answer":  0,
+        "explainVi":  "Tai giúp chúng ta nghe."
+    },
+    {
+        "id":  "q6_0018",
+        "type":  "Q6",
+        "topic":  "t07",
+        "level":  2,
+        "skill":  "grammar:possessive",
+        "stem":  "This is my brother. ___ hair is short.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Her",
+                        "Their",
+                        "His",
+                        "Our"
+                    ],
+        "answer":  2,
+        "explainVi":  "Nói về tóc của anh hoặc em trai dùng His."
+    },
+    {
+        "id":  "q6_0019",
+        "type":  "Q6",
+        "topic":  "t08",
+        "level":  1,
+        "skill":  "grammar:family",
+        "stem":  "My mom\u0027s mother is my ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "aunt",
+                        "grandma",
+                        "sister",
+                        "cousin"
+                    ],
+        "answer":  1,
+        "explainVi":  "Mẹ của mẹ là bà ngoại, tiếng Anh là grandma."
+    },
+    {
+        "id":  "q6_0020",
+        "type":  "Q6",
+        "topic":  "t08",
+        "level":  2,
+        "skill":  "grammar:pronoun",
+        "stem":  "My sister is seven. ___ likes to sing.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "He",
+                        "She",
+                        "It",
+                        "They"
+                    ],
+        "answer":  1,
+        "explainVi":  "My sister là một bé gái nên thay bằng She."
+    },
+    {
+        "id":  "q6_0021",
+        "type":  "Q6",
+        "topic":  "t09",
+        "level":  1,
+        "skill":  "grammar:have",
+        "stem":  "I ___ a red kite.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "has",
+                        "have",
+                        "having",
+                        "had"
+                    ],
+        "answer":  1,
+        "explainVi":  "Ở thì hiện tại, I đi với have."
+    },
+    {
+        "id":  "q6_0022",
+        "type":  "Q6",
+        "topic":  "t09",
+        "level":  2,
+        "skill":  "grammar:question",
+        "stem":  "___ you have a ball?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Are",
+                        "Do",
+                        "Is",
+                        "Can"
+                    ],
+        "answer":  1,
+        "explainVi":  "Câu hỏi về sở hữu dùng Do you have...?"
+    },
+    {
+        "id":  "q6_0023",
+        "type":  "Q6",
+        "topic":  "t10",
+        "level":  1,
+        "skill":  "grammar:plural",
+        "stem":  "Two ___ are sleeping.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "cat",
+                        "cats",
+                        "cat\u0027s",
+                        "cates"
+                    ],
+        "answer":  1,
+        "explainVi":  "Sau Two, cat chuyển thành cats."
+    },
+    {
+        "id":  "q6_0024",
+        "type":  "Q6",
+        "topic":  "t10",
+        "level":  2,
+        "skill":  "grammar:can",
+        "stem":  "A fish ___ swim.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "can",
+                        "can\u0027t",
+                        "are",
+                        "have"
+                    ],
+        "answer":  0,
+        "explainVi":  "Cá biết bơi nên dùng can."
+    },
+    {
+        "id":  "q6_0025",
+        "type":  "Q6",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "grammar:a_an",
+        "stem":  "I see ___ elephant.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "a",
+                        "an",
+                        "two",
+                        "some"
+                    ],
+        "answer":  1,
+        "explainVi":  "Elephant bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+        "id":  "q6_0026",
+        "type":  "Q6",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "grammar:plural",
+        "stem":  "There are three ___ at the zoo.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "monkey",
+                        "monkeys",
+                        "monkies",
+                        "monkey\u0027s"
+                    ],
+        "answer":  1,
+        "explainVi":  "Số nhiều của monkey là monkeys."
+    },
+    {
+        "id":  "q6_0027",
+        "type":  "Q6",
+        "topic":  "t12",
+        "level":  1,
+        "skill":  "grammar:like",
+        "stem":  "Do you like cake? Yes, I ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "am",
+                        "do",
+                        "can",
+                        "have"
+                    ],
+        "answer":  1,
+        "explainVi":  "Câu hỏi Do you like...? đáp Yes, I do."
+    },
+    {
+        "id":  "q6_0028",
+        "type":  "Q6",
+        "topic":  "t12",
+        "level":  2,
+        "skill":  "grammar:some",
+        "stem":  "Can I have ___ soup, please?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "a",
+                        "an",
+                        "some",
+                        "many"
+                    ],
+        "answer":  2,
+        "explainVi":  "Soup không đếm được; lời xin dùng some."
+    },
+    {
+        "id":  "q6_0029",
+        "type":  "Q6",
+        "topic":  "t13",
+        "level":  1,
+        "skill":  "grammar:a_an",
+        "stem":  "She eats ___ apple.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "a",
+                        "an",
+                        "some",
+                        "many"
+                    ],
+        "answer":  1,
+        "explainVi":  "Apple bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+        "id":  "q6_0030",
+        "type":  "Q6",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "grammar:plural",
+        "stem":  "I have two ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "mango",
+                        "mangos",
+                        "mangoes",
+                        "mango\u0027s"
+                    ],
+        "answer":  2,
+        "explainVi":  "Số nhiều thường dùng của mango là mangoes."
+    },
+    {
+        "id":  "q6_0031",
+        "type":  "Q6",
+        "topic":  "t14",
+        "level":  1,
+        "skill":  "grammar:wearing",
+        "stem":  "I am ___ a blue hat.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "wear",
+                        "wears",
+                        "wearing",
+                        "wore"
+                    ],
+        "answer":  2,
+        "explainVi":  "Sau am để nói đang mặc hoặc đội, dùng wearing."
+    },
+    {
+        "id":  "q6_0032",
+        "type":  "Q6",
+        "topic":  "t14",
+        "level":  2,
+        "skill":  "grammar:possessive",
+        "stem":  "These are Lily\u0027s shoes. They are ___ shoes.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "his",
+                        "her",
+                        "their",
+                        "our"
+                    ],
+        "answer":  1,
+        "explainVi":  "Lily là một bé gái; giày của bạn ấy là her shoes."
+    },
+    {
+        "id":  "q6_0033",
+        "type":  "Q6",
+        "topic":  "t15",
+        "level":  1,
+        "skill":  "grammar:preposition",
+        "stem":  "The cat is ___ the box, not outside it.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "in",
+                        "on",
+                        "behind",
+                        "next to"
+                    ],
+        "answer":  0,
+        "explainVi":  "Con mèo ở bên trong hộp nên dùng in."
+    },
+    {
+        "id":  "q6_0034",
+        "type":  "Q6",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "grammar:there_is",
+        "stem":  "There ___ a lamp on the table.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "are",
+                        "is",
+                        "am",
+                        "be"
+                    ],
+        "answer":  1,
+        "explainVi":  "A lamp là một đồ vật nên dùng There is."
+    },
+    {
+        "id":  "q6_0035",
+        "type":  "Q6",
+        "topic":  "t16",
+        "level":  1,
+        "skill":  "grammar:feeling",
+        "stem":  "I want water. I am ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "hungry",
+                        "thirsty",
+                        "sleepy",
+                        "angry"
+                    ],
+        "answer":  1,
+        "explainVi":  "Muốn uống nước là đang khát, thirsty."
+    },
+    {
+        "id":  "q6_0036",
+        "type":  "Q6",
+        "topic":  "t16",
+        "level":  2,
+        "skill":  "grammar:be",
+        "stem":  "My friends ___ happy today.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "is",
+                        "am",
+                        "are",
+                        "be"
+                    ],
+        "answer":  2,
+        "explainVi":  "My friends là số nhiều nên dùng are."
+    },
+    {
+        "id":  "q6_0037",
+        "type":  "Q6",
+        "topic":  "t17",
+        "level":  1,
+        "skill":  "grammar:weather",
+        "stem":  "It is raining. Take an ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "umbrella",
+                        "hat",
+                        "eraser",
+                        "apple"
+                    ],
+        "answer":  0,
+        "explainVi":  "Trời mưa thì cần ô, umbrella."
+    },
+    {
+        "id":  "q6_0038",
+        "type":  "Q6",
+        "topic":  "t17",
+        "level":  2,
+        "skill":  "grammar:weather",
+        "stem":  "The sun is shining. It is ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "snowy",
+                        "rainy",
+                        "sunny",
+                        "windy"
+                    ],
+        "answer":  2,
+        "explainVi":  "Mặt trời chiếu sáng báo thời tiết sunny."
+    },
+    {
+        "id":  "q6_0039",
+        "type":  "Q6",
+        "topic":  "t18",
+        "level":  1,
+        "skill":  "grammar:job",
+        "stem":  "A ___ helps sick people at the hospital.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "farmer",
+                        "doctor",
+                        "pilot",
+                        "driver"
+                    ],
+        "answer":  1,
+        "explainVi":  "Bác sĩ giúp người bệnh ở bệnh viện."
+    },
+    {
+        "id":  "q6_0040",
+        "type":  "Q6",
+        "topic":  "t18",
+        "level":  2,
+        "skill":  "grammar:be",
+        "stem":  "My dad ___ a cook.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "am",
+                        "are",
+                        "is",
+                        "be"
+                    ],
+        "answer":  2,
+        "explainVi":  "My dad là một người nên dùng is."
+    },
+    {
+        "id":  "q6_0041",
+        "type":  "Q6",
+        "topic":  "t19",
+        "level":  1,
+        "skill":  "grammar:transport",
+        "stem":  "I go to school ___ bus.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "on",
+                        "at",
+                        "by",
+                        "in"
+                    ],
+        "answer":  2,
+        "explainVi":  "Nói phương tiện đi lại dùng by bus."
+    },
+    {
+        "id":  "q6_0042",
+        "type":  "Q6",
+        "topic":  "t19",
+        "level":  2,
+        "skill":  "grammar:question",
+        "stem":  "How ___ you go to school?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "do",
+                        "does",
+                        "is",
+                        "are"
+                    ],
+        "answer":  0,
+        "explainVi":  "Với you, câu hỏi hiện tại dùng do."
+    },
+    {
+        "id":  "q6_0043",
+        "type":  "Q6",
+        "topic":  "t20",
+        "level":  1,
+        "skill":  "grammar:place",
+        "stem":  "We read books at the ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "library",
+                        "hospital",
+                        "bakery",
+                        "bank"
+                    ],
+        "answer":  0,
+        "explainVi":  "Thư viện là nơi đọc sách."
+    },
+    {
+        "id":  "q6_0044",
+        "type":  "Q6",
+        "topic":  "t20",
+        "level":  2,
+        "skill":  "grammar:preposition",
+        "stem":  "The park is next ___ the school.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "at",
+                        "to",
+                        "on",
+                        "in"
+                    ],
+        "answer":  1,
+        "explainVi":  "Cụm giới từ đúng là next to."
+    },
+    {
+        "id":  "q6_0045",
+        "type":  "Q6",
+        "topic":  "t21",
+        "level":  1,
+        "skill":  "grammar:daily",
+        "stem":  "I brush my ___ every morning.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "teeth",
+                        "hair",
+                        "hands",
+                        "face"
+                    ],
+        "answer":  0,
+        "explainVi":  "Cụm hoạt động hằng ngày là brush my teeth."
+    },
+    {
+        "id":  "q6_0046",
+        "type":  "Q6",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:time",
+        "stem":  "I get up ___ seven o\u0027clock.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "in",
+                        "on",
+                        "at",
+                        "by"
+                    ],
+        "answer":  2,
+        "explainVi":  "Trước giờ cụ thể dùng at."
+    },
+    {
+        "id":  "q6_0047",
+        "type":  "Q6",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:subject_verb",
+        "stem":  "She ___ breakfast at seven.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "have",
+                        "has",
+                        "having",
+                        "had"
+                    ],
+        "answer":  1,
+        "explainVi":  "Chủ ngữ She ở hiện tại đi với has."
+    },
+    {
+        "id":  "q6_0048",
+        "type":  "Q6",
+        "topic":  "t21",
+        "level":  3,
+        "skill":  "grammar:negative",
+        "stem":  "I ___ watch TV before school.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "doesn\u0027t",
+                        "don\u0027t",
+                        "isn\u0027t",
+                        "aren\u0027t"
+                    ],
+        "answer":  1,
+        "explainVi":  "Chủ ngữ I phủ định động từ thường bằng don\u0027t."
+    },
+    {
+        "id":  "q6_0049",
+        "type":  "Q6",
+        "topic":  "t22",
+        "level":  1,
+        "skill":  "grammar:can",
+        "stem":  "Can you swim? Yes, I ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "do",
+                        "am",
+                        "can",
+                        "have"
+                    ],
+        "answer":  2,
+        "explainVi":  "Câu hỏi Can you...? đáp Yes, I can."
+    },
+    {
+        "id":  "q6_0050",
+        "type":  "Q6",
+        "topic":  "t22",
+        "level":  2,
+        "skill":  "grammar:like_ing",
+        "stem":  "I like ___ football with my friends.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "play",
+                        "plays",
+                        "playing",
+                        "played"
+                    ],
+        "answer":  2,
+        "explainVi":  "Sau like có thể dùng động từ thêm ing: playing."
+    },
+    {
+        "id":  "q6_0051",
+        "type":  "Q6",
+        "topic":  "t22",
+        "level":  2,
+        "skill":  "grammar:imperative",
+        "stem":  "Please ___ the ball to me.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "throws",
+                        "throw",
+                        "throwing",
+                        "threw"
+                    ],
+        "answer":  1,
+        "explainVi":  "Sau please trong lời yêu cầu dùng throw."
+    },
+    {
+        "id":  "q6_0052",
+        "type":  "Q6",
+        "topic":  "t23",
+        "level":  1,
+        "skill":  "grammar:opposite",
+        "stem":  "The bag is not heavy. It is ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "light",
+                        "hard",
+                        "loud",
+                        "old"
+                    ],
+        "answer":  0,
+        "explainVi":  "Trái nghĩa với heavy là light."
+    },
+    {
+        "id":  "q6_0053",
+        "type":  "Q6",
+        "topic":  "t23",
+        "level":  2,
+        "skill":  "grammar:adjective",
+        "stem":  "This is a ___ puppy.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "cutes",
+                        "cute",
+                        "cutely",
+                        "cuter"
+                    ],
+        "answer":  1,
+        "explainVi":  "Trước danh từ puppy dùng tính từ cute."
+    },
+    {
+        "id":  "q6_0054",
+        "type":  "Q6",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "grammar:opposite",
+        "stem":  "The door is not open. It is ___.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "clean",
+                        "full",
+                        "closed",
+                        "soft"
+                    ],
+        "answer":  2,
+        "explainVi":  "Trái nghĩa của open là closed."
+    },
+    {
+        "id":  "q6_0055",
+        "type":  "Q6",
+        "topic":  "t24",
+        "level":  1,
+        "skill":  "grammar:article",
+        "stem":  "I see ___ dog in the garden.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "a",
+                        "an",
+                        "are",
+                        "many"
+                    ],
+        "answer":  0,
+        "explainVi":  "Dog bắt đầu bằng âm phụ âm; một con chó dùng a."
+    },
+    {
+        "id":  "q6_0056",
+        "type":  "Q6",
+        "topic":  "t24",
+        "level":  1,
+        "skill":  "grammar:preposition",
+        "stem":  "The ball is ___ the table, below it.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "on",
+                        "under",
+                        "in",
+                        "next to"
+                    ],
+        "answer":  1,
+        "explainVi":  "Ở phía dưới bàn dùng under."
+    },
+    {
+        "id":  "q6_0057",
+        "type":  "Q6",
+        "topic":  "t24",
+        "level":  2,
+        "skill":  "grammar:there_are",
+        "stem":  "There ___ two birds in the tree.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "is",
+                        "am",
+                        "are",
+                        "be"
+                    ],
+        "answer":  2,
+        "explainVi":  "Two birds là số nhiều nên dùng There are."
+    },
+    {
+        "id":  "q6_0058",
+        "type":  "Q6",
+        "topic":  "t24",
+        "level":  2,
+        "skill":  "grammar:question",
+        "stem":  "___ is your teacher? Ms. Lan.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "What",
+                        "Where",
+                        "Who",
+                        "How"
+                    ],
+        "answer":  2,
+        "explainVi":  "Hỏi về người dùng Who."
+    },
+    {
+        "id":  "q6_0059",
+        "type":  "Q6",
+        "topic":  "t24",
+        "level":  2,
+        "skill":  "grammar:question",
+        "stem":  "___ is my pencil? It is on the desk.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Who",
+                        "Where",
+                        "What",
+                        "How old"
+                    ],
+        "answer":  1,
+        "explainVi":  "Hỏi vị trí của bút chì dùng Where."
+    },
+    {
+        "id":  "q6_0060",
+        "type":  "Q6",
+        "topic":  "t24",
+        "level":  3,
+        "skill":  "grammar:demonstrative",
+        "stem":  "___ are my shoes over there.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This",
+                        "That",
+                        "These",
+                        "Those"
+                    ],
+        "answer":  3,
+        "explainVi":  "Nhiều đôi giày ở xa dùng Those."
+    }
+]

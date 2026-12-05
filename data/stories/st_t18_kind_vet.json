@@ -1,0 +1,173 @@
+{
+    "id":  "st_t18_kind_vet",
+    "topic":  "t18",
+    "title":  "The Kind Vet",
+    "knownWordRatio":  0.952,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t18_kind_vet/1.webp",
+                      "imagePrompt":  "A puppy rests on a soft blanket with its owner nearby, with no text.",
+                      "text":  "A puppy feels sick.",
+                      "words":  [
+                                    "a",
+                                    "puppy",
+                                    "sick"
+                                ],
+                      "audio":  "audio/stories/st_t18_kind_vet_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t18_kind_vet/2.webp",
+                      "imagePrompt":  "A kind veterinarian gently examines the puppy in a clean clinic, with no text.",
+                      "text":  "The vet can help the puppy.",
+                      "words":  [
+                                    "can",
+                                    "help",
+                                    "puppy",
+                                    "the",
+                                    "vet"
+                                ],
+                      "audio":  "audio/stories/st_t18_kind_vet_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t18_kind_vet/3.webp",
+                      "imagePrompt":  "The puppy eats a little food and looks lively beside its owner, with no text.",
+                      "text":  "The puppy can eat and play.",
+                      "words":  [
+                                    "and",
+                                    "can",
+                                    "eat",
+                                    "play",
+                                    "puppy",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t18_kind_vet_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t18_kind_vet/4.webp",
+                      "imagePrompt":  "The owner thanks the vet while the healthy puppy wags its tail, with no text.",
+                      "text":  "Thank you, vet! Happy puppy!",
+                      "words":  [
+                                    "happy",
+                                    "puppy",
+                                    "thank",
+                                    "vet",
+                                    "you"
+                                ],
+                      "audio":  "audio/stories/st_t18_kind_vet_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Who helps the puppy?",
+                     "qVi":  "Ai giúp chú chó con?",
+                     "type":  "who",
+                     "options":  [
+                                     "the vet",
+                                     "the pilot",
+                                     "the cook"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "How does the puppy feel at first?",
+                     "qVi":  "Ban đầu cún con cảm thấy thế nào?",
+                     "type":  "how",
+                     "options":  [
+                                     "hungry",
+                                     "sick",
+                                     "sleepy"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "How does the puppy feel at the end?",
+                     "qVi":  "Cuối truyện cún con cảm thấy thế nào?",
+                     "type":  "how",
+                     "options":  [
+                                     "sad",
+                                     "angry",
+                                     "happy"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Vet and puppy",
+                                   "image":  "img/stories/st_t18_kind_vet/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a vet and puppy"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the clinic"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "help the puppy"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The puppy feels ___.",
+                                  "The vet can ___.",
+                                  "Now the puppy can ___."
+                              ],
+                   "level2":  [
+                                  "puppy",
+                                  "sick",
+                                  "vet",
+                                  "play"
+                              ]
+               }
+}

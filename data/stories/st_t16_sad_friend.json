@@ -1,0 +1,174 @@
+{
+    "id":  "st_t16_sad_friend",
+    "topic":  "t16",
+    "title":  "A Sad Friend",
+    "knownWordRatio":  0.957,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t16_sad_friend/1.webp",
+                      "imagePrompt":  "A girl sits quietly on a park bench with a sad face, with no text.",
+                      "text":  "A sad girl at the park.",
+                      "words":  [
+                                    "a",
+                                    "girl",
+                                    "park",
+                                    "sad",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t16_sad_friend_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t16_sad_friend/2.webp",
+                      "imagePrompt":  "Another child sits beside her and asks kindly, with no text or speech bubbles.",
+                      "text":  "A friend can help. Play ball?",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "can",
+                                    "friend",
+                                    "help",
+                                    "play"
+                                ],
+                      "audio":  "audio/stories/st_t16_sad_friend_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t16_sad_friend/3.webp",
+                      "imagePrompt":  "The two children play a gentle ball game nearby, with no text.",
+                      "text":  "The friends can play ball.",
+                      "words":  [
+                                    "ball",
+                                    "can",
+                                    "play",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t16_sad_friend_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t16_sad_friend/4.webp",
+                      "imagePrompt":  "The girl smiles with her friend after their game, with no text.",
+                      "text":  "A happy girl and a friend.",
+                      "words":  [
+                                    "a",
+                                    "and",
+                                    "friend",
+                                    "girl",
+                                    "happy"
+                                ],
+                      "audio":  "audio/stories/st_t16_sad_friend_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "How does the girl feel at the end?",
+                     "qVi":  "Cuối truyện bạn gái cảm thấy thế nào?",
+                     "type":  "how",
+                     "options":  [
+                                     "sad",
+                                     "angry",
+                                     "happy"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Who helps the sad girl?",
+                     "qVi":  "Ai giúp bạn gái đang buồn?",
+                     "type":  "who",
+                     "options":  [
+                                     "a friend",
+                                     "a vet",
+                                     "a pilot"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "What do the friends play?",
+                     "qVi":  "Hai người bạn chơi gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "chess",
+                                     "ball",
+                                     "cards"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Friends",
+                                   "image":  "img/stories/st_t16_sad_friend/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "two friends"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the park"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "talk and play"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "A girl feels ___.",
+                                  "The friends can ___.",
+                                  "Now the girl feels ___."
+                              ],
+                   "level2":  [
+                                  "sad",
+                                  "friend",
+                                  "play",
+                                  "happy"
+                              ]
+               }
+}

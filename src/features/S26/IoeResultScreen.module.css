@@ -1,0 +1,286 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.reportShell {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.summaryBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding: var(--space-12) var(--space-16);
+  border-radius: var(--radius-card);
+  background: linear-gradient(135deg, #eef6ff 0%, #fff6da 100%);
+  border: 2px solid #cfe3fb;
+}
+
+.scoreLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.trophyImg {
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+}
+
+.badgeGood,
+.badgeTry {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.badgeGood {
+  background-color: #dff7e8;
+  color: #156d3c;
+}
+
+.badgeTry {
+  background-color: #fff0d4;
+  color: #8c5200;
+}
+
+.scoreLine {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-8);
+  margin-top: 2px;
+}
+
+.bigScore {
+  font-family: var(--font-title);
+  font-size: 40px;
+  line-height: 44px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.pctText {
+  font-family: var(--font-title);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.summaryMeta {
+  margin: 2px 0 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  color: var(--color-text-muted);
+}
+
+.mascotBox {
+  flex-shrink: 0;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: var(--space-16);
+  align-items: stretch;
+}
+
+.chartCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.chartCard > figure {
+  height: 100%;
+}
+
+.skillsCard {
+  background-color: #ffffff;
+  border-radius: var(--radius-card);
+  border: 2px solid #d4e4f7;
+  padding: var(--space-16);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.skillsTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.skillsList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skillItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  padding: 6px 10px;
+  border-radius: 14px;
+  background-color: #f7faff;
+  border: 1px solid #dfecfb;
+}
+
+.skillRank {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ffb020;
+  color: #1f2a44;
+  font-family: var(--font-title);
+  font-size: 16px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.skillInfo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.skillName {
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.skillHint {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--color-text-muted);
+}
+
+.skillPracticeBtn {
+  min-height: 40px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #2f80ed;
+  background-color: #ffffff;
+  color: #2f80ed;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.skillPracticeBtn:hover {
+  background-color: #2f80ed;
+  color: #ffffff;
+}
+
+.bottomActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-16);
+  }
+}
+
+@media (max-width: 1023px) {
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-16);
+  }
+
+  .reportShell {
+    padding: var(--space-16);
+  }
+
+  .summaryBanner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bigScore {
+    font-size: 32px;
+    line-height: 36px;
+  }
+
+  .summaryMeta {
+    font-size: 16px;
+  }
+
+  .bottomActions {
+    justify-content: stretch;
+  }
+
+  .bottomActions > button {
+    flex: 1 1 100%;
+    min-width: 0 !important;
+  }
+}

@@ -1,0 +1,254 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.stageTabsBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.stageTabs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.stageTab {
+  min-height: 54px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #d5e6ff;
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.stageTabActive {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-card);
+}
+
+.walletPill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  background-color: #fff5d6;
+  border: 3px solid #ffd470;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.starIcon {
+  width: 28px;
+  height: 28px;
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: minmax(340px, 1.15fr) minmax(0, 1fr);
+  gap: var(--space-24);
+  align-items: stretch;
+  flex: 1;
+}
+
+.habitatCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.speechBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: #eef7ff;
+  border: 2px solid #cbe2ff;
+}
+
+.speechText {
+  margin: 0;
+  font-family: var(--font-word);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.petFrame {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.petSvg {
+  width: 100%;
+  max-height: 410px;
+  height: auto;
+}
+
+.careCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.growthCard {
+  background-color: #f6fbff;
+  border: 3px solid #d5e8fb;
+  border-radius: var(--radius-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.growthHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.petName {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.pointsBadge {
+  padding: 4px 14px;
+  border-radius: var(--radius-pill);
+  background-color: #eafaf0;
+  border: 2px solid #86efac;
+  font-size: 18px;
+  font-weight: 800;
+  color: #166534;
+}
+
+.petDesc {
+  margin: 0 0 4px;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.careActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.careBtnInner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-12);
+}
+
+.careIcon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-16);
+  }
+
+  .mainGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-16);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .cardShell {
+    padding: var(--space-16);
+  }
+
+  .stageTab {
+    min-height: 48px;
+    padding: 6px 12px;
+    font-size: 16px;
+  }
+
+  .speechText {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .careActions button {
+    width: 100%;
+  }
+}

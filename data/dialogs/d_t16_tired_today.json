@@ -1,0 +1,52 @@
+{
+    "id":  "d_t16_tired_today",
+    "topic":  "t16",
+    "title":  "A Tired Morning",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t16_tired_today.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t16_tired_today_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Bạn trông mệt quá, Ben. Bạn có ổn không?",
+                      "en":  "You look tired, Ben. Are you OK?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t16_tired_today_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Mình mệt, nhưng vẫn ổn.",
+                      "en":  "I am tired, but I am OK.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t16_tired_today_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Chúng mình ngồi nghỉ một lát nhé.",
+                      "en":  "Let\u0027s sit down for a minute.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "It is a pencil case.",
+                                       "The elephant is big.",
+                                       "I am tired, but I am OK."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

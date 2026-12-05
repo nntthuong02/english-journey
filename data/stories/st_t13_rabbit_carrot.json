@@ -1,0 +1,172 @@
+{
+    "id":  "st_t13_rabbit_carrot",
+    "topic":  "t13",
+    "title":  "A Carrot for Rabbit",
+    "knownWordRatio":  0.952,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t13_rabbit_carrot/1.webp",
+                      "imagePrompt":  "A white rabbit sits near a vegetable patch in a sunny garden, with no text.",
+                      "text":  "A rabbit in the garden.",
+                      "words":  [
+                                    "a",
+                                    "garden",
+                                    "in",
+                                    "rabbit",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t13_rabbit_carrot_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t13_rabbit_carrot/2.webp",
+                      "imagePrompt":  "The rabbit notices a big orange carrot beside green leaves, with no text.",
+                      "text":  "Look! A big carrot.",
+                      "words":  [
+                                    "a",
+                                    "big",
+                                    "carrot",
+                                    "look"
+                                ],
+                      "audio":  "audio/stories/st_t13_rabbit_carrot_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t13_rabbit_carrot/3.webp",
+                      "imagePrompt":  "The rabbit nibbles the carrot gently in the garden, with no text.",
+                      "text":  "The rabbit can eat the carrot.",
+                      "words":  [
+                                    "can",
+                                    "carrot",
+                                    "eat",
+                                    "rabbit",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t13_rabbit_carrot_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t13_rabbit_carrot/4.webp",
+                      "imagePrompt":  "The rabbit shares a smaller carrot with another rabbit, with no text.",
+                      "text":  "A small carrot for a friend.",
+                      "words":  [
+                                    "a",
+                                    "carrot",
+                                    "friend",
+                                    "small"
+                                ],
+                      "audio":  "audio/stories/st_t13_rabbit_carrot_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What does the rabbit eat?",
+                     "qVi":  "Thỏ ăn gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "an apple",
+                                     "a carrot",
+                                     "corn"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Who gets a small carrot?",
+                     "qVi":  "Ai nhận củ cà rốt nhỏ?",
+                     "type":  "who",
+                     "options":  [
+                                     "the vet",
+                                     "a friend",
+                                     "the teacher"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Where is the rabbit?",
+                     "qVi":  "Thỏ ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "at school",
+                                     "in the kitchen",
+                                     "in the garden"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Rabbit",
+                                   "image":  "img/stories/st_t13_rabbit_carrot/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "two rabbits"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the garden"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "eat and share carrots"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "A rabbit in the ___.",
+                                  "The rabbit can eat a ___.",
+                                  "A small carrot for a ___."
+                              ],
+                   "level2":  [
+                                  "garden",
+                                  "carrot",
+                                  "eat",
+                                  "friend"
+                              ]
+               }
+}

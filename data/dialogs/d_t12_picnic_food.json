@@ -1,0 +1,52 @@
+{
+    "id":  "d_t12_picnic_food",
+    "topic":  "t12",
+    "title":  "A Picnic in the Park",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t12_picnic_food.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t12_picnic_food_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Bạn mang gì cho buổi dã ngoại của chúng mình?",
+                      "en":  "What did you bring for our picnic?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t12_picnic_food_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Mình mang bánh mì và phô mai.",
+                      "en":  "I brought bread and cheese.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t12_picnic_food_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Tuyệt! Mình mang táo.",
+                      "en":  "Great! I brought apples.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "My desk is blue.",
+                                       "The bus is here.",
+                                       "I brought bread and cheese."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

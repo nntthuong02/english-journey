@@ -1,0 +1,52 @@
+{
+    "id":  "d_t03_blue_crayon",
+    "topic":  "t03",
+    "title":  "The Blue Crayon",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t03_blue_crayon.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t03_blue_crayon_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Bút sáp màu xanh của mình đâu rồi?",
+                      "en":  "Where is my blue crayon?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t03_blue_crayon_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Nó ở bên cạnh quyển sách của bạn.",
+                      "en":  "It is next to your book.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t03_blue_crayon_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "À, mình thấy rồi. Cảm ơn bạn!",
+                      "en":  "Oh, I see it. Thank you!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "It is next to your book.",
+                                       "I am six.",
+                                       "The cat can jump."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

@@ -1,0 +1,430 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.levelTabs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.levelTab {
+  min-height: 56px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #d5e6ff;
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.levelTabActive {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-card);
+}
+
+.praiseToggleBtn {
+  min-height: 56px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-accent);
+  background-color: #fff6dc;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.sceneStrip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.sceneCard {
+  position: relative;
+  padding: 6px;
+  border-radius: var(--radius-card);
+  background-color: #eef8ff;
+  border: 2px solid #cfe2ff;
+  box-shadow: var(--shadow-card);
+}
+
+.sceneNum {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  font-family: var(--font-title);
+  font-size: 16px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sceneSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.workGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 1fr);
+  gap: var(--space-24);
+  align-items: stretch;
+}
+
+.promptColumn,
+.recordColumn {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-12);
+  min-width: 0;
+}
+
+.promptCard {
+  flex: 1;
+  padding: var(--space-16);
+  border-radius: var(--radius-card);
+  background-color: #fff9ec;
+  border: 2px solid #ffe08a;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.sectionLabel {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.sentenceList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.sentenceItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.sentenceBtn {
+  flex: 1;
+  min-height: 54px;
+  padding: 8px 14px;
+  border-radius: var(--radius-12);
+  border: 2px solid #e4edf8;
+  background-color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sentenceActive {
+  border-color: var(--color-primary);
+  background-color: #eef6ff;
+}
+
+.sentenceText {
+  font-family: var(--font-word);
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.blankPill {
+  display: inline-block;
+  min-width: 64px;
+  padding: 0 10px;
+  margin: 0 2px;
+  border-radius: var(--radius-pill);
+  background-color: #ffe380;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.keywordTray {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.keywordChip {
+  min-height: 48px;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-primary);
+  background-color: #ffffff;
+  color: var(--color-primary);
+  font-family: var(--font-word);
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.level2Grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.level2WordCard {
+  min-height: var(--touch-min);
+  padding: 12px 18px;
+  border-radius: var(--radius-card);
+  border: 3px solid #cfe2ff;
+  background-color: #ffffff;
+  box-shadow: var(--shadow-card);
+  font-family: var(--font-word);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.level2WordCard:hover {
+  border-color: var(--color-primary);
+}
+
+.level3Card {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.level3Title {
+  margin: 0 0 6px;
+  font-family: var(--font-title);
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.level3Sub {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.recordBox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  padding: var(--space-16);
+  border-radius: var(--radius-card);
+  background-color: #f4f8ff;
+  border: 2px solid #cfe2ff;
+}
+
+.recordInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.recordTitle {
+  font-family: var(--font-ui);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.recordHint {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.praiseCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  padding: 12px 16px;
+  border-radius: var(--radius-card);
+  background-color: #fff9e6;
+  border: 3px solid var(--color-accent);
+  box-shadow: var(--shadow-card);
+}
+
+.praiseBody {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.praiseTag {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 800;
+  color: #b56800;
+}
+
+.starsPicker {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.starBtn {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #ffe08a;
+  background-color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.4;
+}
+
+.starBtnActive {
+  opacity: 1;
+  border-color: var(--color-accent);
+  background-color: #fff4cc;
+  box-shadow: var(--shadow-card);
+}
+
+.starImg {
+  width: 32px;
+  height: 32px;
+}
+
+.praiseNote {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ctaRow {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-24);
+  }
+
+  .sceneStrip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-24);
+  }
+
+  .cardShell {
+    padding: var(--space-16);
+    border-radius: var(--radius-card);
+  }
+
+  .levelTab,
+  .praiseToggleBtn {
+    min-height: var(--touch-min-mobile);
+    font-size: 15px;
+    padding: 6px 12px;
+  }
+
+  .level2Grid {
+    grid-template-columns: 1fr;
+  }
+
+  .level3Card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ctaRow > button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,1078 @@
+[
+    {
+        "id":  "q10_0001",
+        "type":  "Q10",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "Lily says, \"Hello, Ben!\" What does Lily say?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Hello.",
+                        "Goodbye.",
+                        "Sorry.",
+                        "Thank you."
+                    ],
+        "answer":  0,
+        "explainVi":  "Lily chào Ben bằng Hello."
+    },
+    {
+        "id":  "q10_0002",
+        "type":  "Q10",
+        "topic":  "t02",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "Ben has two red balls and one blue ball. How many balls does Ben have?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "One.",
+                        "Two.",
+                        "Three.",
+                        "Four."
+                    ],
+        "answer":  2,
+        "explainVi":  "Hai cộng một là ba quả bóng."
+    },
+    {
+        "id":  "q10_0003",
+        "type":  "Q10",
+        "topic":  "t03",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "The kite is yellow. The balloon is pink. What is pink?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The kite.",
+                        "The balloon.",
+                        "The car.",
+                        "The bag."
+                    ],
+        "answer":  1,
+        "explainVi":  "Đoạn văn nói quả bóng bay màu hồng."
+    },
+    {
+        "id":  "q10_0004",
+        "type":  "Q10",
+        "topic":  "t04",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "I draw a circle and a square. Which shape is round?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The square.",
+                        "The line.",
+                        "The circle.",
+                        "The triangle."
+                    ],
+        "answer":  2,
+        "explainVi":  "Hình tròn là circle."
+    },
+    {
+        "id":  "q10_0005",
+        "type":  "Q10",
+        "topic":  "t05",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "My pencil is in my bag. Where is my pencil?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "On the desk.",
+                        "In my bag.",
+                        "Under a chair.",
+                        "By the door."
+                    ],
+        "answer":  1,
+        "explainVi":  "Bút chì nằm trong cặp."
+    },
+    {
+        "id":  "q10_0006",
+        "type":  "Q10",
+        "topic":  "t06",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "The teacher says, \"Stand up, please.\" What should the children do?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Sit down.",
+                        "Open books.",
+                        "Stand up.",
+                        "Go home."
+                    ],
+        "answer":  2,
+        "explainVi":  "Cô yêu cầu các em đứng lên."
+    },
+    {
+        "id":  "q10_0007",
+        "type":  "Q10",
+        "topic":  "t07",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "I smell a flower with my nose. What do I use?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "My ears.",
+                        "My nose.",
+                        "My feet.",
+                        "My hands."
+                    ],
+        "answer":  1,
+        "explainVi":  "Mũi dùng để ngửi hoa."
+    },
+    {
+        "id":  "q10_0008",
+        "type":  "Q10",
+        "topic":  "t08",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "This is my aunt. She is my mom\u0027s sister. Who is she?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "My aunt.",
+                        "My cousin.",
+                        "My grandma.",
+                        "My baby."
+                    ],
+        "answer":  0,
+        "explainVi":  "Chị em gái của mẹ là cô hoặc dì, tức aunt."
+    },
+    {
+        "id":  "q10_0009",
+        "type":  "Q10",
+        "topic":  "t09",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "Mia has a doll and a kite. She flies one toy outside. Which toy is it?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The doll.",
+                        "The kite.",
+                        "The puzzle.",
+                        "The train."
+                    ],
+        "answer":  1,
+        "explainVi":  "Đồ chơi bay ngoài trời là diều."
+    },
+    {
+        "id":  "q10_0010",
+        "type":  "Q10",
+        "topic":  "t10",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "The hen has three chicks. Who is their mother?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The cow.",
+                        "The duck.",
+                        "The hen.",
+                        "The goat."
+                    ],
+        "answer":  2,
+        "explainVi":  "Gà mái là mẹ của các gà con."
+    },
+    {
+        "id":  "q10_0011",
+        "type":  "Q10",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "A dolphin swims in the sea. Can it fly?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Yes, it can.",
+                        "No, it cannot."
+                    ],
+        "answer":  1,
+        "explainVi":  "Cá heo bơi dưới biển, không bay."
+    },
+    {
+        "id":  "q10_0012",
+        "type":  "Q10",
+        "topic":  "t12",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "I eat cereal for breakfast and rice for lunch. What do I eat for lunch?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Cereal.",
+                        "Rice.",
+                        "Soup.",
+                        "Bread."
+                    ],
+        "answer":  1,
+        "explainVi":  "Bữa trưa trong đoạn là cơm."
+    },
+    {
+        "id":  "q10_0013",
+        "type":  "Q10",
+        "topic":  "t13",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "A mango is yellow inside. An apple can be red. Which fruit can be red?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Mango.",
+                        "Apple.",
+                        "Banana.",
+                        "Kiwi."
+                    ],
+        "answer":  1,
+        "explainVi":  "Đoạn nói táo có thể có màu đỏ."
+    },
+    {
+        "id":  "q10_0014",
+        "type":  "Q10",
+        "topic":  "t14",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "It is cold. Ben puts on his coat. Why?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "To stay warm.",
+                        "To go swimming.",
+                        "To eat.",
+                        "To draw."
+                    ],
+        "answer":  0,
+        "explainVi":  "Áo khoác giúp Ben giữ ấm."
+    },
+    {
+        "id":  "q10_0015",
+        "type":  "Q10",
+        "topic":  "t15",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "The cat sleeps on the sofa. Where is the cat?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "In the garden.",
+                        "On the sofa.",
+                        "Under the bed.",
+                        "At school."
+                    ],
+        "answer":  1,
+        "explainVi":  "Con mèo ngủ trên ghế sofa."
+    },
+    {
+        "id":  "q10_0016",
+        "type":  "Q10",
+        "topic":  "t16",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "Mia did not eat lunch. She wants food. How does she feel?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Thirsty.",
+                        "Hungry.",
+                        "Sleepy.",
+                        "Scared."
+                    ],
+        "answer":  1,
+        "explainVi":  "Muốn ăn vì chưa ăn trưa là đói."
+    },
+    {
+        "id":  "q10_0017",
+        "type":  "Q10",
+        "topic":  "t17",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "The sky is gray and rain is falling. What is the weather like?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Sunny.",
+                        "Rainy.",
+                        "Snowy.",
+                        "Windy."
+                    ],
+        "answer":  1,
+        "explainVi":  "Trời đang mưa nên chọn rainy."
+    },
+    {
+        "id":  "q10_0018",
+        "type":  "Q10",
+        "topic":  "t18",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "A vet helps sick animals. Who helps the animals?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A pilot.",
+                        "A vet.",
+                        "A cook.",
+                        "A singer."
+                    ],
+        "answer":  1,
+        "explainVi":  "Bác sĩ thú y là vet."
+    },
+    {
+        "id":  "q10_0019",
+        "type":  "Q10",
+        "topic":  "t19",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "We go to school by bus. What do we ride?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A bike.",
+                        "A bus.",
+                        "A boat.",
+                        "A plane."
+                    ],
+        "answer":  1,
+        "explainVi":  "Đoạn nói đi học bằng xe buýt."
+    },
+    {
+        "id":  "q10_0020",
+        "type":  "Q10",
+        "topic":  "t20",
+        "level":  1,
+        "skill":  "reading:comprehension",
+        "stem":  "Dad buys bread at the bakery. What does he buy?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Bread.",
+                        "Rice.",
+                        "Milk.",
+                        "Books."
+                    ],
+        "answer":  0,
+        "explainVi":  "Bố mua bánh mì."
+    },
+    {
+        "id":  "q10_0021",
+        "type":  "Q10",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "I wake up at six and eat breakfast at seven. What do I do first?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Eat breakfast.",
+                        "Wake up.",
+                        "Go to bed.",
+                        "Watch TV."
+                    ],
+        "answer":  1,
+        "explainVi":  "Sáu giờ thức dậy trước bảy giờ ăn sáng."
+    },
+    {
+        "id":  "q10_0022",
+        "type":  "Q10",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "On Monday we have art. On Tuesday we have music. When do we have music?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Monday.",
+                        "Tuesday.",
+                        "Wednesday.",
+                        "Sunday."
+                    ],
+        "answer":  1,
+        "explainVi":  "Âm nhạc diễn ra vào thứ Ba."
+    },
+    {
+        "id":  "q10_0023",
+        "type":  "Q10",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "My birthday is in July. My sister\u0027s is in May. Whose birthday is earlier?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Mine.",
+                        "My sister\u0027s.",
+                        "Both are the same.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Tháng Năm đến trước tháng Bảy."
+    },
+    {
+        "id":  "q10_0024",
+        "type":  "Q10",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "A week has seven days. Monday is one of them. Is Monday a day?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Yes.",
+                        "No."
+                    ],
+        "answer":  0,
+        "explainVi":  "Monday là một ngày trong tuần."
+    },
+    {
+        "id":  "q10_0025",
+        "type":  "Q10",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "Grandpa arrives at three o\u0027clock. We eat at four. What happens first?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "We eat.",
+                        "Grandpa arrives.",
+                        "We sleep.",
+                        "We study."
+                    ],
+        "answer":  1,
+        "explainVi":  "Ba giờ ông đến trước bốn giờ ăn."
+    },
+    {
+        "id":  "q10_0026",
+        "type":  "Q10",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "An octopus has eight arms. A crab has two claws. Which has eight arms?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The crab.",
+                        "The octopus.",
+                        "The seal.",
+                        "The clam."
+                    ],
+        "answer":  1,
+        "explainVi":  "Bạch tuộc có tám xúc tu."
+    },
+    {
+        "id":  "q10_0027",
+        "type":  "Q10",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "A ladybug sits on a leaf. An ant walks on the ground. Which insect is on the leaf?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The ant.",
+                        "The ladybug.",
+                        "The bee.",
+                        "The beetle."
+                    ],
+        "answer":  1,
+        "explainVi":  "Bọ rùa ở trên lá."
+    },
+    {
+        "id":  "q10_0028",
+        "type":  "Q10",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "The snail moves slowly, but the cheetah runs fast. Which animal is fast?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The snail.",
+                        "The cheetah.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Báo săn chạy nhanh."
+    },
+    {
+        "id":  "q10_0029",
+        "type":  "Q10",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "A seahorse lives in water. A camel lives on land. Which lives in water?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The camel.",
+                        "The seahorse.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Cá ngựa sống dưới nước."
+    },
+    {
+        "id":  "q10_0030",
+        "type":  "Q10",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "A bat rests by day and flies at night. When does it fly?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "In the morning.",
+                        "At night.",
+                        "At noon.",
+                        "Never."
+                    ],
+        "answer":  1,
+        "explainVi":  "Dơi bay vào ban đêm."
+    },
+    {
+        "id":  "q10_0031",
+        "type":  "Q10",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "Mom puts peas in the soup and slices an onion. What does she slice?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Peas.",
+                        "An onion.",
+                        "A plum.",
+                        "A pear."
+                    ],
+        "answer":  1,
+        "explainVi":  "Mẹ thái hành tây."
+    },
+    {
+        "id":  "q10_0032",
+        "type":  "Q10",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "I drink a mango smoothie after school. What is in my drink?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Mango.",
+                        "Cabbage.",
+                        "Pepper.",
+                        "Rice."
+                    ],
+        "answer":  0,
+        "explainVi":  "Sinh tố xoài có xoài."
+    },
+    {
+        "id":  "q10_0033",
+        "type":  "Q10",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "The lemon is sour. The peach is sweet. Which fruit is sweet?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Lemon.",
+                        "Peach.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Đào được mô tả là ngọt."
+    },
+    {
+        "id":  "q10_0034",
+        "type":  "Q10",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "We have blueberries on oatmeal. What goes on the oatmeal?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Peas.",
+                        "Blueberries.",
+                        "Garlic.",
+                        "Olives."
+                    ],
+        "answer":  1,
+        "explainVi":  "Việt quất được đặt lên cháo yến mạch."
+    },
+    {
+        "id":  "q10_0035",
+        "type":  "Q10",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "The avocado has a big seed. The strawberry has small seeds outside. Which has one big seed?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Avocado.",
+                        "Strawberry.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  0,
+        "explainVi":  "Quả bơ có một hạt lớn."
+    },
+    {
+        "id":  "q10_0036",
+        "type":  "Q10",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "I dry my hands with a towel. Then I hang it up. What do I hang?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A cup.",
+                        "A towel.",
+                        "A pan.",
+                        "A plate."
+                    ],
+        "answer":  1,
+        "explainVi":  "Mình treo chiếc khăn sau khi lau tay."
+    },
+    {
+        "id":  "q10_0037",
+        "type":  "Q10",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "Dad puts soup in a bowl and water in a cup. Which holds water?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The bowl.",
+                        "The cup.",
+                        "The pot.",
+                        "The tray."
+                    ],
+        "answer":  1,
+        "explainVi":  "Nước được rót vào cốc."
+    },
+    {
+        "id":  "q10_0038",
+        "type":  "Q10",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "The cake is in the oven. The pot is on the stove. Where is the cake?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "In the oven.",
+                        "In the pot.",
+                        "On the stove.",
+                        "On the tray."
+                    ],
+        "answer":  0,
+        "explainVi":  "Bánh nằm trong lò nướng."
+    },
+    {
+        "id":  "q10_0039",
+        "type":  "Q10",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "The broom is by the door. The bucket is under the sink. What is under the sink?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The broom.",
+                        "The bucket.",
+                        "The door.",
+                        "The rug."
+                    ],
+        "answer":  1,
+        "explainVi":  "Chiếc xô ở dưới bồn rửa."
+    },
+    {
+        "id":  "q10_0040",
+        "type":  "Q10",
+        "topic":  "t15",
+        "level":  2,
+        "skill":  "reading:comprehension",
+        "stem":  "My socks are in the drawer, and my coat is in the closet. Where is my coat?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "In the drawer.",
+                        "In the closet.",
+                        "On the rug.",
+                        "On the bed."
+                    ],
+        "answer":  1,
+        "explainVi":  "Áo khoác ở trong tủ quần áo."
+    },
+    {
+        "id":  "q10_0041",
+        "type":  "Q10",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "A river runs through the valley. We cross it on a bridge. What do we cross?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The forest.",
+                        "The river.",
+                        "The hill.",
+                        "The sky."
+                    ],
+        "answer":  1,
+        "explainVi":  "Cây cầu bắc qua sông."
+    },
+    {
+        "id":  "q10_0042",
+        "type":  "Q10",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "We climbed a hill and saw an island in the lake. Where is the island?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "In the lake.",
+                        "On the hill.",
+                        "In the forest.",
+                        "In the sky."
+                    ],
+        "answer":  0,
+        "explainVi":  "Đảo nằm trong hồ."
+    },
+    {
+        "id":  "q10_0043",
+        "type":  "Q10",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The tree has roots in the soil and leaves on its branches. Where are the roots?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "On the branches.",
+                        "In the soil.",
+                        "In the sky.",
+                        "In the pond."
+                    ],
+        "answer":  1,
+        "explainVi":  "Rễ cây ở trong đất."
+    },
+    {
+        "id":  "q10_0044",
+        "type":  "Q10",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The desert is dry. The forest has many trees. Which place has many trees?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The desert.",
+                        "The forest.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Rừng có nhiều cây."
+    },
+    {
+        "id":  "q10_0045",
+        "type":  "Q10",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "We can hear the waterfall before we see it. What do we hear?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A waterfall.",
+                        "A bird.",
+                        "A drum.",
+                        "A bus."
+                    ],
+        "answer":  0,
+        "explainVi":  "Đoạn nói nghe thấy thác nước."
+    },
+    {
+        "id":  "q10_0046",
+        "type":  "Q10",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "I cannot spell the word, so I open a dictionary. Why do I open it?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "To count.",
+                        "To find the word.",
+                        "To paint.",
+                        "To sleep."
+                    ],
+        "answer":  1,
+        "explainVi":  "Từ điển giúp tìm cách viết từ."
+    },
+    {
+        "id":  "q10_0047",
+        "type":  "Q10",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "We paint on Thursday and play music on Friday. What do we do on Thursday?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Paint.",
+                        "Sing.",
+                        "Swim.",
+                        "Cook."
+                    ],
+        "answer":  0,
+        "explainVi":  "Thứ Năm chúng mình vẽ tranh."
+    },
+    {
+        "id":  "q10_0048",
+        "type":  "Q10",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The teacher gives us a worksheet with four questions. How many questions are there?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Two.",
+                        "Three.",
+                        "Four.",
+                        "Five."
+                    ],
+        "answer":  2,
+        "explainVi":  "Phiếu bài tập có bốn câu hỏi."
+    },
+    {
+        "id":  "q10_0049",
+        "type":  "Q10",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "I write a sentence in my notebook, then read it aloud. What do I do after writing?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Draw it.",
+                        "Read it aloud.",
+                        "Erase it.",
+                        "Close the book."
+                    ],
+        "answer":  1,
+        "explainVi":  "Sau khi viết, mình đọc câu thành tiếng."
+    },
+    {
+        "id":  "q10_0050",
+        "type":  "Q10",
+        "topic":  "t05",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "Art is before lunch, and math is after lunch. Which class is earlier?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Math.",
+                        "Art.",
+                        "They start together.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Mỹ thuật học trước bữa trưa."
+    },
+    {
+        "id":  "q10_0051",
+        "type":  "Q10",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "My brother plays chess while I practice the violin. Who plays the violin?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "My brother.",
+                        "I do.",
+                        "Both of us.",
+                        "Grandpa."
+                    ],
+        "answer":  1,
+        "explainVi":  "Người kể chuyện tập đàn vi ô lông."
+    },
+    {
+        "id":  "q10_0052",
+        "type":  "Q10",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The flute is small. The drum is big. Which instrument is big?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The flute.",
+                        "The drum.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Trống được mô tả là lớn."
+    },
+    {
+        "id":  "q10_0053",
+        "type":  "Q10",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "We camp by the lake on Saturday and fish there on Sunday. When do we fish?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Friday.",
+                        "Saturday.",
+                        "Sunday.",
+                        "Monday."
+                    ],
+        "answer":  2,
+        "explainVi":  "Câu cuối nói câu cá vào Chủ nhật."
+    },
+    {
+        "id":  "q10_0054",
+        "type":  "Q10",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "Mia likes origami. She folds a paper bird. What does she make?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A paper bird.",
+                        "A clay cat.",
+                        "A kite.",
+                        "A wooden boat."
+                    ],
+        "answer":  0,
+        "explainVi":  "Mia gấp một con chim bằng giấy."
+    },
+    {
+        "id":  "q10_0055",
+        "type":  "Q10",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "My stamp collection has ten stamps. I add one. How many do I have now?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Nine.",
+                        "Ten.",
+                        "Eleven.",
+                        "Twelve."
+                    ],
+        "answer":  2,
+        "explainVi":  "Mười tem thêm một là mười một."
+    },
+    {
+        "id":  "q10_0056",
+        "type":  "Q10",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The soup is salty, so Ben drinks water. How does the soup taste?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Sweet.",
+                        "Sour.",
+                        "Salty.",
+                        "Bitter."
+                    ],
+        "answer":  2,
+        "explainVi":  "Súp được mô tả là mặn."
+    },
+    {
+        "id":  "q10_0057",
+        "type":  "Q10",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The wide bridge is safe for two bikes. The narrow bridge is for one. Which bridge fits two bikes?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The wide bridge.",
+                        "The narrow bridge.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  0,
+        "explainVi":  "Cầu rộng đủ chỗ cho hai xe."
+    },
+    {
+        "id":  "q10_0058",
+        "type":  "Q10",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "Lily washes her dirty shoes. Now they are neat. What were the shoes before washing?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Neat.",
+                        "Dirty.",
+                        "Bright.",
+                        "New."
+                    ],
+        "answer":  1,
+        "explainVi":  "Trước khi giặt, giày bị bẩn."
+    },
+    {
+        "id":  "q10_0059",
+        "type":  "Q10",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The shell is smooth, but the bark is rough. What feels rough?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The shell.",
+                        "The bark.",
+                        "Both.",
+                        "Neither."
+                    ],
+        "answer":  1,
+        "explainVi":  "Vỏ cây được mô tả là thô ráp."
+    },
+    {
+        "id":  "q10_0060",
+        "type":  "Q10",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "reading:comprehension",
+        "stem":  "The room is dark until Dad turns on a bright lamp. What makes the room lighter?",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The lamp.",
+                        "The curtain.",
+                        "The rug.",
+                        "The closet."
+                    ],
+        "answer":  0,
+        "explainVi":  "Đèn sáng làm căn phòng sáng hơn."
+    }
+]

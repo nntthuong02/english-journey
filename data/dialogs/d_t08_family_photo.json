@@ -1,0 +1,52 @@
+{
+    "id":  "d_t08_family_photo",
+    "topic":  "t08",
+    "title":  "A Photo on the Desk",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t08_family_photo.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t08_family_photo_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Ai ở trong ảnh của bạn vậy, Lily?",
+                      "en":  "Who is in your photo, Lily?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t08_family_photo_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Đây là mẹ và em trai bé của mình.",
+                      "en":  "This is my mom and my baby brother.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t08_family_photo_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Em trai bạn dễ thương quá!",
+                      "en":  "Your baby brother is cute!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "This is my mom and my baby brother.",
+                                       "It is a ruler.",
+                                       "I can swim."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

@@ -1,0 +1,890 @@
+[
+    {
+        "id":  "sat_myself",
+        "topic":  "t01",
+        "title":  "Myself",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about myself.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "I am {age} years old.",
+                           "choices":  {
+                                           "age":  [
+                                                       "six",
+                                                       "seven"
+                                                   ]
+                                       }
+                       },
+                       {
+                           "template":  "Today I feel {feeling}.",
+                           "choices":  {
+                                           "feeling":  [
+                                                           "happy",
+                                                           "excited",
+                                                           "calm"
+                                                       ]
+                                       }
+                       },
+                       {
+                           "template":  "I like to {activity} after school.",
+                           "choices":  {
+                                           "activity":  [
+                                                            "draw",
+                                                            "sing",
+                                                            "read",
+                                                            "play"
+                                                        ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_family",
+        "topic":  "t08",
+        "title":  "My family",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my family.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "This is my {person}.",
+                           "choices":  {
+                                           "person":  [
+                                                          "mom",
+                                                          "dad",
+                                                          "sister",
+                                                          "brother",
+                                                          "grandma"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "We like to {activity} together.",
+                           "choices":  {
+                                           "activity":  [
+                                                            "read",
+                                                            "cook",
+                                                            "play",
+                                                            "sing"
+                                                        ]
+                                       }
+                       },
+                       {
+                           "template":  "I love my family because they {action} me.",
+                           "choices":  {
+                                           "action":  [
+                                                          "hug",
+                                                          "help",
+                                                          "teach"
+                                                      ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_pet",
+        "topic":  "t10",
+        "title":  "My pet",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll show you my pet.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My pet is a {animal}.",
+                           "choices":  {
+                                           "animal":  [
+                                                          "dog",
+                                                          "cat",
+                                                          "rabbit",
+                                                          "fish"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "It is {color}.",
+                           "choices":  {
+                                           "color":  [
+                                                         "brown",
+                                                         "white",
+                                                         "black",
+                                                         "orange"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I {action} my pet every day.",
+                           "choices":  {
+                                           "action":  [
+                                                          "feed",
+                                                          "watch",
+                                     "care for"
+                                                      ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_favorite_toy",
+        "topic":  "t09",
+        "title":  "My favorite toy",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll show you my favorite toy.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My favorite toy is a {toy}.",
+                           "choices":  {
+                                           "toy":  [
+                                                       "ball",
+                                                       "kite",
+                                                       "doll",
+                                                       "teddy bear",
+                                                       "toy car"
+                                                   ]
+                                       }
+                       },
+                       {
+                           "template":  "It is {color}.",
+                           "choices":  {
+                                           "color":  [
+                                                         "red",
+                                                         "blue",
+                                                         "yellow",
+                                                         "green"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I play with it {place}.",
+                           "choices":  {
+                                           "place":  [
+                                                         "at home",
+                                                         "in the park",
+                                                         "with my friends"
+                                                     ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_school_bag",
+        "topic":  "t05",
+        "title":  "My school bag",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll show you my school bag.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My school bag is {color}.",
+                           "choices":  {
+                                           "color":  [
+                                                         "red",
+                                                         "blue",
+                                                         "green",
+                                                         "pink"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "Inside it I have a {thing}.",
+                           "choices":  {
+                                           "thing":  [
+                                                         "book",
+                                                         "pencil",
+                                                         "eraser",
+                                                         "ruler"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I carry it to {place}.",
+                           "choices":  {
+                                           "place":  [
+                                                         "school",
+                                                         "my classroom"
+                                                     ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_favorite_food",
+        "topic":  "t12",
+        "title":  "My favorite food",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my favorite food.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My favorite food is {food}.",
+                           "choices":  {
+                                           "food":  [
+                                                        "rice",
+                                                        "noodles",
+                                                        "soup",
+                                                        "pancakes"
+                                                    ]
+                                       }
+                       },
+                       {
+                           "template":  "I eat it with my {person}.",
+                           "choices":  {
+                                           "person":  [
+                                                          "family",
+                                                          "mom",
+                                                          "dad",
+                                                          "friends"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "It tastes {taste}.",
+                           "choices":  {
+                                           "taste":  [
+                                                         "good",
+                                                         "yummy",
+                                                         "delicious"
+                                                     ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_room",
+        "topic":  "t15",
+        "title":  "My room",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my room.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "There is a {thing} in my room.",
+                           "choices":  {
+                                           "thing":  [
+                                                         "bed",
+                                                         "lamp",
+                                                         "table",
+                                                         "chair"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I keep my {item} near the bed.",
+                           "choices":  {
+                                           "item":  [
+                                                        "book",
+                                                        "teddy bear",
+                                                        "blanket"
+                                                    ]
+                                       }
+                       },
+                       {
+                           "template":  "I like to {activity} in my room.",
+                           "choices":  {
+                                           "activity":  [
+                                                            "read",
+                                                            "draw",
+                                                            "rest",
+                                                            "play"
+                                                        ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_weather_today",
+        "topic":  "t17",
+        "title":  "The weather today",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about the weather.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "Today it is {weather}.",
+                           "choices":  {
+                                           "weather":  [
+                                                           "sunny",
+                                                           "rainy",
+                                                           "windy",
+                                                           "cloudy"
+                                                       ]
+                                       }
+                       },
+                       {
+                           "template":  "I can see {thing} outside.",
+                           "choices":  {
+                                           "thing":  [
+                                                         "the sun",
+                                                         "clouds",
+                                                         "rain",
+                                                         "trees"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I will wear my {clothing}.",
+                           "choices":  {
+                                           "clothing":  [
+                                                            "hat",
+                                                            "coat",
+                                                            "boots",
+                                                            "jacket"
+                                                        ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_best_friend",
+        "topic":  "t01",
+        "title":  "My best friend",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my best friend.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My best friend is {friend}.",
+                           "choices":  {
+                                           "friend":  [
+                                                          "a girl",
+                                                          "a boy",
+                                                          "in my class"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "We like to {activity} together.",
+                           "choices":  {
+                                           "activity":  [
+                                                            "play",
+                                                            "draw",
+                                                            "read",
+                                                            "sing"
+                                                        ]
+                                       }
+                       },
+                       {
+                           "template":  "My friend helps me when I feel {feeling}.",
+                           "choices":  {
+                                           "feeling":  [
+                                                           "sad",
+                                                           "scared",
+                                                           "tired"
+                                                       ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_day",
+        "topic":  "t21",
+        "title":  "My day",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my day.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "In the morning I {morning}.",
+                           "choices":  {
+                                           "morning":  [
+                                                           "get up",
+                                                           "wash my face",
+                                                           "eat breakfast"
+                                                       ]
+                                       }
+                       },
+                       {
+                           "template":  "At school I {school}.",
+                           "choices":  {
+                                           "school":  [
+                                                          "read",
+                                                          "draw",
+                                                          "play",
+                                                          "learn"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "At night I {night}.",
+                           "choices":  {
+                                           "night":  [
+                                                         "read a book",
+                                                         "brush my teeth",
+                                                         "go to bed"
+                                                     ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_clothes",
+        "topic":  "t14",
+        "title":  "My clothes",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll show you my clothes.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "Today I am wearing a {clothing}.",
+                           "choices":  {
+                                           "clothing":  [
+                                                            "shirt",
+                                                            "dress",
+                                                            "coat",
+                                                            "hat"
+                                                        ]
+                                       }
+                       },
+                       {
+                           "template":  "It is {color}.",
+                           "choices":  {
+                                           "color":  [
+                                                         "red",
+                                                         "blue",
+                                                         "yellow",
+                                                         "green"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "My {item} are {color}.",
+                           "choices":  {
+                                           "item":  [
+                                                        "shoes",
+                                                        "socks",
+                                                        "pants"
+                                                    ],
+                                           "color":  [
+                                                         "white",
+                                                         "black",
+                                                         "blue"
+                                                     ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_breakfast",
+        "topic":  "t12",
+        "title":  "My breakfast",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my breakfast.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "For breakfast I eat {food}.",
+                           "choices":  {
+                                           "food":  [
+                                                        "eggs",
+                                                        "bread",
+                                                        "rice",
+                                                        "pancakes"
+                                                    ]
+                                       }
+                       },
+                       {
+                           "template":  "I drink {drink}.",
+                           "choices":  {
+                                           "drink":  [
+                                                         "milk",
+                                                         "water",
+                                                         "juice"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "Breakfast gives me energy to {action}.",
+                           "choices":  {
+                                           "action":  [
+                                                          "play",
+                                                          "read",
+                                                          "learn"
+                                                      ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_favorite_game",
+        "topic":  "t22",
+        "title":  "My favorite game",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my favorite game.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My favorite game is {game}.",
+                           "choices":  {
+                                           "game":  [
+                                                        "tag",
+                                                        "hide-and-seek",
+                                                        "catch",
+                                                        "a guessing game"
+                                                    ]
+                                       }
+                       },
+                       {
+                           "template":  "I play it with my {person}.",
+                           "choices":  {
+                                           "person":  [
+                                                          "friends",
+                                                          "sister",
+                                                          "brother",
+                                                          "family"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "My favorite part is {action}.",
+                           "choices":  {
+                                           "action":  [
+                                                          "running",
+                                                          "hiding",
+                                                          "guessing",
+                                                          "catching"
+                                                      ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_dream_job",
+        "topic":  "t18",
+        "title":  "My dream job",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my dream job.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "I want to be a {job}.",
+                           "choices":  {
+                                           "job":  [
+                                                       "teacher",
+                                                       "doctor",
+                                                       "vet",
+                                                       "farmer",
+                                                       "pilot"
+                                                   ]
+                                       }
+                       },
+                       {
+                           "template":  "I want to help {who}.",
+                           "choices":  {
+                                           "who":  [
+                                                       "children",
+                                                       "people",
+                                                       "animals",
+                                                       "my town"
+                                                   ]
+                                       }
+                       },
+                       {
+                           "template":  "I want to be {quality} at my job.",
+                           "choices":  {
+                                           "quality":  [
+                                                           "kind",
+                                                           "brave",
+                                                           "helpful"
+                                                       ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_holiday",
+        "topic":  "t20",
+        "title":  "My holiday",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my holiday.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "On my holiday I went to the {place}.",
+                           "choices":  {
+                                           "place":  [
+                                                         "beach",
+                                                         "park",
+                                                         "farm",
+                                                         "zoo"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I saw a {thing} there.",
+                           "choices":  {
+                                           "thing":  [
+                                                         "bird",
+                                                         "boat",
+                                                         "horse",
+                                                         "tree"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "My favorite thing was {activity}.",
+                           "choices":  {
+                                           "activity":  [
+                                                            "playing",
+                                                            "walking",
+                                                            "seeing animals",
+                                                            "being with my family"
+                                                        ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_favorite_story",
+        "topic":  "t20",
+        "title":  "My favorite story",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my favorite story.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My favorite story is about a {character}.",
+                           "choices":  {
+                                           "character":  [
+                                                             "cat",
+                                                             "dog",
+                                                             "rabbit",
+                                                             "child"
+                                                         ]
+                                       }
+                       },
+                       {
+                           "template":  "The character tries to {action}.",
+                           "choices":  {
+                                           "action":  [
+                                                          "help a friend",
+                                                          "find a toy",
+                                                          "go home",
+                                                          "share food"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "I like the {part} best.",
+                           "choices":  {
+                                           "part":  [
+                                                        "beginning",
+                                                        "middle",
+                                                        "end"
+                                                    ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_favorite_animal",
+        "topic":  "t11",
+        "title":  "My favorite animal",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my favorite animal.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My favorite animal is the {animal}.",
+                           "choices":  {
+                                           "animal":  [
+                                                          "lion",
+                                                          "elephant",
+                                                          "tiger",
+                                                          "monkey"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "It is {quality}.",
+                           "choices":  {
+                                           "quality":  [
+                                                           "big",
+                                                           "strong",
+                                                           "fast",
+                                                           "cute"
+                                                       ]
+                                       }
+                       },
+                       {
+                           "template":  "It can {action}.",
+                           "choices":  {
+                                           "action":  [
+                                                          "run",
+                                                          "jump",
+                                                          "climb",
+                                                          "swim"
+                                                      ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_favorite_color",
+        "topic":  "t03",
+        "title":  "My favorite color",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my favorite color.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "My favorite color is {color}.",
+                           "choices":  {
+                                           "color":  [
+                                                         "red",
+                                                         "blue",
+                                                         "green",
+                                                         "yellow",
+                                                         "purple"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I can see it on a {thing}.",
+                           "choices":  {
+                                           "thing":  [
+                                                         "flower",
+                                                         "ball",
+                                                         "kite",
+                                                         "shirt"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I like it because it looks {quality}.",
+                           "choices":  {
+                                           "quality":  [
+                                                           "bright",
+                                                           "pretty",
+                                                           "fun"
+                                                       ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_school",
+        "topic":  "t06",
+        "title":  "My school",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my school.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "At school I see my {person}.",
+                           "choices":  {
+                                           "person":  [
+                                                          "teacher",
+                                                          "friends",
+                                                          "classmates"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "In class I like to {activity}.",
+                           "choices":  {
+                                           "activity":  [
+                                                            "read",
+                                                            "draw",
+                                                            "sing",
+                                                            "count"
+                                                        ]
+                                       }
+                       },
+                       {
+                           "template":  "At recess we {activity}.",
+                           "choices":  {
+                                           "activity":  [
+                                                            "play",
+                                                            "run",
+                                                            "talk",
+                                                            "jump"
+                                                        ]
+                                       }
+                       }
+                   ]
+    },
+    {
+        "id":  "sat_my_town",
+        "topic":  "t20",
+        "title":  "My town",
+        "frame":  {
+                      "open":  "Hello everyone! My name is {name}.",
+                      "intro":  "Today I\u0027ll tell you about my town.",
+                      "close":  "Thank you for listening! Bye-bye!"
+                  },
+        "level1":  [
+                       {
+                           "template":  "In my town there is a {place}.",
+                           "choices":  {
+                                           "place":  [
+                                                         "park",
+                                                         "school",
+                                                         "library",
+                                                         "store"
+                                                     ]
+                                       }
+                       },
+                       {
+                           "template":  "I go there with my {person}.",
+                           "choices":  {
+                                           "person":  [
+                                                          "mom",
+                                                          "dad",
+                                                          "family",
+                                                          "friends"
+                                                      ]
+                                       }
+                       },
+                       {
+                           "template":  "My favorite place is the {place}.",
+                           "choices":  {
+                                           "place":  [
+                                                         "park",
+                                                         "library",
+                                                         "playground",
+                                                         "market"
+                                                     ]
+                                       }
+                       }
+                   ]
+    }
+]

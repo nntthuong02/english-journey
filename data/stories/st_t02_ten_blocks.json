@@ -1,0 +1,169 @@
+{
+    "id":  "st_t02_ten_blocks",
+    "topic":  "t02",
+    "title":  "Ten Blocks",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t02_ten_blocks/1.webp",
+                      "imagePrompt":  "A child places one wooden block beside two wooden blocks, with no text or numerals.",
+                      "text":  "One block. Two blocks.",
+                      "words":  [
+                                    "block",
+                                    "one",
+                                    "two"
+                                ],
+                      "audio":  "audio/stories/st_t02_ten_blocks_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t02_ten_blocks/2.webp",
+                      "imagePrompt":  "Two neat groups of three and four colorful blocks on a floor, with no text or numerals.",
+                      "text":  "Three blocks and four blocks.",
+                      "words":  [
+                                    "and",
+                                    "four",
+                                    "three"
+                                ],
+                      "audio":  "audio/stories/st_t02_ten_blocks_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t02_ten_blocks/3.webp",
+                      "imagePrompt":  "A little tower of blocks gently falls as a child points and counts, with no text or numerals.",
+                      "text":  "The blocks go down. Count!",
+                      "words":  [
+                                    "count",
+                                    "down",
+                                    "go",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t02_ten_blocks_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t02_ten_blocks/4.webp",
+                      "imagePrompt":  "Five blocks form a short strong tower while the child smiles, with no text or numerals.",
+                      "text":  "One, two, three, four, five!",
+                      "words":  [
+                                    "five",
+                                    "four",
+                                    "one",
+                                    "three",
+                                    "two"
+                                ],
+                      "audio":  "audio/stories/st_t02_ten_blocks_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "How many blocks at the end?",
+                     "qVi":  "Cuối truyện có mấy khối xếp hình?",
+                     "type":  "how",
+                     "options":  [
+                                     "three",
+                                     "four",
+                                     "five"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "What goes down?",
+                     "qVi":  "Cái gì đổ xuống?",
+                     "type":  "what",
+                     "options":  [
+                                     "the books",
+                                     "the cups",
+                                     "the blocks"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "How do the children find the total?",
+                     "qVi":  "Các bạn tìm tổng số bằng cách nào?",
+                     "type":  "how",
+                     "options":  [
+                                     "by counting",
+                                     "by singing",
+                                     "by drawing"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Blocks",
+                                   "image":  "img/stories/st_t02_ten_blocks/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "on the floor"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "count and build"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The blocks ___.",
+                                  "Count ___.",
+                                  "The child has ___ blocks."
+                              ],
+                   "level2":  [
+                                  "fall",
+                                  "again",
+                                  "five",
+                                  "block"
+                              ]
+               }
+}

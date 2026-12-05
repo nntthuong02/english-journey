@@ -1,0 +1,52 @@
+{
+    "id":  "d_t01_park_goodbye",
+    "topic":  "t01",
+    "title":  "Goodbye at the Park",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t01_park_goodbye.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t01_park_goodbye_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Đến giờ về nhà rồi, Ben ơi.",
+                      "en":  "It is time to go home, Ben.",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t01_park_goodbye_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Tạm biệt Lily. Mai gặp lại nhé!",
+                      "en":  "Goodbye, Lily. See you tomorrow!",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t01_park_goodbye_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Mai gặp lại bạn!",
+                      "en":  "See you tomorrow!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "My pencil is yellow.",
+                                       "I see three ducks.",
+                                       "Goodbye, Lily. See you tomorrow!"
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

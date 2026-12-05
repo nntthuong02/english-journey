@@ -1,0 +1,52 @@
+{
+    "id":  "d_t10_cat_picture",
+    "topic":  "t10",
+    "title":  "The Cat in the Picture",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t10_cat_picture.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t10_cat_picture_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Con vật nào ở trong tranh của bạn?",
+                      "en":  "What animal is in your picture?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t10_cat_picture_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Đó là một con mèo đen.",
+                      "en":  "It is a black cat.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t10_cat_picture_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Đuôi nó dài quá!",
+                      "en":  "Its tail is long!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "This is my chair.",
+                                       "I want rice.",
+                                       "It is a black cat."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

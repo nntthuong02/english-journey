@@ -1,0 +1,342 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+/* Unlocked / Progress hub */
+.hubShell {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.heroBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding: var(--space-12) var(--space-16);
+  border-radius: var(--radius-card);
+  background: linear-gradient(135deg, #eef6ff 0%, #fff7e0 100%);
+  border: 2px solid #d5e6fc;
+}
+
+.heroLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.trophySmall {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+.unlockedTag {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: var(--radius-pill);
+  background-color: #dff7e8;
+  color: #156d3c;
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.heroTitle {
+  margin: 2px 0 0;
+  font-family: var(--font-title);
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.heroSub {
+  margin: 2px 0 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--color-text-muted);
+}
+
+.heroRight {
+  flex-shrink: 0;
+}
+
+.levelBadge {
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  background-color: #2f80ed;
+  color: #ffffff;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.modeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.modeCard {
+  border-radius: var(--radius-card);
+  border: 2px solid #d5e5f8;
+  background-color: #ffffff;
+  padding: var(--space-12) var(--space-16);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.modePrimary {
+  background-color: #f4f9ff;
+  border-color: #77c7f2;
+}
+
+.modeTop {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-12);
+}
+
+.modeIcon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.modeTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 21px;
+  line-height: 26px;
+  font-weight: 800;
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.countBadge {
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background-color: #ffefd0;
+  border: 1px solid #ffb020;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 800;
+  color: #1f2a44;
+}
+
+.modeDesc {
+  margin: 4px 0 0;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 22px;
+  color: var(--color-text-muted);
+}
+
+.modeBtn {
+  width: 100%;
+  min-width: 0 !important;
+}
+
+/* 11 types grid */
+.typesPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.typesHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.typesTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.typesHint {
+  font-family: var(--font-ui);
+  font-size: 16px;
+  color: var(--color-text-muted);
+}
+
+.typesGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-8);
+}
+
+.typeTile {
+  padding: 8px 10px;
+  border-radius: 14px;
+  border: 2px solid #d5e6f8;
+  background-color: #f8fbff;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  transition:
+    border-color 140ms ease,
+    transform 120ms ease;
+}
+
+.typeTile:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.typeTileWeak {
+  background-color: #fff6f4;
+  border-color: #ffb8ac;
+}
+
+.typeTileTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.typeCode {
+  font-family: var(--font-title);
+  font-size: 18px;
+  font-weight: 800;
+  color: #2f80ed;
+}
+
+.typePct {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.typeName {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.miniMeter {
+  width: 100%;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background-color: #e3eefb;
+  overflow: hidden;
+}
+
+.miniMeterFill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background-color: #27ae60;
+}
+
+.typeTileWeak .miniMeterFill {
+  background-color: #eb5757;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-16);
+  }
+
+  .modeGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .typesGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-16);
+  }
+
+  .hubShell {
+    padding: var(--space-16);
+  }
+
+  .heroBanner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .unlockedTag {
+    font-size: 13px;
+    padding: 3px 10px;
+  }
+
+  .heroTitle {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .heroSub {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .modeGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .typesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

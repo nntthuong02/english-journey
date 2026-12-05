@@ -1,0 +1,89 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-pill);
+  border: 3px solid transparent;
+  color: var(--color-surface);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    transform 120ms ease,
+    background-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.idle {
+  background-color: var(--color-primary);
+  box-shadow: 0 4px 0 var(--color-primary-pressed);
+}
+
+.recording {
+  background-color: var(--color-error);
+  box-shadow: 0 0 0 6px rgba(235, 87, 87, 0.35);
+  animation: recordPulse 1.2s ease-in-out infinite;
+}
+
+.has-recording {
+  background-color: var(--color-primary);
+  box-shadow: 0 4px 0 var(--color-primary-pressed);
+}
+
+.playing {
+  background-color: var(--color-success);
+  box-shadow: 0 4px 0 #1f8a4c;
+}
+
+.micIcon {
+  width: 34px;
+  height: 34px;
+}
+
+.readyBadge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-success);
+  border: 2px solid var(--color-surface);
+}
+
+@keyframes recordPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 4px rgba(235, 87, 87, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(235, 87, 87, 0.16);
+  }
+}
+
+@media (max-width: 767px) {
+  .button {
+    width: 56px;
+    height: 56px;
+  }
+
+  .micIcon {
+    width: 28px;
+    height: 28px;
+  }
+}

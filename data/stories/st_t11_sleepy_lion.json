@@ -1,0 +1,171 @@
+{
+    "id":  "st_t11_sleepy_lion",
+    "topic":  "t11",
+    "title":  "The Sleepy Lion",
+    "knownWordRatio":  0.947,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t11_sleepy_lion/1.webp",
+                      "imagePrompt":  "A gentle lion runs across a grassy zoo habitat, with no text.",
+                      "text":  "A lion can run fast.",
+                      "words":  [
+                                    "a",
+                                    "can",
+                                    "fast",
+                                    "lion",
+                                    "run"
+                                ],
+                      "audio":  "audio/stories/st_t11_sleepy_lion_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t11_sleepy_lion/2.webp",
+                      "imagePrompt":  "The lion jumps over a low log inside its safe habitat, with no text.",
+                      "text":  "The lion can jump.",
+                      "words":  [
+                                    "can",
+                                    "jump",
+                                    "lion",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t11_sleepy_lion_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t11_sleepy_lion/3.webp",
+                      "imagePrompt":  "The lion curls up in shade and closes its eyes, with no text.",
+                      "text":  "Now the lion can sleep.",
+                      "words":  [
+                                    "can",
+                                    "lion",
+                                    "sleep",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t11_sleepy_lion_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t11_sleepy_lion/4.webp",
+                      "imagePrompt":  "Children watch quietly from a safe distance as the lion rests, with no text.",
+                      "text":  "Be quiet. The lion sleeps.",
+                      "words":  [
+                                    "be",
+                                    "lion",
+                                    "quiet",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t11_sleepy_lion_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What does the lion do at the end?",
+                     "qVi":  "Cuối truyện sư tử làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "swim",
+                                     "fly",
+                                     "sleep"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Who falls asleep?",
+                     "qVi":  "Ai ngủ thiếp đi?",
+                     "type":  "who",
+                     "options":  [
+                                     "the duck",
+                                     "the lion",
+                                     "the boy"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What does the lion do before sleeping?",
+                     "qVi":  "Sư tử làm gì trước khi ngủ?",
+                     "type":  "what",
+                     "options":  [
+                                     "swims",
+                                     "sings",
+                                     "jumps"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Lion",
+                                   "image":  "img/stories/st_t11_sleepy_lion/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a lion"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the zoo"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "run, jump, sleep"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "sleepy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The lion can ___.",
+                                  "Now the lion can ___.",
+                                  "Be ___ near the lion."
+                              ],
+                   "level2":  [
+                                  "lion",
+                                  "run",
+                                  "sleep",
+                                  "quiet"
+                              ]
+               }
+}

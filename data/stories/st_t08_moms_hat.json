@@ -1,0 +1,174 @@
+{
+    "id":  "st_t08_moms_hat",
+    "topic":  "t08",
+    "title":  "Mom\u0027s Hat",
+    "knownWordRatio":  0.917,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t08_moms_hat/1.webp",
+                      "imagePrompt":  "A mother holds a bright red sun hat near the front door, with no text.",
+                      "text":  "Mom can wear a red hat.",
+                      "words":  [
+                                    "a",
+                                    "can",
+                                    "hat",
+                                    "mom",
+                                    "red"
+                                ],
+                      "audio":  "audio/stories/st_t08_moms_hat_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t08_moms_hat/2.webp",
+                      "imagePrompt":  "A baby reaches carefully toward the red hat as Mom watches, with no text.",
+                      "text":  "The baby can touch the hat.",
+                      "words":  [
+                                    "baby",
+                                    "can",
+                                    "hat",
+                                    "the",
+                                    "touch"
+                                ],
+                      "audio":  "audio/stories/st_t08_moms_hat_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t08_moms_hat/3.webp",
+                      "imagePrompt":  "A father playfully wears the little red hat while the family laughs, with no text.",
+                      "text":  "Dad can wear the hat. Funny!",
+                      "words":  [
+                                    "can",
+                                    "dad",
+                                    "funny",
+                                    "hat",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t08_moms_hat_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t08_moms_hat/4.webp",
+                      "imagePrompt":  "The family laughs together around the red hat in their home, with no text.",
+                      "text":  "Mom and Dad and baby clap.",
+                      "words":  [
+                                    "and",
+                                    "baby",
+                                    "clap",
+                                    "dad",
+                                    "mom"
+                                ],
+                      "audio":  "audio/stories/st_t08_moms_hat_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Who wears the red hat?",
+                     "qVi":  "Ai đội chiếc mũ đỏ?",
+                     "type":  "who",
+                     "options":  [
+                                     "the baby",
+                                     "Mom",
+                                     "Dad"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Who touches the hat?",
+                     "qVi":  "Ai chạm vào chiếc mũ?",
+                     "type":  "who",
+                     "options":  [
+                                     "the teacher",
+                                     "the vet",
+                                     "the baby"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "What do Mom and Dad do at the end?",
+                     "qVi":  "Cuối truyện bố mẹ làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "clap",
+                                     "sleep",
+                                     "run"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Red hat",
+                                   "image":  "img/stories/st_t08_moms_hat/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "Mom, Dad, baby"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at home"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "wear the hat"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Mom has a red ___.",
+                                  "Dad can wear the ___.",
+                                  "The family can ___."
+                              ],
+                   "level2":  [
+                                  "mom",
+                                  "dad",
+                                  "hat",
+                                  "laugh"
+                              ]
+               }
+}

@@ -1,0 +1,52 @@
+{
+    "id":  "d_t10_cat_garden",
+    "topic":  "t10",
+    "title":  "The Cat in the Garden",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t10_cat_garden.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t10_cat_garden_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Mèo của bạn đi đâu rồi, Lily?",
+                      "en":  "Where did your cat go, Lily?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t10_cat_garden_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Nó ở sau cái cây nhỏ.",
+                      "en":  "It is behind the little tree.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t10_cat_garden_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Ồ! Mình thấy tai nó rồi.",
+                      "en":  "Oh! I see its ears.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  1,
+                       "options":  [
+                                       "I have a red pen.",
+                                       "It is behind the little tree.",
+                                       "We are at school."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

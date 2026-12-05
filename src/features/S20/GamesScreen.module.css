@@ -1,0 +1,536 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+/* Hub */
+.hubGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-16);
+  align-items: stretch;
+  flex: 1;
+}
+
+.hubCard {
+  border: 3px solid #1f2a44;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-8);
+}
+
+.hubIconWrap {
+  width: 92px;
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hubIcon {
+  width: 90px;
+  height: 90px;
+}
+
+.hubText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hubTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.hubTitleVi {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.hubDesc {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+/* Shared game header bar */
+.gameBody {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.gameTopBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+}
+
+.gameTopActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.gameInstruction {
+  margin: 0;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.promptBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  padding: var(--space-8) var(--space-16);
+  border-radius: 20px;
+  background-color: #f3f9ff;
+  border: 2px solid #cfe5ff;
+}
+
+.promptHint {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.promptWord {
+  margin: 0;
+  font-family: var(--font-word);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* Memory */
+.memoryGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-16);
+  flex: 1;
+  align-items: stretch;
+}
+
+.memoryCard {
+  min-height: 170px;
+  border-radius: 22px;
+  border: 3px solid #cbe2ff;
+  background-color: #ffffff;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12);
+  cursor: pointer;
+  transition: transform 130ms ease, border-color 130ms ease;
+}
+
+.memoryCard:hover {
+  transform: translateY(-2px);
+}
+
+.memoryOpen {
+  border-color: var(--color-primary);
+  background-color: #f7fbff;
+}
+
+.memoryMatched {
+  border-color: var(--color-success);
+  background-color: #ecfdf3;
+}
+
+.cardBackSvg {
+  width: 110px;
+  height: 110px;
+}
+
+.memoryImgWrap {
+  width: 132px;
+  height: 132px;
+}
+
+.memoryWord {
+  font-family: var(--font-word);
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* Bingo */
+.bingoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-12);
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.bingoCell {
+  position: relative;
+  min-height: 138px;
+  border-radius: 20px;
+  border: 3px solid #d5e6fb;
+  background-color: #ffffff;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.bingoCellMarked {
+  background-color: #fff6dc;
+  border-color: var(--color-accent);
+}
+
+.bingoImgWrap {
+  width: 82px;
+  height: 82px;
+}
+
+.bingoLabel {
+  font-family: var(--font-word);
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.bingoStar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+}
+
+/* Bubble */
+.miniThumb {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 2px solid #d5e6fb;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.bubblePond {
+  flex: 1;
+  min-height: 330px;
+  border-radius: 28px;
+  border: 3px solid #77c7f2;
+  background: linear-gradient(180deg, #dff5ff 0%, #99e2ff 100%);
+  padding: var(--space-24);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-24);
+  place-items: center;
+}
+
+.bubbleOrb {
+  width: 152px;
+  height: 152px;
+  border-radius: 999px;
+  border: 4px solid #1f2a44;
+  box-shadow:
+    inset -8px -10px 0 rgba(255, 255, 255, 0.35),
+    0 6px 0 rgba(31, 42, 68, 0.16);
+  color: #1f2a44;
+  font-family: var(--font-word);
+  font-size: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 140ms ease;
+}
+
+.bubbleOrb:hover:not(:disabled) {
+  transform: scale(1.06);
+}
+
+.bubblePopped {
+  opacity: 0.45;
+  transform: scale(0.84);
+  cursor: default;
+}
+
+/* I Spy */
+.ispyLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(300px, 1fr);
+  gap: var(--space-24);
+  align-items: stretch;
+  flex: 1;
+}
+
+.ispySceneWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ispySvg {
+  width: 100%;
+  max-height: 490px;
+  height: auto;
+}
+
+.ispySide {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.ispyVi {
+  margin: 4px 0 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.ispyChoices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.ispyChip {
+  min-height: 64px;
+  border-radius: 16px;
+  border: 3px solid #cbe2ff;
+  background-color: #ffffff;
+  font-family: var(--font-word);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+}
+
+.ispyChipFound {
+  background-color: #eafaf0;
+  border-color: var(--color-success);
+  color: #166534;
+}
+
+/* Simon Says */
+.simonLayout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-32);
+  flex: 1;
+}
+
+.simonStage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-24);
+  flex-wrap: wrap;
+}
+
+.simonCard {
+  flex: 1;
+  min-width: 320px;
+  background-color: #f6fbff;
+  border: 3px solid #cbe2ff;
+  border-radius: 24px;
+  padding: var(--space-24) var(--space-32);
+  display: flex;
+  align-items: center;
+  gap: var(--space-24);
+}
+
+.simonSvg {
+  width: 240px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.simonTextCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.audioInline {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+}
+
+.scorePill {
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  background-color: #fff3c4;
+  border: 2px solid #ffd470;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.simonActions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-16);
+  }
+
+  .hubGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ispyLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-16);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .cardShell {
+    padding: var(--space-16);
+  }
+
+  .hubGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .memoryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .memoryCard {
+    min-height: 132px;
+  }
+
+  .memoryImgWrap {
+    width: 92px;
+    height: 92px;
+  }
+
+  .bubblePond {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: var(--space-16);
+  }
+
+  .bubbleOrb {
+    width: 124px;
+    height: 124px;
+    font-size: 24px;
+  }
+
+  .simonStage {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .simonCard {
+    min-width: 0;
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-16);
+  }
+
+  .simonSvg {
+    width: 168px;
+  }
+
+  .audioInline {
+    justify-content: center;
+  }
+
+  .simonActions button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,171 @@
+{
+    "id":  "st_t04_shape_game",
+    "topic":  "t04",
+    "title":  "A Shape Game",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t04_shape_game/1.webp",
+                      "imagePrompt":  "A child draws a circle and square on plain paper, with no letters or numbers.",
+                      "text":  "Draw a circle. Draw a square.",
+                      "words":  [
+                                    "a",
+                                    "circle",
+                                    "draw",
+                                    "square"
+                                ],
+                      "audio":  "audio/stories/st_t04_shape_game_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t04_shape_game/2.webp",
+                      "imagePrompt":  "The child points to a fresh triangle and star on the same paper, with no text.",
+                      "text":  "Look! A triangle and a star!",
+                      "words":  [
+                                    "a",
+                                    "and",
+                                    "look",
+                                    "star",
+                                    "triangle"
+                                ],
+                      "audio":  "audio/stories/st_t04_shape_game_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t04_shape_game/3.webp",
+                      "imagePrompt":  "A red heart shape appears beside a yellow star shape on the paper, with no text.",
+                      "text":  "A heart next to the star.",
+                      "words":  [
+                                    "a",
+                                    "heart",
+                                    "next",
+                                    "star",
+                                    "the",
+                                    "to"
+                                ],
+                      "audio":  "audio/stories/st_t04_shape_game_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t04_shape_game/4.webp",
+                      "imagePrompt":  "The child claps above the paper showing five distinct colorful shapes, with no text.",
+                      "text":  "Five shapes! Clap, clap!",
+                      "words":  [
+                                    "clap",
+                                    "five"
+                                ],
+                      "audio":  "audio/stories/st_t04_shape_game_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What is next to the star?",
+                     "qVi":  "Hình nào ở cạnh ngôi sao?",
+                     "type":  "what",
+                     "options":  [
+                                     "a square",
+                                     "a heart",
+                                     "a circle"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What is drawn first?",
+                     "qVi":  "Hình gì được vẽ đầu tiên?",
+                     "type":  "what",
+                     "options":  [
+                                     "a circle",
+                                     "a heart",
+                                     "a star"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "How many shapes are there?",
+                     "qVi":  "Có bao nhiêu hình?",
+                     "type":  "how",
+                     "options":  [
+                                     "two",
+                                     "five",
+                                     "ten"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Shapes",
+                                   "image":  "img/stories/st_t04_shape_game/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "on paper"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "draw five shapes"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "excited"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Draw a ___.",
+                                  "A heart is next to the ___.",
+                                  "Clap for ___ shapes."
+                              ],
+                   "level2":  [
+                                  "circle",
+                                  "star",
+                                  "heart",
+                                  "five"
+                              ]
+               }
+}

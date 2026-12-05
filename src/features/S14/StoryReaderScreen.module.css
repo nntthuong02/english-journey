@@ -1,0 +1,345 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-24);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.bookGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(380px, 500px) minmax(0, 1fr);
+  gap: var(--space-32);
+  align-items: center;
+}
+
+.illustrationCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.pictureFrame {
+  width: 100%;
+  padding: var(--space-12);
+  border-radius: var(--radius-card);
+  background-color: #eef8ff;
+  box-shadow: var(--shadow-card);
+}
+
+.sceneSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pageDotsRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.pageDot {
+  min-width: 52px;
+  min-height: 52px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #cfe2ff;
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-title);
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    background-color 140ms ease;
+}
+
+.pageDotActive {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-card);
+}
+
+.textCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  min-width: 0;
+}
+
+.readControls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.storySelect {
+  min-height: 48px;
+  max-width: 220px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #cfe2ff;
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tapHint {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.sentenceBox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding: var(--space-24);
+  border-radius: var(--radius-card);
+  background-color: #fff9ec;
+  border: 3px solid #ffe08a;
+  box-shadow: var(--shadow-card);
+}
+
+.wordBtn {
+  min-height: 56px;
+  padding: 6px 12px;
+  border-radius: var(--radius-12);
+  border: 2px solid transparent;
+  background-color: transparent;
+  color: var(--color-text);
+  font-family: var(--font-word);
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    transform 100ms ease;
+}
+
+.wordBtn:hover {
+  background-color: #eef6ff;
+  border-color: #9ec9ff;
+}
+
+.wordActive {
+  background-color: #ffe380;
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.wordPopup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  padding: 12px 16px;
+  border-radius: var(--radius-card);
+  border: 3px solid var(--color-primary);
+  background-color: #eef6ff;
+  box-shadow: var(--shadow-floating);
+}
+
+.popupThumb {
+  width: 84px;
+  height: 84px;
+  border-radius: var(--radius-12);
+  background-color: #ffffff;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.popupSvg {
+  width: 54px;
+  height: 54px;
+}
+
+.popupInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.popupTop {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.popupWord {
+  font-family: var(--font-word);
+  font-size: 28px;
+  line-height: 34px;
+  color: var(--color-text);
+}
+
+.popupIpa {
+  font-family: var(--font-ui);
+  font-size: var(--text-ipa);
+  color: var(--color-text-muted);
+}
+
+.popupVi {
+  margin: 2px 0 0;
+  font-family: var(--font-ui);
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.closePopupBtn {
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #cfe2ff;
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.lastBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  padding: 12px 18px;
+  border-radius: var(--radius-card);
+  background-color: #eafaf1;
+  border: 2px solid var(--color-success);
+}
+
+.lastTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.lastSub {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.navRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-24);
+  }
+
+  .bookGrid {
+    grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);
+    gap: var(--space-24);
+  }
+
+  .wordBtn {
+    font-size: 30px;
+    line-height: 38px;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-24);
+  }
+
+  .cardShell {
+    padding: var(--space-16);
+    border-radius: var(--radius-card);
+  }
+
+  .bookGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+  }
+
+  .sentenceBox {
+    padding: var(--space-16);
+  }
+
+  .wordBtn {
+    min-height: var(--touch-min-mobile);
+    font-size: 26px;
+    line-height: 34px;
+    padding: 4px 8px;
+  }
+
+  .wordPopup {
+    flex-wrap: wrap;
+  }
+
+  .navRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navRow > button {
+    width: 100%;
+  }
+}

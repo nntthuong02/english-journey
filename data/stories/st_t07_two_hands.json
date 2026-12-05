@@ -1,0 +1,167 @@
+{
+    "id":  "st_t07_two_hands",
+    "topic":  "t07",
+    "title":  "Two Hands Help",
+    "knownWordRatio":  0.944,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t07_two_hands/1.webp",
+                      "imagePrompt":  "A child holds up one clean open hand in a sunny room, with no text.",
+                      "text":  "Look at my hand.",
+                      "words":  [
+                                    "hand",
+                                    "look",
+                                    "my"
+                                ],
+                      "audio":  "audio/stories/st_t07_two_hands_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t07_two_hands/2.webp",
+                      "imagePrompt":  "The child gently touches the head and then one knee, with no text.",
+                      "text":  "Touch my head. Touch my knee.",
+                      "words":  [
+                                    "head",
+                                    "knee",
+                                    "my",
+                                    "touch"
+                                ],
+                      "audio":  "audio/stories/st_t07_two_hands_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t07_two_hands/3.webp",
+                      "imagePrompt":  "The child uses both hands to lift a small toy box, with no text.",
+                      "text":  "Two hands can help.",
+                      "words":  [
+                                    "can",
+                                    "help",
+                                    "two"
+                                ],
+                      "audio":  "audio/stories/st_t07_two_hands_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t07_two_hands/4.webp",
+                      "imagePrompt":  "The child claps with both hands after tidying toys, with no text.",
+                      "text":  "Clap with two hands!",
+                      "words":  [
+                                    "clap",
+                                    "two",
+                                    "with"
+                                ],
+                      "audio":  "audio/stories/st_t07_two_hands_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What can two hands do?",
+                     "qVi":  "Hai bàn tay có thể làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "fly",
+                                     "help",
+                                     "sleep"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Which body part do they touch after the head?",
+                     "qVi":  "Sau đầu các bạn chạm vào bộ phận nào?",
+                     "type":  "what",
+                     "options":  [
+                                     "the knee",
+                                     "the nose",
+                                     "the foot"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "How many hands clap?",
+                     "qVi":  "Có bao nhiêu bàn tay vỗ?",
+                     "type":  "how",
+                     "options":  [
+                                     "one",
+                                     "two",
+                                     "four"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Hands",
+                                   "image":  "img/stories/st_t07_two_hands/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at home"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "touch, help, clap"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Touch my ___.",
+                                  "Two hands can ___.",
+                                  "Clap with two ___."
+                              ],
+                   "level2":  [
+                                  "head",
+                                  "knee",
+                                  "help",
+                                  "hands"
+                              ]
+               }
+}

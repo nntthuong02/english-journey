@@ -1,0 +1,110 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  transition:
+    transform 120ms ease,
+    background-color 150ms ease,
+    box-shadow 150ms ease,
+    border-color 150ms ease;
+}
+
+.md {
+  width: var(--touch-min);
+  height: var(--touch-min);
+}
+
+.lg {
+  width: 72px;
+  height: 72px;
+}
+
+.withLabel {
+  width: auto;
+  min-width: var(--touch-min);
+  height: var(--touch-min);
+  padding: 4px 10px;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: 18px;
+}
+
+.withLabel .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.label {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.idle {
+  background-color: var(--color-surface);
+  border-color: rgba(47, 128, 237, 0.28);
+  box-shadow: var(--shadow-card);
+}
+
+.idle:hover:not(:disabled) {
+  background-color: #f0f6ff;
+  border-color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.idle:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: var(--shadow-card-pressed);
+}
+
+.playing {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 6px rgba(255, 176, 32, 0.28);
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.icon {
+  width: 66%;
+  height: 66%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  .md {
+    width: var(--touch-min-mobile);
+    height: var(--touch-min-mobile);
+  }
+
+  .lg {
+    width: 56px;
+    height: 56px;
+  }
+
+  .withLabel {
+    width: auto;
+    min-width: var(--touch-min-mobile);
+    min-height: var(--touch-min-mobile);
+    height: auto;
+    padding: 4px 8px;
+  }
+
+  .withLabel .icon {
+    width: 24px;
+    height: 24px;
+  }
+}

@@ -1,0 +1,52 @@
+{
+    "id":  "d_t07_knee_playground",
+    "topic":  "t07",
+    "title":  "At the Playground Bench",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t07_knee_playground.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t07_knee_playground_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Ben, bạn có ổn không?",
+                      "en":  "Ben, are you OK?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t07_knee_playground_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Đầu gối mình hơi đau.",
+                      "en":  "My knee hurts a little.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t07_knee_playground_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Chúng mình ngồi ghế nghỉ nhé.",
+                      "en":  "Let\u0027s sit on the bench and rest.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  1,
+                       "options":  [
+                                       "I like ice cream.",
+                                       "My knee hurts a little.",
+                                       "That is a yellow bus."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

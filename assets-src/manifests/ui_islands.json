@@ -1,0 +1,9 @@
+{
+  "grid": [4, 2],
+  "mode": "alpha",
+  "format": "png",
+  "size": 512,
+  "pad": 0.08,
+  "out": "public/img/islands",
+  "items": ["t01", "t02", "t03", "t04", "t05", "t06", "t07", "t08"]
+}

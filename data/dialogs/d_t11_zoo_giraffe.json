@@ -1,0 +1,52 @@
+{
+    "id":  "d_t11_zoo_giraffe",
+    "topic":  "t11",
+    "title":  "A Giraffe at the Zoo",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t11_zoo_giraffe.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t11_zoo_giraffe_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Nhìn con hươu cao cổ kia kìa, Ben!",
+                      "en":  "Look at that giraffe, Ben!",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t11_zoo_giraffe_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Cổ nó dài quá!",
+                      "en":  "Its neck is so long!",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t11_zoo_giraffe_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Nó có thể ăn lá ở trên cao.",
+                      "en":  "It can eat leaves up high.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Its neck is so long!",
+                                       "My shoes are wet.",
+                                       "I want some milk."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

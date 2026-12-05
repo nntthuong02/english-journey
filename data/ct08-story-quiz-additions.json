@@ -1,0 +1,122 @@
+{
+  "st_t01_new_friend": [
+    {"q":"What do the new friends do together?","qVi":"Hai người bạn mới làm gì cùng nhau?","type":"what","options":["read","play","sleep"],"answer":1},
+    {"q":"Where do the children say goodbye?","qVi":"Hai bạn nhỏ tạm biệt nhau ở đâu?","type":"where","options":["at the school gate","at the zoo","in the kitchen"],"answer":0}
+  ],
+  "st_t02_ten_blocks": [
+    {"q":"What goes down?","qVi":"Cái gì đổ xuống?","type":"what","options":["The balls","The blocks","The books"],"answer":1},
+    {"q":"How does the child use the blocks at the end?","qVi":"Cuối truyện, bạn nhỏ làm gì với các khối gỗ?","type":"how","options":["Hides them","Paints them","Counts them"],"answer":2}
+  ],
+  "st_t03_blue_ball": [
+    {"q":"Who throws the ball?","qVi":"Ai ném quả bóng?","type":"who","options":["A girl","A boy","A teacher"],"answer":0},
+    {"q":"What does the boy do with the ball?","qVi":"Bạn nam làm gì với quả bóng?","type":"what","options":["Kicks it","Hides it","Catches it"],"answer":2}
+  ],
+  "st_t04_shape_game": [
+    {"q":"What shape is drawn first?","qVi":"Hình nào được vẽ đầu tiên?","type":"what","options":["A star","A circle","A heart"],"answer":1},
+    {"q":"How many shapes are there?","qVi":"Có bao nhiêu hình?","type":"how","options":["Five","Two","Three"],"answer":0}
+  ],
+  "st_t05_lost_pencil": [
+    {"q":"What is missing?","qVi":"Đồ vật nào bị thất lạc?","type":"what","options":["A pencil","A ruler","A book"],"answer":0},
+    {"q":"Where does the child look first?","qVi":"Bạn nhỏ tìm ở đâu trước tiên?","type":"where","options":["Behind the bag","Under the book","On the chair"],"answer":1}
+  ],
+  "st_t06_quiet_song": [
+    {"q":"What do the children do after standing up?","qVi":"Sau khi đứng lên, các bạn nhỏ làm gì?","type":"what","options":["Run","Listen","Sleep"],"answer":1},
+    {"q":"How do the children make music with their hands?","qVi":"Các bạn nhỏ tạo nhịp bằng tay như thế nào?","type":"how","options":["They point","They wave","They clap"],"answer":2}
+  ],
+  "st_t07_two_hands": [
+    {"q":"What body part does the child touch first?","qVi":"Bạn nhỏ chạm vào bộ phận nào trước?","type":"what","options":["The knee","The head","The foot"],"answer":1},
+    {"q":"How many hands clap at the end?","qVi":"Cuối truyện, có mấy bàn tay vỗ?","type":"how","options":["One","Three","Two"],"answer":2}
+  ],
+  "st_t08_moms_hat": [
+    {"q":"What color is Mom's hat?","qVi":"Mũ của mẹ màu gì?","type":"what","options":["Blue","Red","Yellow"],"answer":1},
+    {"q":"Who touches the hat?","qVi":"Ai chạm vào chiếc mũ?","type":"who","options":["The baby","The teacher","The vet"],"answer":0}
+  ],
+  "st_t09_kite_and_ball": [
+    {"q":"What can roll?","qVi":"Cái gì có thể lăn?","type":"what","options":["The kite","The hat","The ball"],"answer":2},
+    {"q":"Where do the kite and ball go at the end?","qVi":"Cuối truyện, diều và bóng đi đâu?","type":"where","options":["To school","Home","To the zoo"],"answer":1}
+  ],
+  "st_t10_duck_and_chick": [
+    {"q":"What can the chick do?","qVi":"Gà con có thể làm gì?","type":"what","options":["Walk","Swim","Fly"],"answer":0},
+    {"q":"Where do the duck and chick go at the end?","qVi":"Cuối truyện, vịt và gà con đi đâu?","type":"where","options":["To school","To the park","Home"],"answer":2}
+  ],
+  "st_t10_small_puppy": [
+    {"q":"Who runs after the ball?","qVi":"Ai chạy theo quả bóng?","type":"who","options":["A cat","A puppy","A duck"],"answer":1},
+    {"q":"How does the ball move?","qVi":"Quả bóng di chuyển như thế nào?","type":"how","options":["It flies","It jumps","It rolls"],"answer":2}
+  ],
+  "st_t11_sleepy_lion": [
+    {"q":"Who runs fast?","qVi":"Ai chạy nhanh?","type":"who","options":["A lion","A tiger","A monkey"],"answer":0},
+    {"q":"How should you act when the lion sleeps?","qVi":"Khi sư tử ngủ, em nên làm gì?","type":"how","options":["Clap loudly","Be quiet","Shout"],"answer":1}
+  ],
+  "st_t12_pancake_day": [
+    {"q":"Who helps Dad cook?","qVi":"Ai giúp bố nấu ăn?","type":"who","options":["Mom","The child","The vet"],"answer":1},
+    {"q":"What goes on the pancake?","qVi":"Thứ gì được cho lên bánh kếp?","type":"what","options":["Honey","Salt","Soup"],"answer":0}
+  ],
+  "st_t12_shared_cookie": [
+    {"q":"Who says thank you?","qVi":"Ai nói lời cảm ơn?","type":"who","options":["The girl","The boy","Dad"],"answer":1},
+    {"q":"How many friends eat together?","qVi":"Có bao nhiêu người bạn cùng ăn?","type":"how","options":["One","Three","Two"],"answer":2}
+  ],
+  "st_t13_rabbit_carrot": [
+    {"q":"Who finds the carrot?","qVi":"Ai tìm thấy củ cà rốt?","type":"who","options":["A rabbit","A duck","A cat"],"answer":0},
+    {"q":"Where is the rabbit?","qVi":"Chú thỏ ở đâu?","type":"where","options":["In a classroom","In a garden","On a bus"],"answer":1}
+  ],
+  "st_t14_rainy_boots": [
+    {"q":"What color are the boots?","qVi":"Đôi ủng màu gì?","type":"what","options":["Blue","Yellow","Red"],"answer":1},
+    {"q":"Where does the child walk?","qVi":"Bạn nhỏ đi bộ ở đâu?","type":"where","options":["In the rain","In a pool","In a kitchen"],"answer":0}
+  ],
+  "st_t15_cat_in_box": [
+    {"q":"Who hides in the box?","qVi":"Ai trốn trong chiếc hộp?","type":"who","options":["A dog","A bird","A cat"],"answer":2},
+    {"q":"Where does the child look before finding the cat?","qVi":"Trước khi tìm thấy mèo, bạn nhỏ tìm ở đâu?","type":"where","options":["Under the table","Behind the door","On the bed"],"answer":0}
+  ],
+  "st_t15_night_lamp": [
+    {"q":"Who helps the boy?","qVi":"Ai giúp bạn nam?","type":"who","options":["Dad","Mom","A friend"],"answer":1},
+    {"q":"How does the boy feel before Mom helps?","qVi":"Trước khi mẹ giúp, bạn nam cảm thấy thế nào?","type":"how","options":["Happy","Hungry","Scared"],"answer":2}
+  ],
+  "st_t16_sad_friend": [
+    {"q":"Who helps the girl?","qVi":"Ai giúp bạn nữ?","type":"who","options":["A friend","A vet","A teacher"],"answer":0},
+    {"q":"What do the friends play?","qVi":"Hai người bạn chơi gì?","type":"what","options":["A kite","A ball","Blocks"],"answer":1}
+  ],
+  "st_t17_windy_kite": [
+    {"q":"What comes after the kite flies?","qVi":"Điều gì xảy ra sau khi diều bay?","type":"what","options":["Snow comes","Rain comes","A bus comes"],"answer":1},
+    {"q":"Where do the girl and kite go?","qVi":"Bạn nữ và chiếc diều đi đâu?","type":"where","options":["Home","To the zoo","To school"],"answer":0}
+  ],
+  "st_t18_kind_vet": [
+    {"q":"What animal feels sick?","qVi":"Con vật nào bị ốm?","type":"what","options":["A kitten","A duck","A puppy"],"answer":2},
+    {"q":"How does the puppy feel at the end?","qVi":"Cuối truyện, chó con cảm thấy thế nào?","type":"how","options":["Sad","Happy","Scared"],"answer":1}
+  ],
+  "st_t19_bus_stop": [
+    {"q":"Who walks to the bus stop with the child?","qVi":"Ai đi bộ đến trạm xe buýt cùng bạn nhỏ?","type":"who","options":["Mom","Dad","A teacher"],"answer":0},
+    {"q":"What color is the bus?","qVi":"Xe buýt màu gì?","type":"what","options":["Yellow","Blue","Red"],"answer":2}
+  ],
+  "st_t20_library_book": [
+    {"q":"Who goes to the library with the girl?","qVi":"Ai đến thư viện cùng bạn nữ?","type":"who","options":["Mom","Dad","A friend"],"answer":1},
+    {"q":"What goes home at the end?","qVi":"Cuối truyện, thứ gì được mang về nhà?","type":"what","options":["A ball","A kite","A book"],"answer":2}
+  ],
+  "st_t20_park_bench": [
+    {"q":"Who sits on a bench?","qVi":"Ai ngồi trên ghế dài?","type":"who","options":["A boy","A girl","Dad"],"answer":1},
+    {"q":"What do the new friends play?","qVi":"Hai người bạn mới chơi gì?","type":"what","options":["Ball","Tag","Cards"],"answer":0}
+  ],
+  "st_t21_clean_room": [
+    {"q":"Who tidies the toys?","qVi":"Ai dọn đồ chơi?","type":"who","options":["A boy","Mom","A girl"],"answer":2},
+    {"q":"What is on the floor at the beginning?","qVi":"Đầu truyện, thứ gì ở trên sàn?","type":"what","options":["Toys","Shoes","Books"],"answer":0}
+  ],
+  "st_t21_morning_help": [
+    {"q":"What does the child wash?","qVi":"Bạn nhỏ rửa gì?","type":"what","options":["Hands","Face","Feet"],"answer":1},
+    {"q":"Who does the child help?","qVi":"Bạn nhỏ giúp ai?","type":"who","options":["A teacher","Dad","Mom"],"answer":2}
+  ],
+  "st_t22_ball_team": [
+    {"q":"Who kicks the ball?","qVi":"Ai đá quả bóng?","type":"who","options":["A girl","A boy","A coach"],"answer":0},
+    {"q":"What does the boy catch?","qVi":"Bạn nam bắt gì?","type":"what","options":["A kite","A ball","A book"],"answer":1}
+  ],
+  "st_t22_first_swim": [
+    {"q":"Who helps the girl?","qVi":"Ai giúp bạn nữ?","type":"who","options":["A vet","Mom","A friend"],"answer":2},
+    {"q":"Where does the girl learn to swim?","qVi":"Bạn nữ học bơi ở đâu?","type":"where","options":["At the swimming pool","At the bus stop","At school"],"answer":0}
+  ],
+  "st_t23_big_small": [
+    {"q":"What goes in the small box?","qVi":"Thứ gì vào chiếc hộp nhỏ?","type":"what","options":["A big ball","A small ball","A book"],"answer":1},
+    {"q":"How many boxes are there?","qVi":"Có bao nhiêu chiếc hộp?","type":"how","options":["One","Three","Two"],"answer":2}
+  ],
+  "st_t24_under_chair": [
+    {"q":"What rolls under the chair?","qVi":"Thứ gì lăn xuống dưới ghế?","type":"what","options":["A ball","A book","A toy car"],"answer":0},
+    {"q":"Where is the ball at the beginning?","qVi":"Đầu truyện, quả bóng ở đâu?","type":"where","options":["Under the table","On the chair","In a box"],"answer":1}
+  ]
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dev-dist/
+playwright-report/
+test-results/
+coverage/
+docs/
+prompts/
+reviews/
+design/
+assets-src/
+data/
+tools/
+public/
+runs/
+*.md
+package-lock.json

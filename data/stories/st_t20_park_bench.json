@@ -1,0 +1,170 @@
+{
+    "id":  "st_t20_park_bench",
+    "topic":  "t20",
+    "title":  "The Park Bench",
+    "knownWordRatio":  0.955,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t20_park_bench/1.webp",
+                      "imagePrompt":  "A boy walks along a safe path into a leafy park, with no text.",
+                      "text":  "A boy goes to the park.",
+                      "words":  [
+                                    "a",
+                                    "boy",
+                                    "park",
+                                    "the",
+                                    "to"
+                                ],
+                      "audio":  "audio/stories/st_t20_park_bench_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t20_park_bench/2.webp",
+                      "imagePrompt":  "A girl rests on a wooden bench near a grassy play area, with no text.",
+                      "text":  "A girl sits on a bench.",
+                      "words":  [
+                                    "a",
+                                    "girl",
+                                    "on"
+                                ],
+                      "audio":  "audio/stories/st_t20_park_bench_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t20_park_bench/3.webp",
+                      "imagePrompt":  "The boy smiles and greets the girl beside the bench, with no text or speech bubbles.",
+                      "text":  "The boy says hello. Play? ",
+                      "words":  [
+                                    "boy",
+                                    "hello",
+                                    "play",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t20_park_bench_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t20_park_bench/4.webp",
+                      "imagePrompt":  "The new friends play with a soft ball beside the bench, with no text.",
+                      "text":  "The friends can play ball.",
+                      "words":  [
+                                    "ball",
+                                    "can",
+                                    "play",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t20_park_bench_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Where do the children meet?",
+                     "qVi":  "Hai bạn nhỏ gặp nhau ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "at school",
+                                     "at the park",
+                                     "at the beach"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Who sits on the bench?",
+                     "qVi":  "Ai ngồi trên ghế dài?",
+                     "type":  "who",
+                     "options":  [
+                                     "a boy",
+                                     "a girl",
+                                     "a teacher"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What do the new friends play?",
+                     "qVi":  "Hai người bạn mới chơi gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "chess",
+                                     "tag",
+                                     "ball"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Park friends",
+                                   "image":  "img/stories/st_t20_park_bench/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a boy and girl"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the park"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "meet and play"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The boy goes to the ___.",
+                                  "The girl sits on a ___.",
+                                  "The friends play ___."
+                              ],
+                   "level2":  [
+                                  "park",
+                                  "bench",
+                                  "hello",
+                                  "ball"
+                              ]
+               }
+}

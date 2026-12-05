@@ -1,0 +1,32 @@
+.svg {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  overflow: visible;
+}
+
+.connector {
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.endpoint {
+  fill: var(--color-surface);
+  stroke-width: 4.5;
+}
+
+.dragging .connector,
+.dragging .endpoint {
+  stroke: var(--color-primary);
+}
+
+.correct .connector,
+.correct .endpoint {
+  stroke: var(--color-success);
+}
+
+.wrong .connector,
+.wrong .endpoint {
+  stroke: var(--color-error);
+}

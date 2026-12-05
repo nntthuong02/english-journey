@@ -1,0 +1,238 @@
+[
+  {
+    "file": "public/img/ui/speaker.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "25f2e7be03c668f428269867bdd48cd8f794d9e8",
+      "sizeBytes": 52090,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:65"
+    }
+  },
+  {
+    "file": "public/img/ui/turtle_speed.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "ea7c2168e1a394536931919ac13ec26690e600ac",
+      "sizeBytes": 44088,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:66"
+    }
+  },
+  {
+    "file": "public/img/ui/sticker_album.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "02de5fd6b244f30177abf083ead22c1a324ddf29",
+      "sizeBytes": 68790,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:67"
+    }
+  },
+  {
+    "file": "public/img/ui/parent_gear.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "f737cf3097fc50f5f038c01ed5ede598281fc680",
+      "sizeBytes": 68969,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:68"
+    }
+  },
+  {
+    "file": "public/img/ui/star.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "a0ae777a5d2869e2d4c0859fe4036487f92833c8",
+      "sizeBytes": 47706,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:69"
+    }
+  },
+  {
+    "file": "public/img/ui/lock.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "908bcd50241a9123d50252b895aa04768b82a875",
+      "sizeBytes": 52192,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:70"
+    }
+  },
+  {
+    "file": "public/img/ui/check.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "800de81e0d01fb9ec12a84d2e3732d92214262d3",
+      "sizeBytes": 54931,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:71"
+    }
+  },
+  {
+    "file": "public/img/ui/review_cards.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "1a05407ca144918c0107fa120010633910e92751",
+      "sizeBytes": 65232,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:72"
+    }
+  },
+  {
+    "file": "public/img/ui/play_today.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "cb95a8186b2716774a7a9a159b86664559935744",
+      "sizeBytes": 66217,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:73"
+    }
+  },
+  {
+    "file": "public/img/ui/arrow_right.png",
+    "status": 404,
+    "error": "{\"success\":false,\"error\":\"Upload was not found\"}"
+  },
+  {
+    "file": "public/img/ui/avatar_kid.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "f8f114a00b94f0aafc71d92e039ac31254b3cb60",
+      "sizeBytes": 73591,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:74"
+    }
+  },
+  {
+    "file": "public/img/ui/heart.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "4e03585302ac00e384eb74bd0dc3386e4761c17e",
+      "sizeBytes": 48020,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:75"
+    }
+  },
+  {
+    "file": "public/img/islands/t01.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "23eb125cb2206d6677d27d2cfd2385a21dd5e1b0",
+      "sizeBytes": 169106,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:76"
+    }
+  },
+  {
+    "file": "public/img/islands/t02.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "c77e9c01957f5b3e4de3cf0ad4e005304620e6a9",
+      "sizeBytes": 154119,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:77"
+    }
+  },
+  {
+    "file": "public/img/islands/t03.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "8333f44b9f46ca762e03e6ad0c7c05ac994874e2",
+      "sizeBytes": 163550,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:78"
+    }
+  },
+  {
+    "file": "public/img/islands/t04.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "706dea16d15864cbd34a43951fbacbc4371de25a",
+      "sizeBytes": 138972,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:79"
+    }
+  },
+  {
+    "file": "public/img/islands/t05.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "ee7bf59074b329a650c4c970cf88ff71cac7400e",
+      "sizeBytes": 152151,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:80"
+    }
+  },
+  {
+    "file": "public/img/islands/t06.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "5f5e74b169215a3e6c0735a02587153ffd103736",
+      "sizeBytes": 146906,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:81"
+    }
+  },
+  {
+    "file": "public/img/islands/t07.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "c5c1b86b71e2cab281889b9057bc65b026e46f5a",
+      "sizeBytes": 170608,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:82"
+    }
+  },
+  {
+    "file": "public/img/islands/t08.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "1338edd9371a8b1207fa8a373c5dcde8c27eec46",
+      "sizeBytes": 165306,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:83"
+    }
+  },
+  {
+    "file": "public/img/mascot/turtle_hat.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "8757d240803002ddb8902752a3148bab877dacd1",
+      "sizeBytes": 1168334,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:84"
+    }
+  },
+  {
+    "file": "public/img/sea_sky.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "e6b35beef8810ba48c420b427a432bf954b7280a",
+      "sizeBytes": 1440933,
+      "contentType": "image/png",
+      "placedOnNodeId": "10:85"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+Children's flashcard illustration for 6-year-olds. Glossy flat vector style, soft rounded shapes, thick smooth dark-navy outlines (#1F2A44), bright friendly colors, one soft highlight and gentle inner shading, front or 3/4 view, readable at small size. Show only the named object or scene exactly as it looks in real life: no flowers, leaves, tropical decorations, faces on objects or other extras. Original design, no text, no letters, no numbers.
+
+Square 1:1 sprite sheet, 3 columns x 3 rows (9 equal cells), pure solid flat white background (#FFFFFF) everywhere. NO grid lines, NO borders, NO dividers, NO ground shadows spilling outside cells, NO text, NO letters, NO numbers anywhere in the image. Center each object inside its own cell with at least 12% pure white empty margin on all four sides of every cell. Row-major order (left to right, top to bottom):
+1. marker: a thick cylindrical plastic felt-tip coloring/whiteboard marker with white body, bright purple cap removed beside it (or slightly uncapped showing a thick broad felt nib), clearly a plastic marker pen (not a wax crayon), no text.
+2. glue: a clean yellow-and-white school glue bottle with orange nozzle cap (or solid glue stick tube), completely blank clean label area with NO letters or text.
+3. scissors: a pair of kid-safe rounded-tip school scissors with bright red-orange plastic handle loops and silver metal blades slightly open, 3/4 view.
+4. desk: a single sturdy wooden light-brown school study desk (table with four legs and flat desktop, NO chair attached), 3/4 view.
+5. chair: a single colorful blue-and-wood classroom chair with backrest and four legs (NO desk attached), 3/4 view.
+6. board: a rectangular green classroom chalkboard in a warm wooden frame with a small chalk tray at the bottom, completely blank green surface — NO writing, NO letters, NO numbers, NO drawings.
+7. door: a single closed warm wooden classroom door in a simple clean frame with a round gold doorknob and simple rectangular panels, front/3/4 view.
+8. window: a square wooden-framed classroom window divided into 4 clean sky-blue glass panes with soft diagonal glass shine, front view.
+9. clock: a round analog wall clock with a cheerful yellow frame, white clock face, two dark-navy clock hands, and 12 tiny simple dots around the edge — strictly NO numbers and NO letters on the clock face.

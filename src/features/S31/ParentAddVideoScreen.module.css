@@ -1,0 +1,378 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background:
+    linear-gradient(180deg, rgba(255, 249, 236, 0.25) 0%, #fff9ec 240px),
+    url('/img/sea_sky.png') center top / 100% auto no-repeat;
+  background-color: var(--color-bg);
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.subHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+  background-color: rgba(255, 255, 255, 0.94);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 8px var(--space-24);
+}
+
+.pageTitle {
+  margin: 0 0 2px;
+  font-family: var(--font-title);
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.pageSubtitle {
+  margin: 0;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.toastBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.savedActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-16);
+  align-items: stretch;
+}
+
+.card {
+  min-width: 0;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+  border: 2px solid rgba(91, 100, 120, 0.24);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.cardHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.urlRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.textInput,
+.selectInput,
+.smallInput,
+.roleInput,
+.segEditInput {
+  min-height: 48px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 2px solid #cbd5e1;
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.selectInput {
+  width: 100%;
+}
+
+.textInput {
+  width: 100%;
+  flex: 1;
+  min-width: 0;
+}
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.fieldLabel {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.previewBox {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid #cbe2ff;
+  background-color: #eaf6ff;
+}
+
+.previewIframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 142px;
+  border: 0;
+  display: block;
+}
+
+.previewSvg {
+  width: 100%;
+  max-height: 142px;
+  height: auto;
+  display: block;
+}
+
+.markerPanel {
+  background-color: #f6fbff;
+  border: 2px solid #d5e8fb;
+  border-radius: 16px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.markerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.markerTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.timeBadge {
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background-color: #fff3c4;
+  border: 2px solid #ffb020;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.markerControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.markBtn {
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: 2px solid #bfdbfe;
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.roleInline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.smallInput {
+  width: 96px;
+  min-height: 40px;
+}
+
+.addSegmentBox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.roleInput {
+  width: 82px;
+  flex-shrink: 0;
+}
+
+.segmentList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  max-height: 196px;
+  overflow-y: auto;
+}
+
+.emptySegNote {
+  padding: 14px;
+  border-radius: 14px;
+  background-color: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.segmentItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 14px;
+  background-color: #f8fafc;
+  border: 2px solid #e2e8f0;
+}
+
+.segOrder {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.segRange {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.segEditInput {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  font-family: var(--font-word);
+  font-size: 16px;
+}
+
+.delSegBtn {
+  min-height: 40px;
+  padding: 4px 10px;
+  border-radius: 10px;
+  border: 2px solid #fecaca;
+  background-color: #fff5f5;
+  color: #b91c1c;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.saveFooter {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-24);
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-24);
+  }
+
+  .subHeaderRow,
+  .card {
+    padding: var(--space-16);
+  }
+
+  .urlRow,
+  .addSegmentBox {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .urlRow button,
+  .addSegmentBox button,
+  .roleInput {
+    width: 100%;
+  }
+
+  .segmentItem {
+    flex-wrap: wrap;
+  }
+
+  .segEditInput {
+    flex: 1 1 100%;
+  }
+
+  .metaGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .saveFooter button {
+    width: 100%;
+  }
+}

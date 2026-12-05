@@ -1,0 +1,176 @@
+{
+    "id":  "st_t15_night_lamp",
+    "topic":  "t15",
+    "title":  "The Night Lamp",
+    "knownWordRatio":  0.962,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t15_night_lamp/1.webp",
+                      "imagePrompt":  "A child sits in bed under a soft blanket at night, with no text.",
+                      "text":  "Night! A boy in bed.",
+                      "words":  [
+                                    "a",
+                                    "bed",
+                                    "boy",
+                                    "in",
+                                    "night"
+                                ],
+                      "audio":  "audio/stories/st_t15_night_lamp_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t15_night_lamp/2.webp",
+                      "imagePrompt":  "The bedroom is dim and the child looks worried but safe, with no text.",
+                      "text":  "The boy is scared. The room is dark.",
+                      "words":  [
+                                    "boy",
+                                    "room",
+                                    "scared",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t15_night_lamp_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t15_night_lamp/3.webp",
+                      "imagePrompt":  "Mom switches on a small warm bedside lamp and sits nearby, with no text.",
+                      "text":  "Mom can help. Look! A lamp!",
+                      "words":  [
+                                    "a",
+                                    "can",
+                                    "help",
+                                    "lamp",
+                                    "look",
+                                    "mom"
+                                ],
+                      "audio":  "audio/stories/st_t15_night_lamp_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t15_night_lamp/4.webp",
+                      "imagePrompt":  "The child smiles beneath the warm lamp glow as Mom says good night, with no text.",
+                      "text":  "Good night, Mom! The boy can sleep.",
+                      "words":  [
+                                    "boy",
+                                    "can",
+                                    "good",
+                                    "mom",
+                                    "night",
+                                    "sleep",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t15_night_lamp_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What helps the child feel safe?",
+                     "qVi":  "Vật gì giúp bé yên tâm?",
+                     "type":  "what",
+                     "options":  [
+                                     "a lamp",
+                                     "a ball",
+                                     "a bus"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Who helps the boy?",
+                     "qVi":  "Ai giúp cậu bé?",
+                     "type":  "who",
+                     "options":  [
+                                     "Dad",
+                                     "Mom",
+                                     "a friend"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Where is the boy at night?",
+                     "qVi":  "Ban đêm cậu bé ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "in the park",
+                                     "at school",
+                                     "in bed"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Night lamp",
+                                   "image":  "img/stories/st_t15_night_lamp/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "Mom and child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the bedroom"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "turn on lamp"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "fine"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The child feels ___.",
+                                  "Mom turns on the ___.",
+                                  "The child says good ___."
+                              ],
+                   "level2":  [
+                                  "night",
+                                  "scared",
+                                  "mom",
+                                  "lamp"
+                              ]
+               }
+}

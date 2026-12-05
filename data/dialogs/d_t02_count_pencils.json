@@ -1,0 +1,52 @@
+{
+    "id":  "d_t02_count_pencils",
+    "topic":  "t02",
+    "title":  "Pencils on the Desk",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t02_count_pencils.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t02_count_pencils_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Có bao nhiêu cây bút chì trên bàn mình?",
+                      "en":  "How many pencils are on my desk?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t02_count_pencils_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Một, hai, ba. Ba cây bút chì!",
+                      "en":  "One, two, three. Three pencils!",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t02_count_pencils_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Đúng rồi! Một cây màu đỏ.",
+                      "en":  "Yes! One is red.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  1,
+                       "options":  [
+                                       "It is a circle.",
+                                       "One, two, three. Three pencils!",
+                                       "I am sleepy."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

@@ -1,0 +1,276 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background: url('/img/sea_sky.png') center center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-24) var(--margin-desktop);
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.card {
+  width: 100%;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-floating);
+  padding: var(--space-24) var(--space-32) var(--space-32);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.bodyGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 320px);
+  gap: var(--space-32);
+  align-items: center;
+}
+
+.challengeCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  min-width: 0;
+}
+
+.badgeRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.shieldIcon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+.title {
+  margin: 0 0 2px;
+  font-family: var(--font-title);
+  font-size: 34px;
+  line-height: 40px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.equationCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  padding: var(--space-16) var(--space-24);
+  border-radius: var(--radius-card);
+  background-color: #eef6ff;
+  border: 2px solid rgba(47, 128, 237, 0.25);
+}
+
+.equationText {
+  font-family: var(--font-title);
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.refreshBtn {
+  min-height: 48px;
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--color-primary);
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.refreshBtn:hover {
+  background-color: #dfeeff;
+}
+
+.inputForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.inputLabel {
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.inputActionRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.answerInput {
+  width: 148px;
+  min-height: var(--touch-min);
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--radius-card);
+  border: 3px solid var(--color-primary);
+  background-color: var(--color-surface);
+  font-family: var(--font-title);
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 800;
+  text-align: center;
+  color: var(--color-text);
+}
+
+.answerInputError {
+  border-color: var(--color-error);
+  background-color: #fff5f5;
+}
+
+.unlockBtn {
+  flex: 1;
+}
+
+.toastWrap {
+  width: 100%;
+}
+
+.helperText {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--color-text-muted);
+}
+
+.keypadCol {
+  background-color: #f4f8ff;
+  border-radius: var(--radius-card);
+  padding: var(--space-16);
+  border: 2px solid rgba(47, 128, 237, 0.2);
+}
+
+.keypadGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-12);
+}
+
+.keyBtn {
+  min-height: var(--touch-min);
+  border-radius: var(--radius-sm);
+  border: 2px solid rgba(31, 42, 68, 0.14);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  font-family: var(--font-title);
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 800;
+  color: var(--color-text);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 100ms ease,
+    background-color 120ms ease;
+}
+
+.keyBtn:hover {
+  background-color: #eef6ff;
+  transform: translateY(-1px);
+}
+
+.keyBtn:active {
+  transform: translateY(2px);
+  box-shadow: var(--shadow-card-pressed);
+}
+
+.keyAction {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary);
+  background-color: #eef6ff;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-24) var(--margin-tablet);
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-16) var(--margin-mobile);
+    align-items: flex-start;
+  }
+
+  .card {
+    padding: var(--space-16);
+    border-radius: var(--radius-card);
+    gap: var(--space-16);
+  }
+
+  .bodyGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+  }
+
+  .shieldIcon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .title {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .equationCard {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .equationText {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .answerInput {
+    width: 112px;
+    min-height: var(--touch-min-mobile);
+    font-size: 26px;
+  }
+
+  .keyBtn {
+    min-height: 52px;
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,167 @@
+{
+    "id":  "st_t06_quiet_song",
+    "topic":  "t06",
+    "title":  "The Quiet Song",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t06_quiet_song/1.webp",
+                      "imagePrompt":  "A teacher gestures for a small class to stand and listen, with no text.",
+                      "text":  "Stand up. Listen, please.",
+                      "words":  [
+                                    "listen",
+                                    "please",
+                                    "stand",
+                                    "up"
+                                ],
+                      "audio":  "audio/stories/st_t06_quiet_song_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t06_quiet_song/2.webp",
+                      "imagePrompt":  "Children clap and sing together in a bright classroom, with no text.",
+                      "text":  "Clap, clap. Sing, sing.",
+                      "words":  [
+                                    "clap",
+                                    "sing"
+                                ],
+                      "audio":  "audio/stories/st_t06_quiet_song_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t06_quiet_song/3.webp",
+                      "imagePrompt":  "The teacher puts a finger gently near the lips and children listen, with no text.",
+                      "text":  "Be quiet. Listen, please.",
+                      "words":  [
+                                    "be",
+                                    "listen",
+                                    "please",
+                                    "quiet"
+                                ],
+                      "audio":  "audio/stories/st_t06_quiet_song_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t06_quiet_song/4.webp",
+                      "imagePrompt":  "The children sing and clap together again while the teacher smiles, with no text.",
+                      "text":  "Sing! Clap! Sing and clap!",
+                      "words":  [
+                                    "and",
+                                    "clap",
+                                    "sing"
+                                ],
+                      "audio":  "audio/stories/st_t06_quiet_song_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What do the children do at the end?",
+                     "qVi":  "Cuối truyện các bạn nhỏ làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "sing and clap",
+                                     "run and jump",
+                                     "read and write"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "What do the children do after standing up?",
+                     "qVi":  "Các bạn làm gì sau khi đứng dậy?",
+                     "type":  "what",
+                     "options":  [
+                                     "sleep",
+                                     "listen",
+                                     "run"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "How do they make music with their hands?",
+                     "qVi":  "Các bạn tạo nhạc bằng tay như thế nào?",
+                     "type":  "how",
+                     "options":  [
+                                     "by drawing",
+                                     "by waving",
+                                     "by clapping"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Class song",
+                                   "image":  "img/stories/st_t06_quiet_song/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "teacher and students"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the classroom"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "listen, sing, clap"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Stand up and ___.",
+                                  "Be quiet and ___.",
+                                  "Now sing and ___."
+                              ],
+                   "level2":  [
+                                  "listen",
+                                  "sing",
+                                  "clap",
+                                  "quiet"
+                              ]
+               }
+}

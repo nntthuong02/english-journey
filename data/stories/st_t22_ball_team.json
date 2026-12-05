@@ -1,0 +1,174 @@
+{
+    "id":  "st_t22_ball_team",
+    "topic":  "t22",
+    "title":  "The Ball Team",
+    "knownWordRatio":  0.909,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t22_ball_team/1.webp",
+                      "imagePrompt":  "A girl kicks a soft ball across a grassy play field, with no text.",
+                      "text":  "A girl can kick the ball.",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "can",
+                                    "girl",
+                                    "kick",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t22_ball_team_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t22_ball_team/2.webp",
+                      "imagePrompt":  "A boy catches the ball with both hands as friends watch, with no text.",
+                      "text":  "A boy can catch the ball.",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "boy",
+                                    "can",
+                                    "catch",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t22_ball_team_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t22_ball_team/3.webp",
+                      "imagePrompt":  "The boy throws the soft ball back toward the girl, with no text.",
+                      "text":  "Now the boy can throw.",
+                      "words":  [
+                                    "boy",
+                                    "can",
+                                    "the",
+                                    "throw"
+                                ],
+                      "audio":  "audio/stories/st_t22_ball_team_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t22_ball_team/4.webp",
+                      "imagePrompt":  "The children celebrate their cooperative ball game, with no text.",
+                      "text":  "Kick, catch, throw! Good team!",
+                      "words":  [
+                                    "catch",
+                                    "good",
+                                    "kick",
+                                    "throw"
+                                ],
+                      "audio":  "audio/stories/st_t22_ball_team_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What does the boy do after catching?",
+                     "qVi":  "Sau khi bắt bóng, bạn trai làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "sleep",
+                                     "swim",
+                                     "throw"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Who kicks the ball?",
+                     "qVi":  "Ai đá bóng?",
+                     "type":  "who",
+                     "options":  [
+                                     "a boy",
+                                     "a girl",
+                                     "a teacher"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What can the boy do first?",
+                     "qVi":  "Cậu bé làm gì trước tiên?",
+                     "type":  "what",
+                     "options":  [
+                                     "kick",
+                                     "sleep",
+                                     "catch"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Ball team",
+                                   "image":  "img/stories/st_t22_ball_team/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a girl and boy"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "on the play field"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "kick, catch, throw"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The girl can ___.",
+                                  "The boy can ___.",
+                                  "They make a good ___."
+                              ],
+                   "level2":  [
+                                  "kick",
+                                  "catch",
+                                  "throw",
+                                  "team"
+                              ]
+               }
+}

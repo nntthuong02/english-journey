@@ -1,0 +1,175 @@
+{
+    "id":  "st_t23_big_small",
+    "topic":  "t23",
+    "title":  "Big and Small",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t23_big_small/1.webp",
+                      "imagePrompt":  "Two cardboard boxes of clearly different sizes sit on a floor, with no text.",
+                      "text":  "A big box and a small box.",
+                      "words":  [
+                                    "a",
+                                    "and",
+                                    "big",
+                                    "box",
+                                    "small"
+                                ],
+                      "audio":  "audio/stories/st_t23_big_small_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t23_big_small/2.webp",
+                      "imagePrompt":  "A child puts a large soft ball in the big box, with no text.",
+                      "text":  "The big ball can go in.",
+                      "words":  [
+                                    "ball",
+                                    "big",
+                                    "can",
+                                    "go",
+                                    "in",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t23_big_small_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t23_big_small/3.webp",
+                      "imagePrompt":  "The child puts a small soft ball in the small box, with no text.",
+                      "text":  "The small ball can go in.",
+                      "words":  [
+                                    "ball",
+                                    "can",
+                                    "go",
+                                    "in",
+                                    "small",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t23_big_small_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t23_big_small/4.webp",
+                      "imagePrompt":  "The child points to both matched pairs of boxes and balls, with no text.",
+                      "text":  "Big ball, big box. Small ball, small box.",
+                      "words":  [
+                                    "ball",
+                                    "big",
+                                    "box",
+                                    "small"
+                                ],
+                      "audio":  "audio/stories/st_t23_big_small_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Which box holds the big ball?",
+                     "qVi":  "Hộp nào đựng quả bóng to?",
+                     "type":  "what",
+                     "options":  [
+                                     "the small box",
+                                     "the big box",
+                                     "no box"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What goes in the small box?",
+                     "qVi":  "Vật gì đi vào hộp nhỏ?",
+                     "type":  "what",
+                     "options":  [
+                                     "the big ball",
+                                     "a book",
+                                     "the small ball"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "How many boxes are there?",
+                     "qVi":  "Có bao nhiêu chiếc hộp?",
+                     "type":  "how",
+                     "options":  [
+                                     "two",
+                                     "one",
+                                     "three"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Boxes",
+                                   "image":  "img/stories/st_t23_big_small/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at home"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "match balls and boxes"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "A big ball goes in the ___ box.",
+                                  "A small ball goes in the ___ box.",
+                                  "The child can ___ the balls."
+                              ],
+                   "level2":  [
+                                  "big",
+                                  "small",
+                                  "ball",
+                                  "box"
+                              ]
+               }
+}

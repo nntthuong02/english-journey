@@ -1,0 +1,643 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-16);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.topTabsBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.packTab {
+  min-height: 56px;
+  padding: 6px 18px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #d5e6ff;
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease,
+    transform 120ms ease;
+}
+
+.packTab:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.packTabActive {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-card);
+}
+
+.packIcon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+/* Alphabet (P1) */
+.alphaLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(340px, 1fr);
+  gap: var(--space-24);
+  align-items: stretch;
+  flex: 1;
+}
+
+.alphaGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(64px, 1fr));
+  gap: 10px;
+  align-content: start;
+}
+
+.alphaTile {
+  min-height: 70px;
+  border-radius: 16px;
+  border: 3px solid #d7e6f7;
+  background-color: #f8fbff;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  cursor: pointer;
+  padding: 4px;
+  transition:
+    transform 120ms ease,
+    border-color 120ms ease,
+    background-color 120ms ease;
+}
+
+.alphaTile:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.alphaVowel {
+  background-color: #fff2f3;
+  border-color: #ffd0d4;
+}
+
+.alphaConsonant {
+  background-color: #f2f8ff;
+  border-color: #cbe2ff;
+}
+
+.alphaSelected {
+  background-color: #ffeab5;
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.alphaUpper {
+  font-family: var(--font-word);
+  font-size: 26px;
+  line-height: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.alphaLower {
+  font-family: var(--font-word);
+  font-size: 18px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.spotlightCard {
+  background-color: #f6fbff;
+  border: 3px solid #d5e8fb;
+  border-radius: var(--radius-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.spotlightTop {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.bigLetterBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.bigLetter {
+  font-family: var(--font-word);
+  font-size: 64px;
+  line-height: 70px;
+  font-weight: 700;
+}
+
+.soundBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background-color: #fff5d6;
+  border: 2px solid #ffd470;
+  color: var(--color-text);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.spotlightImgWrap {
+  width: 184px;
+  height: 184px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  border: 3px solid #d5e8fb;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.spotlightImgWrapSmall {
+  width: 140px;
+  height: 140px;
+  border-radius: 18px;
+  background-color: #ffffff;
+  border: 3px solid #d5e8fb;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wordSummary {
+  text-align: center;
+}
+
+.wordSummaryLeft {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.wordXl {
+  margin: 0;
+  font-family: var(--font-word);
+  font-size: 52px;
+  line-height: 60px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.meaningVi {
+  margin: 4px 0 0;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.audioRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
+}
+
+.audioRowLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.phonics_vowel {
+  color: var(--color-vowel);
+}
+
+.phonics_consonant {
+  color: var(--color-consonant);
+}
+
+.phonics_digraph {
+  color: var(--color-digraph);
+}
+
+.phonics_other {
+  color: var(--color-text);
+}
+
+/* CVC (P2) */
+.cvcLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(320px, 1fr);
+  gap: var(--space-24);
+  align-items: stretch;
+  flex: 1;
+}
+
+.cvcLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.vowelPicker {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.sectionLabel {
+  margin: 0;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.vowelButtons {
+  display: flex;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.vowelChip {
+  min-width: 68px;
+  min-height: 64px;
+  padding: 6px 16px;
+  border-radius: 16px;
+  border: 3px solid #ffd0d4;
+  background-color: #fff2f3;
+  color: var(--color-vowel);
+  font-family: var(--font-word);
+  font-size: 28px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+}
+
+.vowelChipActive {
+  background-color: var(--color-vowel);
+  border-color: var(--color-vowel);
+  color: #ffffff;
+}
+
+.cvcSlots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-12);
+  padding: var(--space-16);
+  background-color: #eef7ff;
+  border-radius: var(--radius-card);
+  border: 3px dashed #77c7f2;
+}
+
+.plusSign {
+  font-family: var(--font-title);
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-text-muted);
+}
+
+.cvcBankRow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+}
+
+.bankGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.tileRow {
+  display: flex;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.cvcActionRow {
+  display: flex;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Digraphs (P3/P4) */
+.digraphLayout {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: var(--space-24);
+  align-items: stretch;
+  flex: 1;
+}
+
+.digraphGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+  align-content: start;
+}
+
+.digraphBtn {
+  min-height: 76px;
+  border-radius: 18px;
+  border: 3px solid #dec9f7;
+  background-color: #f9f3ff;
+  color: var(--color-digraph);
+  font-family: var(--font-word);
+  font-size: 34px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: transform 120ms ease;
+}
+
+.digraphBtn:hover {
+  transform: translateY(-2px);
+}
+
+.digraphBtnActive {
+  background-color: var(--color-digraph);
+  border-color: var(--color-digraph);
+  color: #ffffff;
+}
+
+.digraphDetail {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.digraphBanner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.digraphBadge {
+  padding: 6px 20px;
+  border-radius: 16px;
+  background-color: var(--color-digraph);
+  color: #ffffff;
+  font-family: var(--font-word);
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 700;
+}
+
+.digraphWordRow {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-24);
+}
+
+.miniQuizBox {
+  background-color: #fffbf0;
+  border: 3px solid #ffe09b;
+  border-radius: var(--radius-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+/* Rhyme & Syllables (P5) */
+.rhymeLayout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-24);
+  align-items: stretch;
+  flex: 1;
+}
+
+.rhymeCard {
+  background-color: #f6fbff;
+  border: 3px solid #d5e8fb;
+  border-radius: var(--radius-card);
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-16);
+}
+
+.rhymeHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.cardHeading {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.rhymeTargetRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: var(--space-12) var(--space-16);
+  border: 2px solid #e0efff;
+}
+
+.clapIcon {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+.quizChipRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.wordChoiceBtn,
+.countBtn {
+  min-width: 112px;
+  min-height: 64px;
+  padding: 10px 20px;
+  border-radius: 18px;
+  border: 3px solid #cbe2ff;
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-family: var(--font-word);
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+}
+
+.countBtn {
+  font-family: var(--font-ui);
+  font-size: 20px;
+}
+
+.choiceCorrect {
+  background-color: #eafaf0;
+  border-color: var(--color-success);
+  color: #166534;
+}
+
+.choiceWrong {
+  background-color: #fff0f0;
+  border-color: var(--color-error);
+  color: #991b1b;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-16);
+  }
+
+  .alphaLayout,
+  .cvcLayout,
+  .digraphLayout,
+  .rhymeLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-16);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .cardShell {
+    padding: var(--space-16);
+  }
+
+  .packTab {
+    min-height: 48px;
+    padding: 6px 12px;
+    font-size: 16px;
+  }
+
+  .alphaGrid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .alphaTile {
+    min-height: 56px;
+  }
+
+  .spotlightTop,
+  .digraphWordRow,
+  .rhymeTargetRow {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .wordSummaryLeft {
+    align-items: center;
+  }
+
+  .wordXl {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .bigLetter {
+    font-size: 48px;
+    line-height: 54px;
+  }
+
+  .wordChoiceBtn,
+  .countBtn {
+    flex: 1 1 auto;
+    min-height: 54px;
+  }
+}

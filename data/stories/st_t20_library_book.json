@@ -1,0 +1,175 @@
+{
+    "id":  "st_t20_library_book",
+    "topic":  "t20",
+    "title":  "A Book at the Library",
+    "knownWordRatio":  0.957,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t20_library_book/1.webp",
+                      "imagePrompt":  "A father and daughter enter a small welcoming library, with no text or signs.",
+                      "text":  "A girl and Dad go to the library.",
+                      "words":  [
+                                    "a",
+                                    "and",
+                                    "dad",
+                                    "girl",
+                                    "go",
+                                    "library",
+                                    "the",
+                                    "to"
+                                ],
+                      "audio":  "audio/stories/st_t20_library_book_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t20_library_book/2.webp",
+                      "imagePrompt":  "The girl looks at colorful picture books on low library shelves, with no readable text.",
+                      "text":  "Look at the books!",
+                      "words":  [
+                                    "look",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t20_library_book_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t20_library_book/3.webp",
+                      "imagePrompt":  "The girl and father read a picture book together at a table, with no readable text.",
+                      "text":  "The girl can read with Dad.",
+                      "words":  [
+                                    "can",
+                                    "dad",
+                                    "girl",
+                                    "read",
+                                    "the",
+                                    "with"
+                                ],
+                      "audio":  "audio/stories/st_t20_library_book_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t20_library_book/4.webp",
+                      "imagePrompt":  "The girl carries one borrowed picture book home with Dad, with no readable text.",
+                      "text":  "The book can go home.",
+                      "words":  [
+                                    "book",
+                                    "can",
+                                    "go",
+                                    "home",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t20_library_book_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Where do the girl and Dad read?",
+                     "qVi":  "Bạn gái và bố đọc sách ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "at the beach",
+                                     "at the library",
+                                     "at the market"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Who reads with the girl?",
+                     "qVi":  "Ai đọc sách cùng bạn gái?",
+                     "type":  "who",
+                     "options":  [
+                                     "Mom",
+                                     "a friend",
+                                     "Dad"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "What can go home with them?",
+                     "qVi":  "Vật gì có thể theo hai bố con về nhà?",
+                     "type":  "what",
+                     "options":  [
+                                     "a book",
+                                     "a bus",
+                                     "a ball"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Library book",
+                                   "image":  "img/stories/st_t20_library_book/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a girl and Dad"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the library"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "look, read, borrow"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Go to the ___.",
+                                  "Read with ___.",
+                                  "The book goes ___."
+                              ],
+                   "level2":  [
+                                  "girl",
+                                  "dad",
+                                  "library",
+                                  "book"
+                              ]
+               }
+}

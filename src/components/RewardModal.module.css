@@ -1,0 +1,47 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-16);
+  background-color: rgba(31, 42, 68, 0.45);
+}
+
+.card {
+  width: min(100%, 360px);
+  padding: var(--space-32) var(--space-24);
+  border-radius: var(--radius-flashcard);
+  border: 3px solid var(--color-accent);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-floating);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-16);
+}
+
+.artwork {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,172 @@
+{
+    "id":  "st_t21_morning_help",
+    "topic":  "t21",
+    "title":  "A Helpful Morning",
+    "knownWordRatio":  0.947,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t21_morning_help/1.webp",
+                      "imagePrompt":  "A child wakes in a bright bedroom and sits up in bed, with no text.",
+                      "text":  "Morning! I get up.",
+                      "words":  [
+                                    "get",
+                                    "i",
+                                    "morning",
+                                    "up"
+                                ],
+                      "audio":  "audio/stories/st_t21_morning_help_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t21_morning_help/2.webp",
+                      "imagePrompt":  "The child washes the face at a low bathroom sink, with no text.",
+                      "text":  "I wash my face.",
+                      "words":  [
+                                    "face",
+                                    "i",
+                                    "my",
+                                    "wash"
+                                ],
+                      "audio":  "audio/stories/st_t21_morning_help_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t21_morning_help/3.webp",
+                      "imagePrompt":  "The child puts toys into a box while Mom smiles nearby, with no text.",
+                      "text":  "I can help Mom. Tidy up!",
+                      "words":  [
+                                    "can",
+                                    "help",
+                                    "i",
+                                    "mom",
+                                    "tidy",
+                                    "up"
+                                ],
+                      "audio":  "audio/stories/st_t21_morning_help_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t21_morning_help/4.webp",
+                      "imagePrompt":  "The child leaves home with a school bag and waves to Mom, with no text.",
+                      "text":  "Now I go to school.",
+                      "words":  [
+                                    "go",
+                                    "i",
+                                    "school",
+                                    "to"
+                                ],
+                      "audio":  "audio/stories/st_t21_morning_help_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What does the child do before school?",
+                     "qVi":  "Bé làm gì trước khi đi học?",
+                     "type":  "what",
+                     "options":  [
+                                     "tidy up",
+                                     "go to bed",
+                                     "watch TV"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Who does the child help?",
+                     "qVi":  "Bạn nhỏ giúp ai?",
+                     "type":  "who",
+                     "options":  [
+                                     "Dad",
+                                     "a friend",
+                                     "Mom"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "What does the child wash?",
+                     "qVi":  "Bạn nhỏ rửa gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "the face",
+                                     "the car",
+                                     "the floor"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Morning routine",
+                                   "image":  "img/stories/st_t21_morning_help/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child and Mom"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at home"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "wash and tidy"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "I get ___.",
+                                  "I wash my ___.",
+                                  "I help Mom tidy ___."
+                              ],
+                   "level2":  [
+                                  "morning",
+                                  "get up",
+                                  "wash my face",
+                                  "tidy up"
+                              ]
+               }
+}

@@ -1,0 +1,172 @@
+{
+    "id":  "st_t09_kite_and_ball",
+    "topic":  "t09",
+    "title":  "The Kite and the Ball",
+    "knownWordRatio":  0.95,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t09_kite_and_ball/1.webp",
+                      "imagePrompt":  "A child carries a colorful kite and a round ball into a park, with no text.",
+                      "text":  "A kite and a ball.",
+                      "words":  [
+                                    "a",
+                                    "and",
+                                    "ball",
+                                    "kite"
+                                ],
+                      "audio":  "audio/stories/st_t09_kite_and_ball_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t09_kite_and_ball/2.webp",
+                      "imagePrompt":  "The kite rises above the park while the child holds its string, with no text.",
+                      "text":  "The kite can fly.",
+                      "words":  [
+                                    "can",
+                                    "fly",
+                                    "kite",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t09_kite_and_ball_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t09_kite_and_ball/3.webp",
+                      "imagePrompt":  "The ball rolls gently over the grass as the child runs after it, with no text.",
+                      "text":  "The ball can roll. Run!",
+                      "words":  [
+                                    "ball",
+                                    "can",
+                                    "run",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t09_kite_and_ball_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t09_kite_and_ball/4.webp",
+                      "imagePrompt":  "The child carries both toys home under a calm sky, with no text.",
+                      "text":  "The kite and ball go home.",
+                      "words":  [
+                                    "and",
+                                    "ball",
+                                    "go",
+                                    "home",
+                                    "kite",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t09_kite_and_ball_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What can fly?",
+                     "qVi":  "Vật gì có thể bay?",
+                     "type":  "what",
+                     "options":  [
+                                     "the kite",
+                                     "the ball",
+                                     "the block"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "What can roll?",
+                     "qVi":  "Vật gì có thể lăn?",
+                     "type":  "what",
+                     "options":  [
+                                     "the kite",
+                                     "the ball",
+                                     "the book"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Where do the kite and ball go at the end?",
+                     "qVi":  "Cuối truyện diều và bóng đi đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "school",
+                                     "the farm",
+                                     "home"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Two toys",
+                                   "image":  "img/stories/st_t09_kite_and_ball/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the park"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "fly and roll"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The kite can ___.",
+                                  "The ball can ___.",
+                                  "The toys go ___."
+                              ],
+                   "level2":  [
+                                  "kite",
+                                  "fly",
+                                  "ball",
+                                  "home"
+                              ]
+               }
+}

@@ -1,0 +1,310 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background: url('/img/sea_sky.png') center center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--margin-desktop);
+}
+
+.container {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-floating);
+  padding: var(--space-48) var(--space-48) var(--space-32);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.audioCorner {
+  position: absolute;
+  top: var(--space-24);
+  right: var(--space-24);
+  z-index: 2;
+}
+
+.header {
+  padding-right: 76px;
+}
+
+.title {
+  margin: 0 0 var(--space-8);
+  font-family: var(--font-title);
+  font-size: 40px;
+  line-height: 46px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.loadingState {
+  text-align: center;
+}
+
+/* Empty state */
+.emptyLayout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-48);
+  padding-right: 40px;
+}
+
+.emptyMascot {
+  flex-shrink: 0;
+}
+
+.emptyContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-16);
+}
+
+.emptyActions {
+  margin-top: var(--space-8);
+}
+
+.helperNote {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-muted);
+}
+
+/* Select state */
+.selectFlow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.profileGrid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--space-32);
+  padding: var(--space-8) 0;
+}
+
+.continueWrap {
+  display: flex;
+  justify-content: center;
+}
+
+/* Create state */
+.createFlow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.avatarRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-24);
+  align-items: center;
+}
+
+.avatarChoice {
+  width: 112px;
+  height: 112px;
+  padding: 10px;
+  border-radius: var(--radius-card);
+  border: 2px solid var(--color-primary);
+  background-color: var(--color-surface);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 120ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.avatarChoice:hover {
+  transform: translateY(-2px);
+}
+
+.avatarChoiceSelected {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+}
+
+.formRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-24);
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  flex: 1 1 280px;
+  max-width: 420px;
+}
+
+.inputLabel {
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.nameInput {
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: var(--space-12) var(--space-24);
+  border-radius: var(--radius-card);
+  border: 2px solid var(--color-primary);
+  background-color: var(--color-surface);
+  font-family: var(--font-title);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.nameInput::placeholder {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.createActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+}
+
+.errorText {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  font-weight: 700;
+  color: var(--color-error);
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--margin-tablet);
+  }
+
+  .card {
+    padding: var(--space-32);
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--margin-mobile);
+    align-items: flex-start;
+    padding-top: var(--space-24);
+    padding-bottom: var(--space-24);
+  }
+
+  .card {
+    min-height: auto;
+    padding: var(--space-24) var(--space-16);
+    border-radius: var(--radius-card);
+  }
+
+  .audioCorner {
+    top: var(--space-16);
+    right: var(--space-16);
+  }
+
+  .header {
+    padding-right: 60px;
+  }
+
+  .title {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .emptyLayout {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-24);
+    padding-right: 0;
+  }
+
+  .emptyContent {
+    align-items: center;
+  }
+
+  .profileGrid {
+    gap: var(--space-16);
+  }
+
+  .avatarRow {
+    gap: var(--space-12);
+    justify-content: center;
+  }
+
+  .avatarChoice {
+    width: 76px;
+    height: 76px;
+    padding: 6px;
+  }
+
+  .formRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .inputGroup {
+    max-width: 100%;
+    flex-basis: auto;
+  }
+
+  .nameInput {
+    min-height: var(--touch-min-mobile);
+    font-size: 20px;
+    padding: var(--space-8) var(--space-16);
+  }
+
+  .createActions {
+    flex-direction: column;
+  }
+}

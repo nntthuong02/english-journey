@@ -1,0 +1,174 @@
+{
+    "id":  "st_t24_under_chair",
+    "topic":  "t24",
+    "title":  "Under the Chair",
+    "knownWordRatio":  0.958,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t24_under_chair/1.webp",
+                      "imagePrompt":  "A blue ball rests on a sturdy chair in a play room, with no text.",
+                      "text":  "A ball on the chair.",
+                      "words":  [
+                                    "a",
+                                    "ball",
+                                    "chair",
+                                    "on",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t24_under_chair_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t24_under_chair/2.webp",
+                      "imagePrompt":  "The blue ball rolls beneath the chair while a child watches, with no text.",
+                      "text":  "The ball can roll under the chair.",
+                      "words":  [
+                                    "ball",
+                                    "can",
+                                    "chair",
+                                    "the",
+                                    "under"
+                                ],
+                      "audio":  "audio/stories/st_t24_under_chair_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t24_under_chair/3.webp",
+                      "imagePrompt":  "The child searches around the chair and peeks beneath it, with no text.",
+                      "text":  "Where is the ball? Look under!",
+                      "words":  [
+                                    "ball",
+                                    "look",
+                                    "the",
+                                    "under",
+                                    "where"
+                                ],
+                      "audio":  "audio/stories/st_t24_under_chair_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t24_under_chair/4.webp",
+                      "imagePrompt":  "The child reaches under the chair and finds the blue ball, with no text.",
+                      "text":  "Here! The ball under the chair!",
+                      "words":  [
+                                    "ball",
+                                    "chair",
+                                    "here",
+                                    "the",
+                                    "under"
+                                ],
+                      "audio":  "audio/stories/st_t24_under_chair_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Where is the ball at the end?",
+                     "qVi":  "Cuối truyện quả bóng ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "under the chair",
+                                     "on the table",
+                                     "behind the door"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "What rolls under the chair?",
+                     "qVi":  "Vật gì lăn xuống dưới ghế?",
+                     "type":  "what",
+                     "options":  [
+                                     "a book",
+                                     "a ball",
+                                     "a pencil"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Where is the ball at the start?",
+                     "qVi":  "Ban đầu quả bóng ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "under the table",
+                                     "in the bag",
+                                     "on the chair"
+                                 ],
+                     "answer":  2
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Ball and chair",
+                                   "image":  "img/stories/st_t24_under_chair/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the play room"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "roll and find"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "A ball is on the ___.",
+                                  "It rolls ___ the chair.",
+                                  "Look ___ the chair."
+                              ],
+                   "level2":  [
+                                  "ball",
+                                  "chair",
+                                  "under",
+                                  "here"
+                              ]
+               }
+}

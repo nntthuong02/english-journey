@@ -1,0 +1,174 @@
+{
+    "id":  "st_t05_lost_pencil",
+    "topic":  "t05",
+    "title":  "The Lost Pencil",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t05_lost_pencil/1.webp",
+                      "imagePrompt":  "A yellow pencil lies on a tidy classroom desk near a book, with no text.",
+                      "text":  "A pencil on the desk.",
+                      "words":  [
+                                    "a",
+                                    "desk",
+                                    "on",
+                                    "pencil",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t05_lost_pencil_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t05_lost_pencil/2.webp",
+                      "imagePrompt":  "A child lifts a blue book and peeks beneath it, with no text.",
+                      "text":  "Look under the book.",
+                      "words":  [
+                                    "book",
+                                    "look",
+                                    "the",
+                                    "under"
+                                ],
+                      "audio":  "audio/stories/st_t05_lost_pencil_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t05_lost_pencil/3.webp",
+                      "imagePrompt":  "The child searches behind a school bag beside the desk, with no text.",
+                      "text":  "No pencil! Look behind the bag.",
+                      "words":  [
+                                    "bag",
+                                    "behind",
+                                    "look",
+                                    "no",
+                                    "pencil",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t05_lost_pencil_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t05_lost_pencil/4.webp",
+                      "imagePrompt":  "The child finds the yellow pencil inside the open school bag and smiles, with no text.",
+                      "text":  "Here! The pencil in the bag!",
+                      "words":  [
+                                    "bag",
+                                    "here",
+                                    "in",
+                                    "pencil",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t05_lost_pencil_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Where is the pencil?",
+                     "qVi":  "Cây bút chì ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "under the book",
+                                     "on the chair",
+                                     "in the bag"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "What is missing?",
+                     "qVi":  "Vật gì bị thất lạc?",
+                     "type":  "what",
+                     "options":  [
+                                     "a ruler",
+                                     "a book",
+                                     "a pencil"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Where do they look before finding it?",
+                     "qVi":  "Trước khi tìm thấy họ nhìn ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "behind the bag",
+                                     "in the box",
+                                     "under the chair"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Pencil",
+                                   "image":  "img/stories/st_t05_lost_pencil/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a student"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the classroom"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "look and find"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Look under the ___.",
+                                  "Look behind the ___.",
+                                  "The pencil is in the ___."
+                              ],
+                   "level2":  [
+                                  "book",
+                                  "bag",
+                                  "pencil",
+                                  "here"
+                              ]
+               }
+}

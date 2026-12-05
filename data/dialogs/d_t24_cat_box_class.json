@@ -1,0 +1,52 @@
+{
+    "id":  "d_t24_cat_box_class",
+    "topic":  "t24",
+    "title":  "The Classroom Cat Picture",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t24_cat_box_class.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t24_cat_box_class_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Con mèo ở đâu trong bức tranh này?",
+                      "en":  "Where is the cat in this picture?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t24_cat_box_class_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Nó ở dưới chiếc hộp.",
+                      "en":  "It is under the box.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t24_cat_box_class_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Đúng rồi, mình nhìn thấy đuôi nó!",
+                      "en":  "Yes, I can see its tail!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "It is under the box.",
+                                       "I am hungry.",
+                                       "This is my aunt."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

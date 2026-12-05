@@ -1,0 +1,175 @@
+{
+    "id":  "st_t19_bus_stop",
+    "topic":  "t19",
+    "title":  "At the Bus Stop",
+    "knownWordRatio":  0.957,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t19_bus_stop/1.webp",
+                      "imagePrompt":  "A mother and child walk on a sidewalk toward a bus stop, with no text or logos.",
+                      "text":  "Mom and I walk to the bus stop.",
+                      "words":  [
+                                    "and",
+                                    "bus",
+                                    "i",
+                                    "mom",
+                                    "stop",
+                                    "the",
+                                    "to",
+                                    "walk"
+                                ],
+                      "audio":  "audio/stories/st_t19_bus_stop_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t19_bus_stop/2.webp",
+                      "imagePrompt":  "A plain red bus approaches the stop on a quiet road, with no text or logos.",
+                      "text":  "Look! A red bus.",
+                      "words":  [
+                                    "a",
+                                    "bus",
+                                    "look",
+                                    "red"
+                                ],
+                      "audio":  "audio/stories/st_t19_bus_stop_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t19_bus_stop/3.webp",
+                      "imagePrompt":  "The bus waits safely as the mother and child board, with no text or logos.",
+                      "text":  "The bus stops. We go in.",
+                      "words":  [
+                                    "bus",
+                                    "go",
+                                    "in",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t19_bus_stop_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t19_bus_stop/4.webp",
+                      "imagePrompt":  "The child waves from the bus window as school comes into view, with no text or logos.",
+                      "text":  "Goodbye, bus stop! Hello, school!",
+                      "words":  [
+                                    "bus",
+                                    "goodbye",
+                                    "hello",
+                                    "school",
+                                    "stop"
+                                ],
+                      "audio":  "audio/stories/st_t19_bus_stop_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What takes the child to school?",
+                     "qVi":  "Phương tiện nào đưa bé đến trường?",
+                     "type":  "what",
+                     "options":  [
+                                     "a bike",
+                                     "a taxi",
+                                     "a bus"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Who walks with the child?",
+                     "qVi":  "Ai đi bộ cùng bạn nhỏ?",
+                     "type":  "who",
+                     "options":  [
+                                     "Mom",
+                                     "Dad",
+                                     "a teacher"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "What color is the bus?",
+                     "qVi":  "Xe buýt màu gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "blue",
+                                     "red",
+                                     "yellow"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Bus trip",
+                                   "image":  "img/stories/st_t19_bus_stop/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "Mom and child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the bus stop"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "ride to school"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "excited"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Walk to the bus ___.",
+                                  "Look at the red ___.",
+                                  "Go to ___."
+                              ],
+                   "level2":  [
+                                  "mom",
+                                  "bus stop",
+                                  "bus",
+                                  "school"
+                              ]
+               }
+}

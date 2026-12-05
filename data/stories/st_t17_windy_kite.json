@@ -1,0 +1,170 @@
+{
+    "id":  "st_t17_windy_kite",
+    "topic":  "t17",
+    "title":  "A Windy Day",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t17_windy_kite/1.webp",
+                      "imagePrompt":  "A girl stands at a park as wind moves the grass and scarf, with no text.",
+                      "text":  "Windy weather today!",
+                      "words":  [
+                                    "today",
+                                    "weather",
+                                    "windy"
+                                ],
+                      "audio":  "audio/stories/st_t17_windy_kite_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t17_windy_kite/2.webp",
+                      "imagePrompt":  "A bright kite flies high above the girl on a windy day, with no text.",
+                      "text":  "The kite can fly.",
+                      "words":  [
+                                    "can",
+                                    "fly",
+                                    "kite",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t17_windy_kite_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t17_windy_kite/3.webp",
+                      "imagePrompt":  "A few raindrops begin to fall as the girl lowers the kite, with no text.",
+                      "text":  "The rain can come.",
+                      "words":  [
+                                    "can",
+                                    "come",
+                                    "rain",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t17_windy_kite_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t17_windy_kite/4.webp",
+                      "imagePrompt":  "The girl carries the kite home beneath an umbrella, with no text.",
+                      "text":  "Kite and girl go home.",
+                      "words":  [
+                                    "and",
+                                    "girl",
+                                    "go",
+                                    "home",
+                                    "kite"
+                                ],
+                      "audio":  "audio/stories/st_t17_windy_kite_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Why can the kite fly?",
+                     "qVi":  "Vì sao diều bay được?",
+                     "type":  "what",
+                     "options":  [
+                                     "snowy weather",
+                                     "windy weather",
+                                     "hot weather"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What comes after the kite flies?",
+                     "qVi":  "Điều gì xảy ra sau khi diều bay?",
+                     "type":  "what",
+                     "options":  [
+                                     "snow falls",
+                                     "the sun sets",
+                                     "rain comes"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Where do the kite and girl go?",
+                     "qVi":  "Bạn gái và chiếc diều đi đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "home",
+                                     "to the library",
+                                     "to the farm"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Windy day",
+                                   "image":  "img/stories/st_t17_windy_kite/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the park"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "fly kite, go home"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "excited"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Today is ___.",
+                                  "The kite can ___.",
+                                  "The child goes ___."
+                              ],
+                   "level2":  [
+                                  "windy",
+                                  "kite",
+                                  "rain",
+                                  "home"
+                              ]
+               }
+}

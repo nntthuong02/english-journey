@@ -1,0 +1,52 @@
+{
+    "id":  "d_t17_rain_window",
+    "topic":  "t17",
+    "title":  "Rain at the Home Window",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t17_rain_window.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t17_rain_window_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Nhìn ra ngoài kìa. Trời đang mưa.",
+                      "en":  "Look outside. It is raining.",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t17_rain_window_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Chúng mình ra vườn chơi được không?",
+                      "en":  "Can we play in the garden?",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t17_rain_window_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Chúng mình đợi mưa tạnh nhé.",
+                      "en":  "Let\u0027s wait until the rain stops.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Let\u0027s wait until the rain stops.",
+                                       "Yes, I have a pencil.",
+                                       "The cat is in the box."
+                                   ],
+                       "after":  "l2"
+                   }
+               ]
+}

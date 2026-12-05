@@ -1,0 +1,155 @@
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  min-height: 72px;
+  padding: var(--space-8) var(--space-24);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  min-width: 0;
+  flex: 1;
+}
+
+.backBtn {
+  width: auto;
+  min-width: var(--touch-min);
+  height: var(--touch-min);
+  padding: 4px 10px;
+  border: none;
+  border-radius: 18px;
+  background-color: #eef6ff;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  flex-shrink: 0;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 120ms ease,
+    background-color 150ms ease,
+    box-shadow 120ms ease;
+}
+
+.backBtn:hover {
+  background-color: #dfeeff;
+  transform: translateY(-1px);
+}
+
+.backBtn:active {
+  transform: translateY(2px);
+  box-shadow: var(--shadow-card-pressed);
+}
+
+.backIcon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  transform: rotate(180deg);
+}
+
+.backLabel {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.titleBlock {
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 800;
+  color: var(--color-text);
+  overflow-wrap: break-word;
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-16);
+  flex-shrink: 0;
+}
+
+.progressWrap {
+  width: 240px;
+}
+
+@media (max-width: 1023px) {
+  .progressWrap {
+    width: 168px;
+  }
+}
+
+@media (max-width: 767px) {
+  .header {
+    flex-wrap: wrap;
+    gap: var(--space-12);
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .left {
+    flex: 1 1 100%;
+    gap: var(--space-12);
+  }
+
+  .backBtn {
+    width: auto;
+    min-width: var(--touch-min-mobile);
+    min-height: var(--touch-min-mobile);
+    height: auto;
+    padding: 4px 8px;
+  }
+
+  .backIcon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .title {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .right {
+    width: 100%;
+    justify-content: space-between;
+    gap: var(--space-12);
+  }
+
+  .progressWrap {
+    flex: 1;
+    width: auto;
+  }
+}

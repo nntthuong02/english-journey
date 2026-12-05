@@ -1,0 +1,1114 @@
+[
+  {
+    "sheet": "assets-src\\sheets\\v_t01_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "bye (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "good_morning (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "hello.webp đã có (dùng --overwrite để ghi đè)",
+      "hi.webp đã có (dùng --overwrite để ghi đè)",
+      "goodbye.webp đã có (dùng --overwrite để ghi đè)",
+      "bye.webp đã có (dùng --overwrite để ghi đè)",
+      "good_morning.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t01_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "good_afternoon.webp đã có (dùng --overwrite để ghi đè)",
+      "good_night.webp đã có (dùng --overwrite để ghi đè)",
+      "name.webp đã có (dùng --overwrite để ghi đè)",
+      "i.webp đã có (dùng --overwrite để ghi đè)",
+      "you.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t01_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "please (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "sorry (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "yes.webp đã có (dùng --overwrite để ghi đè)",
+      "no.webp đã có (dùng --overwrite để ghi đè)",
+      "please.webp đã có (dùng --overwrite để ghi đè)",
+      "thank_you.webp đã có (dùng --overwrite để ghi đè)",
+      "sorry.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t01_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "boy.webp đã có (dùng --overwrite để ghi đè)",
+      "girl.webp đã có (dùng --overwrite để ghi đè)",
+      "friend.webp đã có (dùng --overwrite để ghi đè)",
+      "teacher.webp đã có (dùng --overwrite để ghi đè)",
+      "student.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t02_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "three (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "one.webp đã có (dùng --overwrite để ghi đè)",
+      "two.webp đã có (dùng --overwrite để ghi đè)",
+      "three.webp đã có (dùng --overwrite để ghi đè)",
+      "four.webp đã có (dùng --overwrite để ghi đè)",
+      "five.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t02_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "seven (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "ten (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "six.webp đã có (dùng --overwrite để ghi đè)",
+      "seven.webp đã có (dùng --overwrite để ghi đè)",
+      "eight.webp đã có (dùng --overwrite để ghi đè)",
+      "nine.webp đã có (dùng --overwrite để ghi đè)",
+      "ten.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t02_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "twelve (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "eleven.webp đã có (dùng --overwrite để ghi đè)",
+      "twelve.webp đã có (dùng --overwrite để ghi đè)",
+      "thirteen.webp đã có (dùng --overwrite để ghi đè)",
+      "fourteen.webp đã có (dùng --overwrite để ghi đè)",
+      "fifteen.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t02_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "sixteen.webp đã có (dùng --overwrite để ghi đè)",
+      "seventeen.webp đã có (dùng --overwrite để ghi đè)",
+      "eighteen.webp đã có (dùng --overwrite để ghi đè)",
+      "nineteen.webp đã có (dùng --overwrite để ghi đè)",
+      "twenty.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t03_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "red.webp đã có (dùng --overwrite để ghi đè)",
+      "blue.webp đã có (dùng --overwrite để ghi đè)",
+      "yellow.webp đã có (dùng --overwrite để ghi đè)",
+      "green.webp đã có (dùng --overwrite để ghi đè)",
+      "orange.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t03_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "purple.webp đã có (dùng --overwrite để ghi đè)",
+      "pink.webp đã có (dùng --overwrite để ghi đè)",
+      "brown.webp đã có (dùng --overwrite để ghi đè)",
+      "black.webp đã có (dùng --overwrite để ghi đè)",
+      "white.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t03_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "gray.webp đã có (dùng --overwrite để ghi đè)",
+      "color.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t04_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "circle.webp đã có (dùng --overwrite để ghi đè)",
+      "square.webp đã có (dùng --overwrite để ghi đè)",
+      "triangle.webp đã có (dùng --overwrite để ghi đè)",
+      "rectangle.webp đã có (dùng --overwrite để ghi đè)",
+      "star.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t04_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "heart.webp đã có (dùng --overwrite để ghi đè)",
+      "oval.webp đã có (dùng --overwrite để ghi đè)",
+      "diamond.webp đã có (dùng --overwrite để ghi đè)",
+      "shape.webp đã có (dùng --overwrite để ghi đè)",
+      "line.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t05_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "marker.webp đã có (dùng --overwrite để ghi đè)",
+      "glue.webp đã có (dùng --overwrite để ghi đè)",
+      "scissors.webp đã có (dùng --overwrite để ghi đè)",
+      "desk.webp đã có (dùng --overwrite để ghi đè)",
+      "chair.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t05_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "board.webp đã có (dùng --overwrite để ghi đè)",
+      "door.webp đã có (dùng --overwrite để ghi đè)",
+      "window.webp đã có (dùng --overwrite để ghi đè)",
+      "clock.webp đã có (dùng --overwrite để ghi đè)",
+      "computer.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t05_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "map.webp đã có (dùng --overwrite để ghi đè)",
+      "paper.webp đã có (dùng --overwrite để ghi đè)",
+      "pencil_case.webp đã có (dùng --overwrite để ghi đè)",
+      "sharpener.webp đã có (dùng --overwrite để ghi đè)",
+      "classroom.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t05_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "school.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t06_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "stand_up.webp đã có (dùng --overwrite để ghi đè)",
+      "sit_down.webp đã có (dùng --overwrite để ghi đè)",
+      "open.webp đã có (dùng --overwrite để ghi đè)",
+      "close.webp đã có (dùng --overwrite để ghi đè)",
+      "look.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t06_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "listen (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "point (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "listen.webp đã có (dùng --overwrite để ghi đè)",
+      "point.webp đã có (dùng --overwrite để ghi đè)",
+      "write.webp đã có (dùng --overwrite để ghi đè)",
+      "read.webp đã có (dùng --overwrite để ghi đè)",
+      "draw.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t06_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "say (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "repeat (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "come_here (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "say.webp đã có (dùng --overwrite để ghi đè)",
+      "repeat.webp đã có (dùng --overwrite để ghi đè)",
+      "come_here.webp đã có (dùng --overwrite để ghi đè)",
+      "go_out.webp đã có (dùng --overwrite để ghi đè)",
+      "be_quiet.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t06_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "touch (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "raise_your_hand.webp đã có (dùng --overwrite để ghi đè)",
+      "clap.webp đã có (dùng --overwrite để ghi đè)",
+      "touch.webp đã có (dùng --overwrite để ghi đè)",
+      "count.webp đã có (dùng --overwrite để ghi đè)",
+      "sing.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t07_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "face (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "head.webp đã có (dùng --overwrite để ghi đè)",
+      "face.webp đã có (dùng --overwrite để ghi đè)",
+      "eye.webp đã có (dùng --overwrite để ghi đè)",
+      "ear.webp đã có (dùng --overwrite để ghi đè)",
+      "nose.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t07_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "mouth.webp đã có (dùng --overwrite để ghi đè)",
+      "tooth.webp đã có (dùng --overwrite để ghi đè)",
+      "hair.webp đã có (dùng --overwrite để ghi đè)",
+      "neck.webp đã có (dùng --overwrite để ghi đè)",
+      "shoulder.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t07_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "arm.webp đã có (dùng --overwrite để ghi đè)",
+      "hand.webp đã có (dùng --overwrite để ghi đè)",
+      "finger.webp đã có (dùng --overwrite để ghi đè)",
+      "leg.webp đã có (dùng --overwrite để ghi đè)",
+      "knee.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t07_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "foot.webp đã có (dùng --overwrite để ghi đè)",
+      "toe.webp đã có (dùng --overwrite để ghi đè)",
+      "body.webp đã có (dùng --overwrite để ghi đè)",
+      "tummy.webp đã có (dùng --overwrite để ghi đè)",
+      "back.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t08_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "mom (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "dad (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "family.webp đã có (dùng --overwrite để ghi đè)",
+      "mother.webp đã có (dùng --overwrite để ghi đè)",
+      "father.webp đã có (dùng --overwrite để ghi đè)",
+      "mom.webp đã có (dùng --overwrite để ghi đè)",
+      "dad.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t08_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "sister (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "grandfather (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "brother.webp đã có (dùng --overwrite để ghi đè)",
+      "sister.webp đã có (dùng --overwrite để ghi đè)",
+      "baby.webp đã có (dùng --overwrite để ghi đè)",
+      "grandmother.webp đã có (dùng --overwrite để ghi đè)",
+      "grandfather.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t08_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "grandpa (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "aunt (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "cousin (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "grandma.webp đã có (dùng --overwrite để ghi đè)",
+      "grandpa.webp đã có (dùng --overwrite để ghi đè)",
+      "uncle.webp đã có (dùng --overwrite để ghi đè)",
+      "aunt.webp đã có (dùng --overwrite để ghi đè)",
+      "cousin.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t09_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "toy.webp đã có (dùng --overwrite để ghi đè)",
+      "ball.webp đã có (dùng --overwrite để ghi đè)",
+      "doll.webp đã có (dùng --overwrite để ghi đè)",
+      "teddy_bear.webp đã có (dùng --overwrite để ghi đè)",
+      "car.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t09_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "robot.webp đã có (dùng --overwrite để ghi đè)",
+      "kite.webp đã có (dùng --overwrite để ghi đè)",
+      "yo_yo.webp đã có (dùng --overwrite để ghi đè)",
+      "puzzle.webp đã có (dùng --overwrite để ghi đè)",
+      "block.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t09_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "train.webp đã có (dùng --overwrite để ghi đè)",
+      "plane.webp đã có (dùng --overwrite để ghi đè)",
+      "boat.webp đã có (dùng --overwrite để ghi đè)",
+      "drum.webp đã có (dùng --overwrite để ghi đè)",
+      "balloon.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t09_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "jump_rope (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "game (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "bike.webp đã có (dùng --overwrite để ghi đè)",
+      "jump_rope.webp đã có (dùng --overwrite để ghi đè)",
+      "game.webp đã có (dùng --overwrite để ghi đè)",
+      "puppet.webp đã có (dùng --overwrite để ghi đè)",
+      "spinning_top.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t10_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "pet.webp đã có (dùng --overwrite để ghi đè)",
+      "dog.webp đã có (dùng --overwrite để ghi đè)",
+      "cat.webp đã có (dùng --overwrite để ghi đè)",
+      "fish.webp đã có (dùng --overwrite để ghi đè)",
+      "bird.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t10_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "mouse (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "rabbit.webp đã có (dùng --overwrite để ghi đè)",
+      "hamster.webp đã có (dùng --overwrite để ghi đè)",
+      "turtle.webp đã có (dùng --overwrite để ghi đè)",
+      "parrot.webp đã có (dùng --overwrite để ghi đè)",
+      "mouse.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t10_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "cow.webp đã có (dùng --overwrite để ghi đè)",
+      "pig.webp đã có (dùng --overwrite để ghi đè)",
+      "horse.webp đã có (dùng --overwrite để ghi đè)",
+      "sheep.webp đã có (dùng --overwrite để ghi đè)",
+      "goat.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t10_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "donkey (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "chicken.webp đã có (dùng --overwrite để ghi đè)",
+      "hen.webp đã có (dùng --overwrite để ghi đè)",
+      "duck.webp đã có (dùng --overwrite để ghi đè)",
+      "goose.webp đã có (dùng --overwrite để ghi đè)",
+      "donkey.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t10_e.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "farm (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "rooster.webp đã có (dùng --overwrite để ghi đè)",
+      "chick.webp đã có (dùng --overwrite để ghi đè)",
+      "puppy.webp đã có (dùng --overwrite để ghi đè)",
+      "kitten.webp đã có (dùng --overwrite để ghi đè)",
+      "farm.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t11_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "elephant (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "animal.webp đã có (dùng --overwrite để ghi đè)",
+      "lion.webp đã có (dùng --overwrite để ghi đè)",
+      "tiger.webp đã có (dùng --overwrite để ghi đè)",
+      "elephant.webp đã có (dùng --overwrite để ghi đè)",
+      "monkey.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t11_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "giraffe.webp đã có (dùng --overwrite để ghi đè)",
+      "zebra.webp đã có (dùng --overwrite để ghi đè)",
+      "bear.webp đã có (dùng --overwrite để ghi đè)",
+      "panda.webp đã có (dùng --overwrite để ghi đè)",
+      "kangaroo.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t11_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "crocodile (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "hippo (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "fox (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "crocodile.webp đã có (dùng --overwrite để ghi đè)",
+      "snake.webp đã có (dùng --overwrite để ghi đè)",
+      "frog.webp đã có (dùng --overwrite để ghi đè)",
+      "hippo.webp đã có (dùng --overwrite để ghi đè)",
+      "fox.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t11_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "wolf.webp đã có (dùng --overwrite để ghi đè)",
+      "deer.webp đã có (dùng --overwrite để ghi đè)",
+      "owl.webp đã có (dùng --overwrite để ghi đè)",
+      "penguin.webp đã có (dùng --overwrite để ghi đè)",
+      "dolphin.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t11_e.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "whale (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "zoo (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "whale.webp đã có (dùng --overwrite để ghi đè)",
+      "shark.webp đã có (dùng --overwrite để ghi đè)",
+      "butterfly.webp đã có (dùng --overwrite để ghi đè)",
+      "bee.webp đã có (dùng --overwrite để ghi đè)",
+      "zoo.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t12_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "food.webp đã có (dùng --overwrite để ghi đè)",
+      "rice.webp đã có (dùng --overwrite để ghi đè)",
+      "bread.webp đã có (dùng --overwrite để ghi đè)",
+      "noodles.webp đã có (dùng --overwrite để ghi đè)",
+      "egg.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t12_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "meat (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "meat.webp đã có (dùng --overwrite để ghi đè)",
+      "soup.webp đã có (dùng --overwrite để ghi đè)",
+      "cake.webp đã có (dùng --overwrite để ghi đè)",
+      "cookie.webp đã có (dùng --overwrite để ghi đè)",
+      "candy.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t12_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "pizza (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "chocolate.webp đã có (dùng --overwrite để ghi đè)",
+      "ice_cream.webp đã có (dùng --overwrite để ghi đè)",
+      "pizza.webp đã có (dùng --overwrite để ghi đè)",
+      "sandwich.webp đã có (dùng --overwrite để ghi đè)",
+      "hamburger.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t12_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "butter (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "hot_dog.webp đã có (dùng --overwrite để ghi đè)",
+      "fries.webp đã có (dùng --overwrite để ghi đè)",
+      "salad.webp đã có (dùng --overwrite để ghi đè)",
+      "cheese.webp đã có (dùng --overwrite để ghi đè)",
+      "butter.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t12_e.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "jam.webp đã có (dùng --overwrite để ghi đè)",
+      "honey.webp đã có (dùng --overwrite để ghi đè)",
+      "sausage.webp đã có (dùng --overwrite để ghi đè)",
+      "pancake.webp đã có (dùng --overwrite để ghi đè)",
+      "cereal.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t12_f.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "dinner (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "breakfast.webp đã có (dùng --overwrite để ghi đè)",
+      "lunch.webp đã có (dùng --overwrite để ghi đè)",
+      "dinner.webp đã có (dùng --overwrite để ghi đè)",
+      "snack.webp đã có (dùng --overwrite để ghi đè)",
+      "yummy.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t13_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "fruit.webp đã có (dùng --overwrite để ghi đè)",
+      "apple.webp đã có (dùng --overwrite để ghi đè)",
+      "banana.webp đã có (dùng --overwrite để ghi đè)",
+      "mango.webp đã có (dùng --overwrite để ghi đè)",
+      "grapes.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t13_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "pineapple (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "pear.webp đã có (dùng --overwrite để ghi đè)",
+      "peach.webp đã có (dùng --overwrite để ghi đè)",
+      "lemon.webp đã có (dùng --overwrite để ghi đè)",
+      "watermelon.webp đã có (dùng --overwrite để ghi đè)",
+      "pineapple.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t13_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "strawberry.webp đã có (dùng --overwrite để ghi đè)",
+      "cherry.webp đã có (dùng --overwrite để ghi đè)",
+      "coconut.webp đã có (dùng --overwrite để ghi đè)",
+      "papaya.webp đã có (dùng --overwrite để ghi đè)",
+      "kiwi.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t13_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "vegetable.webp đã có (dùng --overwrite để ghi đè)",
+      "carrot.webp đã có (dùng --overwrite để ghi đè)",
+      "tomato.webp đã có (dùng --overwrite để ghi đè)",
+      "potato.webp đã có (dùng --overwrite để ghi đè)",
+      "corn.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t13_e.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "drink (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "drink.webp đã có (dùng --overwrite để ghi đè)",
+      "water.webp đã có (dùng --overwrite để ghi đè)",
+      "milk.webp đã có (dùng --overwrite để ghi đè)",
+      "juice.webp đã có (dùng --overwrite để ghi đè)",
+      "tea.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t14_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "clothes.webp đã có (dùng --overwrite để ghi đè)",
+      "shirt.webp đã có (dùng --overwrite để ghi đè)",
+      "t_shirt.webp đã có (dùng --overwrite để ghi đè)",
+      "dress.webp đã có (dùng --overwrite để ghi đè)",
+      "skirt.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t14_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "pants.webp đã có (dùng --overwrite để ghi đè)",
+      "shorts.webp đã có (dùng --overwrite để ghi đè)",
+      "jeans.webp đã có (dùng --overwrite để ghi đè)",
+      "jacket.webp đã có (dùng --overwrite để ghi đè)",
+      "coat.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t14_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "sweater.webp đã có (dùng --overwrite để ghi đè)",
+      "hat.webp đã có (dùng --overwrite để ghi đè)",
+      "cap.webp đã có (dùng --overwrite để ghi đè)",
+      "shoes.webp đã có (dùng --overwrite để ghi đè)",
+      "socks.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t22_a.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "run.webp đã có (dùng --overwrite để ghi đè)",
+      "walk.webp đã có (dùng --overwrite để ghi đè)",
+      "jump.webp đã có (dùng --overwrite để ghi đè)",
+      "swim.webp đã có (dùng --overwrite để ghi đè)",
+      "fly.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t22_b.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "climb.webp đã có (dùng --overwrite để ghi đè)",
+      "dance.webp đã có (dùng --overwrite để ghi đè)",
+      "hop.webp đã có (dùng --overwrite để ghi đè)",
+      "kick.webp đã có (dùng --overwrite để ghi đè)",
+      "throw.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t22_c.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "catch.webp đã có (dùng --overwrite để ghi đè)",
+      "ride.webp đã có (dùng --overwrite để ghi đè)",
+      "skate.webp đã có (dùng --overwrite để ghi đè)",
+      "football.webp đã có (dùng --overwrite để ghi đè)",
+      "basketball.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t22_d.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "badminton.webp đã có (dùng --overwrite để ghi đè)",
+      "volleyball.webp đã có (dùng --overwrite để ghi đè)",
+      "tennis.webp đã có (dùng --overwrite để ghi đè)",
+      "hide_and_seek.webp đã có (dùng --overwrite để ghi đè)",
+      "play_the_piano.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t22_e.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [
+      "like (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "love (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "play_the_guitar.webp đã có (dùng --overwrite để ghi đè)",
+      "can.webp đã có (dùng --overwrite để ghi đè)",
+      "cant.webp đã có (dùng --overwrite để ghi đè)",
+      "like.webp đã có (dùng --overwrite để ghi đè)",
+      "love.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t23_a.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "big.webp đã có (dùng --overwrite để ghi đè)",
+      "small.webp đã có (dùng --overwrite để ghi đè)",
+      "long.webp đã có (dùng --overwrite để ghi đè)",
+      "short.webp đã có (dùng --overwrite để ghi đè)",
+      "tall.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t23_b.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "old.webp đã có (dùng --overwrite để ghi đè)",
+      "new.webp đã có (dùng --overwrite để ghi đè)",
+      "young.webp đã có (dùng --overwrite để ghi đè)",
+      "fast.webp đã có (dùng --overwrite để ghi đè)",
+      "slow.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t23_c.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "heavy.webp đã có (dùng --overwrite để ghi đè)",
+      "light.webp đã có (dùng --overwrite để ghi đè)",
+      "good.webp đã có (dùng --overwrite để ghi đè)",
+      "bad.webp đã có (dùng --overwrite để ghi đè)",
+      "full.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t23_d.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "empty.webp đã có (dùng --overwrite để ghi đè)",
+      "wet.webp đã có (dùng --overwrite để ghi đè)",
+      "dry.webp đã có (dùng --overwrite để ghi đè)",
+      "soft.webp đã có (dùng --overwrite để ghi đè)",
+      "hard.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t24_b.png",
+    "size": [
+      1264,
+      848
+    ],
+    "ok": [],
+    "warn": [],
+    "skip": [
+      "in_front_of.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  }
+]

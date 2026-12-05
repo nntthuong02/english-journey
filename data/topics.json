@@ -1,0 +1,218 @@
+[
+  {
+    "id": "t01",
+    "order": 1,
+    "title": "Greetings & me",
+    "titleVi": "Chào hỏi và bản thân",
+    "color": "#FFB45C",
+    "island": "img/islands/t01.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t02",
+    "order": 2,
+    "title": "Numbers 1–20",
+    "titleVi": "Số đếm 1–20",
+    "color": "#F7D36B",
+    "island": "img/islands/t02.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t03",
+    "order": 3,
+    "title": "Colors",
+    "titleVi": "Màu sắc",
+    "color": "#FF8F74",
+    "island": "img/islands/t03.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t04",
+    "order": 4,
+    "title": "Shapes",
+    "titleVi": "Hình dạng",
+    "color": "#8FD7A7",
+    "island": "img/islands/t04.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t05",
+    "order": 5,
+    "title": "School things",
+    "titleVi": "Đồ dùng học tập",
+    "color": "#77C7F2",
+    "island": "img/islands/t05.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t06",
+    "order": 6,
+    "title": "Classroom commands",
+    "titleVi": "Câu lệnh trong lớp",
+    "color": "#C4A5ED",
+    "island": "img/islands/t06.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t07",
+    "order": 7,
+    "title": "My body",
+    "titleVi": "Cơ thể em",
+    "color": "#F4A6C2",
+    "island": "img/islands/t07.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t08",
+    "order": 8,
+    "title": "Family",
+    "titleVi": "Gia đình",
+    "color": "#A2DCC8",
+    "island": "img/islands/t08.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t09",
+    "order": 9,
+    "title": "Toys",
+    "titleVi": "Đồ chơi",
+    "color": "#EDB36B",
+    "island": "img/islands/t09.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t10",
+    "order": 10,
+    "title": "Pets & farm animals",
+    "titleVi": "Thú cưng và vật nuôi",
+    "color": "#9EC9FF",
+    "island": "img/islands/t10.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t11",
+    "order": 11,
+    "title": "Wild animals",
+    "titleVi": "Động vật hoang dã",
+    "color": "#A7D67A",
+    "island": "img/islands/t11.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t12",
+    "order": 12,
+    "title": "Food",
+    "titleVi": "Đồ ăn",
+    "color": "#FFC894",
+    "island": "img/islands/t12.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t13",
+    "order": 13,
+    "title": "Fruits, vegetables & drinks",
+    "titleVi": "Trái cây, rau củ và đồ uống",
+    "color": "#E6B4E8",
+    "island": "img/islands/t13.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t14",
+    "order": 14,
+    "title": "Clothes",
+    "titleVi": "Quần áo",
+    "color": "#99D9D2",
+    "island": "img/islands/t14.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t15",
+    "order": 15,
+    "title": "My house",
+    "titleVi": "Ngôi nhà của em",
+    "color": "#F7B2A1",
+    "island": "img/islands/t15.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t16",
+    "order": 16,
+    "title": "Feelings",
+    "titleVi": "Cảm xúc",
+    "color": "#B5C9EF",
+    "island": "img/islands/t16.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t17",
+    "order": 17,
+    "title": "Weather",
+    "titleVi": "Thời tiết",
+    "color": "#F8D36C",
+    "island": "img/islands/t17.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t18",
+    "order": 18,
+    "title": "Jobs",
+    "titleVi": "Nghề nghiệp",
+    "color": "#B8D689",
+    "island": "img/islands/t18.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t19",
+    "order": 19,
+    "title": "Transportation",
+    "titleVi": "Phương tiện giao thông",
+    "color": "#A9C4F4",
+    "island": "img/islands/t19.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t20",
+    "order": 20,
+    "title": "Places",
+    "titleVi": "Địa điểm",
+    "color": "#F2BE9B",
+    "island": "img/islands/t20.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t21",
+    "order": 21,
+    "title": "Daily routines",
+    "titleVi": "Sinh hoạt hằng ngày",
+    "color": "#AED6BC",
+    "island": "img/islands/t21.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t22",
+    "order": 22,
+    "title": "Actions & sports",
+    "titleVi": "Hành động và thể thao",
+    "color": "#D9BAF3",
+    "island": "img/islands/t22.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t23",
+    "order": 23,
+    "title": "Describing words",
+    "titleVi": "Từ miêu tả",
+    "color": "#F1B8CB",
+    "island": "img/islands/t23.webp",
+    "pack": "core"
+  },
+  {
+    "id": "t24",
+    "order": 24,
+    "title": "Little words",
+    "titleVi": "Từ nhỏ thường gặp",
+    "color": "#B5D5E8",
+    "island": "img/islands/t24.webp",
+    "pack": "core"
+  }
+]

@@ -1,0 +1,549 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 480px,
+      #0ea6d2 760px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop) var(--space-12);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-card);
+  padding: 10px var(--space-24);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stepTabsRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-8);
+}
+
+.stepTab {
+  min-height: 48px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #d5e6ff;
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 17px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.stepTabActive {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-card);
+}
+
+.stepNum {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: rgba(31, 42, 68, 0.12);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.stepTabActive .stepNum {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.workspaceGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(340px, 0.95fr);
+  gap: var(--space-16);
+  align-items: stretch;
+  flex: 1;
+}
+
+.stageCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.videoFrame {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 3px solid #cbe2ff;
+  background-color: #eaf6ff;
+}
+
+.youtubeIframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+}
+
+.stageSvg {
+  width: 100%;
+  max-height: 246px;
+  height: auto;
+  display: block;
+}
+
+.stageBadges {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.speedChip,
+.roleChip {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.94);
+  border: 2px solid #1f2a44;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.roleChipActive {
+  background-color: #ffe4e6;
+  border-color: #eb5757;
+  color: #991b1b;
+}
+
+.karaokeBox {
+  max-width: 100%;
+  min-height: 76px;
+  padding: var(--space-12) var(--space-16);
+}
+
+.transportRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.speedToggleBtn {
+  min-height: 56px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #d5e6ff;
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.speedToggleActive {
+  background-color: #fff3c4;
+  border-color: #ffb020;
+}
+
+.controlCol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stepDetailCard {
+  background-color: #f6fbff;
+  border: 3px solid #d5e8fb;
+  border-radius: var(--radius-card);
+  padding: 10px var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stepHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
+}
+
+.stepCardTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.stepHint {
+  margin: 0;
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.waitBox {
+  background-color: #fff9ec;
+  border: 2px solid #ffd470;
+  border-radius: 14px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.waitHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.passRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.passBtn {
+  min-height: 48px;
+  padding: 6px 8px;
+  border-radius: 12px;
+  border: 2px solid #cbe2ff;
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.passBtnActive {
+  background-color: #2f80ed;
+  border-color: #2f80ed;
+  color: #ffffff;
+}
+
+.dubBox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dubRoleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.dubLabel {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.dubRoleBtn {
+  min-height: 44px;
+  padding: 4px 14px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #cbe2ff;
+  background-color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.dubRoleBtnActive {
+  background-color: #ffb020;
+  border-color: #1f2a44;
+}
+
+.recordRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  padding: 8px 12px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  border: 2px solid #d5e6ff;
+}
+
+.recordInfo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.recordStatus {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.waveSvg {
+  width: 96px;
+  height: 28px;
+}
+
+.segmentsPanel {
+  background-color: #ffffff;
+  border: 2px solid #dbeafe;
+  border-radius: var(--radius-card);
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.segmentsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.segmentsTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 20px;
+  line-height: 26px;
+  color: var(--color-text);
+}
+
+.miniStars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.miniStarSvg {
+  width: 24px;
+  height: 24px;
+}
+
+.segmentList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 122px;
+  overflow-y: auto;
+}
+
+.segmentBtn {
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 2px solid #e2e8f0;
+  background-color: #f8fafc;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.segmentBtnActive {
+  background-color: #eef6ff;
+  border-color: #2f80ed;
+}
+
+.segTime {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.segText {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-word);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.segRoleTag {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background-color: #ffe4e6;
+  color: #991b1b;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.fallbackCard {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-24);
+  padding: var(--space-24);
+  background-color: #fff9ec;
+  border: 3px solid #ffd470;
+  border-radius: var(--radius-card);
+}
+
+.fallbackSvg {
+  width: 200px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.fallbackText {
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.fallbackTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 32px;
+  line-height: 38px;
+  color: var(--color-text);
+}
+
+.fallbackDesc {
+  margin: 0;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.fallbackActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+}
+
+.externalLinkBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: 0 24px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-family: var(--font-ui);
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: var(--shadow-card);
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-12) var(--margin-tablet) var(--space-16);
+  }
+
+  .workspaceGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-16);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .cardShell {
+    padding: var(--space-12) var(--space-16);
+  }
+
+  .stepTabsRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stepTab {
+    min-height: 48px;
+    font-size: 15px;
+    padding: 6px 8px;
+  }
+
+  .passRow {
+    grid-template-columns: 1fr;
+  }
+
+  .fallbackCard {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-16);
+  }
+
+  .fallbackActions {
+    justify-content: center;
+  }
+
+  .transportRow button,
+  .speedToggleBtn {
+    min-height: 48px;
+    flex: 1 1 44%;
+  }
+}

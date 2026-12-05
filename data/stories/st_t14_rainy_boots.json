@@ -1,0 +1,174 @@
+{
+    "id":  "st_t14_rainy_boots",
+    "topic":  "t14",
+    "title":  "Rainy Boots",
+    "knownWordRatio":  0.909,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t14_rainy_boots/1.webp",
+                      "imagePrompt":  "A child looks at a pair of bright yellow rain boots by the door, with no text.",
+                      "text":  "Rain! Look at my boots.",
+                      "words":  [
+                                    "boots",
+                                    "look",
+                                    "my",
+                                    "rain"
+                                ],
+                      "audio":  "audio/stories/st_t14_rainy_boots_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t14_rainy_boots/2.webp",
+                      "imagePrompt":  "A yellow pair of boots and blue raincoat hang by the door, with no text.",
+                      "text":  "Yellow boots. A blue coat.",
+                      "words":  [
+                                    "a",
+                                    "blue",
+                                    "boots",
+                                    "coat",
+                                    "yellow"
+                                ],
+                      "audio":  "audio/stories/st_t14_rainy_boots_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t14_rainy_boots/3.webp",
+                      "imagePrompt":  "The child puts on the blue coat and yellow boots with adult help, with no text.",
+                      "text":  "The child can walk in boots.",
+                      "words":  [
+                                    "boots",
+                                    "can",
+                                    "in",
+                                    "the",
+                                    "walk"
+                                ],
+                      "audio":  "audio/stories/st_t14_rainy_boots_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t14_rainy_boots/4.webp",
+                      "imagePrompt":  "The child walks safely under an umbrella with boots keeping feet dry, with no text.",
+                      "text":  "Walk in the rain. Dry socks!",
+                      "words":  [
+                                    "dry",
+                                    "in",
+                                    "rain",
+                                    "socks",
+                                    "the",
+                                    "walk"
+                                ],
+                      "audio":  "audio/stories/st_t14_rainy_boots_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What keeps the feet dry?",
+                     "qVi":  "Vật gì giúp đôi chân khô ráo?",
+                     "type":  "what",
+                     "options":  [
+                                     "a hat",
+                                     "a scarf",
+                                     "boots"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "What color is the coat?",
+                     "qVi":  "Áo khoác màu gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "blue",
+                                     "yellow",
+                                     "red"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Where does the child walk?",
+                     "qVi":  "Bạn nhỏ đi bộ ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "in the snow",
+                                     "in the rain",
+                                     "at the beach"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Rain clothes",
+                                   "image":  "img/stories/st_t14_rainy_boots/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "outside the house"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "wear coat and boots"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "Look at my ___.",
+                                  "Put on the ___.",
+                                  "My feet stay ___."
+                              ],
+                   "level2":  [
+                                  "rain",
+                                  "boots",
+                                  "coat",
+                                  "dry"
+                              ]
+               }
+}

@@ -1,0 +1,167 @@
+{
+    "id":  "st_t12_shared_cookie",
+    "topic":  "t12",
+    "title":  "One Cookie, Two Friends",
+    "knownWordRatio":  0.941,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t12_shared_cookie/1.webp",
+                      "imagePrompt":  "Two children look at a single large cookie on a picnic cloth, with no text.",
+                      "text":  "One cookie. Two friends.",
+                      "words":  [
+                                    "cookie",
+                                    "one",
+                                    "two"
+                                ],
+                      "audio":  "audio/stories/st_t12_shared_cookie_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t12_shared_cookie/2.webp",
+                      "imagePrompt":  "A girl gently breaks the cookie into two pieces, with no text.",
+                      "text":  "A girl can share.",
+                      "words":  [
+                                    "a",
+                                    "can",
+                                    "girl"
+                                ],
+                      "audio":  "audio/stories/st_t12_shared_cookie_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t12_shared_cookie/3.webp",
+                      "imagePrompt":  "A boy accepts one cookie piece from his friend and smiles, with no text.",
+                      "text":  "A boy says thank you.",
+                      "words":  [
+                                    "a",
+                                    "boy",
+                                    "thank",
+                                    "you"
+                                ],
+                      "audio":  "audio/stories/st_t12_shared_cookie_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t12_shared_cookie/4.webp",
+                      "imagePrompt":  "The children eat their cookie pieces together at the picnic, with no text.",
+                      "text":  "Two friends eat. Yummy!",
+                      "words":  [
+                                    "eat",
+                                    "two",
+                                    "yummy"
+                                ],
+                      "audio":  "audio/stories/st_t12_shared_cookie_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What do the friends share?",
+                     "qVi":  "Hai người bạn chia nhau gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "a ball",
+                                     "a cookie",
+                                     "a book"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "Who says thank you?",
+                     "qVi":  "Ai nói cảm ơn?",
+                     "type":  "who",
+                     "options":  [
+                                     "the cat",
+                                     "the teacher",
+                                     "the boy"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "How many friends share the cookie?",
+                     "qVi":  "Có bao nhiêu người bạn chia bánh?",
+                     "type":  "how",
+                     "options":  [
+                                     "two",
+                                     "one",
+                                     "three"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Shared cookie",
+                                   "image":  "img/stories/st_t12_shared_cookie/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "two friends"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at a picnic"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "share and eat"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "One ___ for two friends.",
+                                  "The girl can ___.",
+                                  "Both friends ___."
+                              ],
+                   "level2":  [
+                                  "cookie",
+                                  "share",
+                                  "thank you",
+                                  "eat"
+                              ]
+               }
+}

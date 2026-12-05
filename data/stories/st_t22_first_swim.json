@@ -1,0 +1,176 @@
+{
+    "id":  "st_t22_first_swim",
+    "topic":  "t22",
+    "title":  "A First Swim",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t22_first_swim/1.webp",
+                      "imagePrompt":  "A girl stands with an adult beside a shallow swimming pool, with no text.",
+                      "text":  "A girl in the swimming pool.",
+                      "words":  [
+                                    "a",
+                                    "girl",
+                                    "in",
+                                    "pool",
+                                    "swimming",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t22_first_swim_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t22_first_swim/2.webp",
+                      "imagePrompt":  "The girl looks unsure at the water while the adult stays close, with no text or speech bubbles.",
+                      "text":  "The girl is scared. \"Can I swim?\"",
+                      "words":  [
+                                    "can",
+                                    "girl",
+                                    "i",
+                                    "scared",
+                                    "swim",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t22_first_swim_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t22_first_swim/3.webp",
+                      "imagePrompt":  "A friend and the girl practice gentle kicks at the pool edge, with an adult nearby, no text.",
+                      "text":  "A friend can help. Kick, kick!",
+                      "words":  [
+                                    "a",
+                                    "can",
+                                    "friend",
+                                    "help",
+                                    "kick"
+                                ],
+                      "audio":  "audio/stories/st_t22_first_swim_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t22_first_swim/4.webp",
+                      "imagePrompt":  "The girl swims a short safe distance with adult supervision as friends clap, with no text.",
+                      "text":  "The girl can swim. Clap!",
+                      "words":  [
+                                    "can",
+                                    "clap",
+                                    "girl",
+                                    "swim",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t22_first_swim_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "What can the girl do at the end?",
+                     "qVi":  "Cuối truyện bạn gái làm được gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "swim",
+                                     "fly",
+                                     "climb"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Who helps the girl swim?",
+                     "qVi":  "Ai giúp bạn gái tập bơi?",
+                     "type":  "who",
+                     "options":  [
+                                     "a friend",
+                                     "a teacher",
+                                     "Mom"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Where does the girl learn to swim?",
+                     "qVi":  "Bạn gái học bơi ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "in a river",
+                                     "in a swimming pool",
+                                     "in the sea"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "First swim",
+                                   "image":  "img/stories/st_t22_first_swim/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a girl and friend"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at the swimming pool"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "practice and swim"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "The girl feels ___.",
+                                  "A friend can ___.",
+                                  "Now she can ___."
+                              ],
+                   "level2":  [
+                                  "girl",
+                                  "scared",
+                                  "help",
+                                  "swim"
+                              ]
+               }
+}

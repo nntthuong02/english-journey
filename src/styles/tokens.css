@@ -1,0 +1,107 @@
+/*
+ * Design tokens generated from design/tokens.json (Figma source: KkhlR6CjkTi9HAT4SZOLpQ).
+ * Do not edit manually — run `npm run tokens` to regenerate.
+ */
+:root {
+  /* Colors */
+  --color-bg: #fff9ec;
+  --color-surface: #ffffff;
+  --color-primary: #2f80ed;
+  --color-primary-pressed: #1f64c4;
+  --color-accent: #ffb020;
+  --color-success: #27ae60;
+  --color-error: #eb5757;
+  --color-text: #1f2a44;
+  --color-text-muted: #5b6478;
+  --color-vowel: #e8505b;
+  --color-consonant: #2f80ed;
+  --color-digraph: #9b51e0;
+  --color-topic-t01: #ffb45c;
+  --color-topic-t02: #f7d36b;
+  --color-topic-t03: #ff8f74;
+  --color-topic-t04: #8fd7a7;
+  --color-topic-t05: #77c7f2;
+  --color-topic-t06: #c4a5ed;
+  --color-topic-t07: #f4a6c2;
+  --color-topic-t08: #a2dcc8;
+  --color-topic-t09: #edb36b;
+  --color-topic-t10: #9ec9ff;
+  --color-topic-t11: #a7d67a;
+  --color-topic-t12: #ffc894;
+  --color-topic-t13: #e6b4e8;
+  --color-topic-t14: #99d9d2;
+  --color-topic-t15: #f7b2a1;
+  --color-topic-t16: #b5c9ef;
+  --color-topic-t17: #f8d36c;
+  --color-topic-t18: #b8d689;
+  --color-topic-t19: #a9c4f4;
+  --color-topic-t20: #f2be9b;
+  --color-topic-t21: #aed6bc;
+  --color-topic-t22: #d9baf3;
+  --color-topic-t23: #f1b8cb;
+  --color-topic-t24: #b5d5e8;
+
+  /* Typography */
+  --font-word: 'Andika', sans-serif;
+  --font-title: 'Baloo 2', sans-serif;
+  --font-ui: 'Nunito', sans-serif;
+  --font-word-xl: 'Andika', sans-serif;
+  --text-word-xl: 64px;
+  --leading-word-xl: 72px;
+  --weight-word-xl: 700;
+  --text-title: 36px;
+  --leading-title: 44px;
+  --weight-title: 800;
+  --text-ui: 20px;
+  --leading-ui: 28px;
+  --weight-ui: 700;
+  --font-body: 'Nunito', sans-serif;
+  --text-body: 18px;
+  --leading-body: 26px;
+  --weight-body: 400;
+  --font-word-l: 'Andika', sans-serif;
+  --text-word-l: 40px;
+  --leading-word-l: 48px;
+  --weight-word-l: 700;
+  --font-sentence: 'Andika', sans-serif;
+  --text-sentence: 32px;
+  --leading-sentence: 44px;
+  --weight-sentence: 400;
+  --font-ipa: 'Nunito', sans-serif;
+  --text-ipa: 16px;
+  --leading-ipa: 22px;
+  --weight-ipa: 400;
+
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+
+  /* Radii */
+  --radius-12: 12px;
+  --radius-20: 20px;
+  --radius-32: 32px;
+  --radius-999: 999px;
+  --radius-sm: var(--radius-12);
+  --radius-card: var(--radius-20);
+  --radius-flashcard: var(--radius-32);
+  --radius-pill: var(--radius-999);
+
+  /* Shadows & Focus (docs/04 §2, §8) */
+  --shadow-card: 0 4px 0 rgba(31, 42, 68, 0.12);
+  --shadow-card-pressed: 0 2px 0 rgba(31, 42, 68, 0.12);
+  --shadow-floating: 0 10px 28px rgba(31, 42, 68, 0.16);
+  --focus-ring: 0 0 0 4px rgba(47, 128, 237, 0.35);
+
+  /* Touch & Responsive Layout (docs/04 §8) */
+  --touch-min: 64px;
+  --touch-min-mobile: 48px;
+  --container-max: 1200px;
+  --margin-desktop: 48px;
+  --margin-tablet: 32px;
+  --margin-mobile: 16px;
+}

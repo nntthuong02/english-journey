@@ -1,0 +1,286 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 520px,
+      #0ea6d2 780px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-16) var(--margin-desktop);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  min-height: 620px;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-floating);
+  padding: var(--space-16) var(--space-48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activeLayout {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(460px, 500px) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-48);
+}
+
+.cardColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.flashcard {
+  width: 100%;
+  min-height: 540px;
+}
+
+.deckPager {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.pagerBtn {
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  border-radius: var(--radius-pill);
+  border: 2px solid rgba(47, 128, 237, 0.25);
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 24px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pagerBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagerText {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.sidePanel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--space-24);
+  min-width: 0;
+}
+
+.promptGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.panelTitle {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: var(--text-title);
+  line-height: var(--leading-title);
+  font-weight: var(--weight-title);
+  color: var(--color-text);
+}
+
+.panelSubtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.controlsRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-16);
+}
+
+.wordReminder {
+  margin: 0;
+  font-family: var(--font-word);
+  font-size: var(--text-word-l);
+  line-height: var(--leading-word-l);
+  font-weight: var(--weight-word-l);
+  color: var(--color-text);
+}
+
+.micToast {
+  max-width: 100%;
+}
+
+.ctaWrap {
+  padding-top: var(--space-8);
+}
+
+.doneLayout {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-24);
+}
+
+.doneHeading {
+  text-align: center;
+}
+
+.headingXl {
+  margin: 0 0 var(--space-4);
+  font-family: var(--font-title);
+  font-size: 44px;
+  line-height: 52px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.subText {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+  color: var(--color-text-muted);
+}
+
+.doneBody {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: var(--space-32);
+  flex-wrap: wrap;
+}
+
+.doneRewardCard {
+  margin: 0;
+}
+
+.doneActionSide {
+  display: flex;
+  align-items: center;
+  padding-bottom: var(--space-16);
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-16) var(--margin-tablet);
+  }
+
+  .cardShell {
+    padding: var(--space-24) var(--space-32);
+  }
+
+  .activeLayout {
+    grid-template-columns: minmax(300px, 420px) minmax(0, 1fr);
+    gap: var(--space-32);
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-24);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .container {
+    gap: var(--space-16);
+  }
+
+  .cardShell {
+    min-height: auto;
+    padding: var(--space-24) var(--space-16);
+    border-radius: var(--radius-card);
+  }
+
+  .activeLayout {
+    grid-template-columns: 1fr;
+    gap: var(--space-24);
+  }
+
+  .flashcard {
+    min-height: 360px;
+  }
+
+  .sidePanel {
+    align-items: center;
+    text-align: center;
+    gap: var(--space-16);
+  }
+
+  .pagerBtn {
+    min-width: var(--touch-min-mobile);
+    min-height: var(--touch-min-mobile);
+  }
+
+  .panelTitle {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .panelSubtitle {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .controlsRow {
+    justify-content: center;
+  }
+
+  .headingXl {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .doneBody {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-16);
+  }
+
+  .doneActionSide {
+    padding-bottom: 0;
+  }
+}

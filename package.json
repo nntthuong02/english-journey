@@ -1,0 +1,57 @@
+{
+  "name": "kiddo-english",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate:data && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "validate:data": "node -e \"import('esbuild').then(e => e.build({ entryPoints: ['src/content/validate.cli.ts'], bundle: true, platform: 'node', format: 'esm', packages: 'external', outfile: 'node_modules/.cache/validate-data.mjs' })).then(async () => { const { pathToFileURL } = await import('node:url'); const { resolve } = await import('node:path'); await import(pathToFileURL(resolve('node_modules/.cache/validate-data.mjs')).href); })\"",
+    "tokens": "node -e \"import('esbuild').then(e => e.build({ entryPoints: ['src/styles/tokens.cli.ts'], bundle: true, platform: 'node', format: 'esm', packages: 'external', outfile: 'node_modules/.cache/gen-tokens.mjs' })).then(async () => { const { pathToFileURL } = await import('node:url'); const { resolve } = await import('node:path'); await import(pathToFileURL(resolve('node_modules/.cache/gen-tokens.mjs')).href); })\""
+  },
+  "dependencies": {
+    "@fontsource/andika": "^5.3.0",
+    "@fontsource/baloo-2": "^5.3.0",
+    "@fontsource/nunito": "^5.3.0",
+    "dexie": "^4.0.11",
+    "howler": "^2.2.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "zod": "^3.24.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@playwright/test": "^1.50.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.3",
+    "@types/howler": "^2.2.12",
+    "@types/node": "^20.19.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^5.2.0",
+    "@vitest/coverage-v8": "^4.1.12",
+    "eslint": "^9.20.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "fake-indexeddb": "^6.2.9",
+    "globals": "^17.0.0",
+    "jsdom": "^26.0.0",
+    "prettier": "^3.5.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.24.0",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@4.70.0"
+  }
+}

@@ -1,0 +1,332 @@
+.screen {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #0ea6d2;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(14, 166, 210, 0) 0%,
+      rgba(14, 166, 210, 0) 520px,
+      #0ea6d2 780px,
+      #0b8db8 100%
+    ),
+    url('/img/sea_sky.png');
+  background-position:
+    center top,
+    center top;
+  background-size:
+    100% 100%,
+    100% auto;
+  background-repeat: no-repeat, no-repeat;
+  padding: var(--space-12) var(--margin-desktop);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  flex: 1;
+}
+
+.cardShell {
+  width: 100%;
+  flex: 1;
+  min-height: 540px;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-flashcard);
+  box-shadow: var(--shadow-floating);
+  padding: var(--space-16) var(--space-40);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-16);
+  flex-wrap: wrap;
+}
+
+.promptTitle {
+  margin: 0 0 var(--space-4);
+  font-family: var(--font-title);
+  font-size: var(--text-title);
+  line-height: var(--leading-title);
+  font-weight: var(--weight-title);
+  color: var(--color-text);
+}
+
+.promptSub {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-ui);
+  line-height: var(--leading-ui);
+  color: var(--color-text-muted);
+}
+
+.levelSwitch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.levelPill {
+  min-width: 52px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  border: 2px solid rgba(47, 128, 237, 0.25);
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.levelPillActive {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.board {
+  position: relative;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) minmax(100px, 1fr) minmax(180px, 280px);
+  align-items: center;
+  gap: var(--space-16);
+  padding: var(--space-4) 0;
+  touch-action: none;
+}
+
+.lineOverlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: visible;
+}
+
+.connectorStroke {
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.connectorEndpoint {
+  fill: var(--color-surface);
+  stroke-width: 4.5;
+}
+
+.lineDragging .connectorStroke,
+.lineDragging .connectorEndpoint {
+  stroke: var(--color-primary);
+}
+
+.lineCorrect .connectorStroke,
+.lineCorrect .connectorEndpoint {
+  stroke: var(--color-success);
+}
+
+.lineWrong .connectorStroke,
+.lineWrong .connectorEndpoint {
+  stroke: var(--color-error);
+}
+
+.leftCol,
+.rightCol {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.centerSpacer {
+  min-height: 1px;
+}
+
+.wordPill {
+  width: 100%;
+  min-height: 76px;
+  padding: var(--space-12) var(--space-24);
+  border-radius: var(--radius-card);
+  border: 3px solid transparent;
+  background-color: #eaf4ff;
+  color: var(--color-text);
+  font-family: var(--font-word);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 120ms ease,
+    border-color 150ms ease,
+    background-color 150ms ease;
+}
+
+.wordPill:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.pictureTarget {
+  width: 100%;
+  min-height: 116px;
+  padding: var(--space-4);
+  border-radius: var(--radius-card);
+  border: 3px solid rgba(47, 128, 237, 0.16);
+  background-color: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 120ms ease,
+    border-color 150ms ease;
+}
+
+.pictureTarget:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.pictureInner {
+  width: 136px;
+  height: 108px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pictureInner > div {
+  min-height: 100%;
+  padding: 4px;
+}
+
+.pillSelected,
+.targetConnected {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(47, 128, 237, 0.16);
+}
+
+.pillCorrect {
+  border-color: var(--color-success);
+  background-color: #eefcf4;
+}
+
+.pillWrong {
+  border-color: var(--color-error);
+  background-color: #fff2f2;
+}
+
+.footerBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  min-height: 64px;
+  flex-wrap: wrap;
+}
+
+.actionLeft {
+  display: flex;
+  align-items: center;
+}
+
+.toastRight {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+@media (max-width: 1279px) {
+  .screen {
+    padding: var(--space-16) var(--margin-tablet);
+  }
+
+  .cardShell {
+    padding: var(--space-24) var(--space-32);
+  }
+}
+
+@media (max-width: 767px) {
+  .screen {
+    padding: var(--space-12) var(--margin-mobile) var(--space-24);
+    background-size:
+      100% 100%,
+      auto 420px;
+  }
+
+  .container {
+    gap: var(--space-16);
+  }
+
+  .cardShell {
+    min-height: auto;
+    padding: var(--space-24) var(--space-16);
+    border-radius: var(--radius-card);
+    gap: var(--space-16);
+  }
+
+  .promptTitle {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .promptSub {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .board {
+    grid-template-columns: minmax(96px, 1fr) 60px minmax(96px, 1fr);
+    gap: var(--space-8);
+  }
+
+  .wordPill {
+    min-height: 64px;
+    padding: var(--space-8) var(--space-12);
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .pictureTarget {
+    min-height: 88px;
+    padding: var(--space-4);
+  }
+
+  .pictureInner {
+    width: 76px;
+    height: 76px;
+  }
+
+  .footerBar {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .actionLeft,
+  .toastRight {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,168 @@
+{
+    "id":  "st_t01_new_friend",
+    "topic":  "t01",
+    "title":  "A New Friend",
+    "knownWordRatio":  0.944,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t01_new_friend/1.webp",
+                      "imagePrompt":  "A smiling girl waves beside a sunny school gate, with no text.",
+                      "text":  "A girl says hello.",
+                      "words":  [
+                                    "a",
+                                    "girl",
+                                    "hello"
+                                ],
+                      "audio":  "audio/stories/st_t01_new_friend_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t01_new_friend/2.webp",
+                      "imagePrompt":  "A boy waves back near the gate while the girl smiles, with no text.",
+                      "text":  "A boy says hi.",
+                      "words":  [
+                                    "a",
+                                    "boy",
+                                    "hi"
+                                ],
+                      "audio":  "audio/stories/st_t01_new_friend_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t01_new_friend/3.webp",
+                      "imagePrompt":  "The two children play with a ball in a safe school yard, with no text.",
+                      "text":  "The boy and the girl play.",
+                      "words":  [
+                                    "and",
+                                    "boy",
+                                    "girl",
+                                    "play",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t01_new_friend_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t01_new_friend/4.webp",
+                      "imagePrompt":  "The children wave goodbye at the gate with warm friendly faces, with no text.",
+                      "text":  "Goodbye, friend! See you!",
+                      "words":  [
+                                    "friend",
+                                    "goodbye",
+                                    "you"
+                                ],
+                      "audio":  "audio/stories/st_t01_new_friend_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Who says hi?",
+                     "qVi":  "Ai nói lời chào hi?",
+                     "type":  "who",
+                     "options":  [
+                                     "The girl",
+                                     "The boy",
+                                     "The teacher"
+                                 ],
+                     "answer":  1
+                 },
+                 {
+                     "q":  "What do the new friends do?",
+                     "qVi":  "Hai người bạn mới làm gì?",
+                     "type":  "what",
+                     "options":  [
+                                     "play",
+                                     "sleep",
+                                     "cook"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Where do the children meet?",
+                     "qVi":  "Hai bạn nhỏ gặp nhau ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "at the zoo",
+                                     "at school",
+                                     "at home"
+                                 ],
+                     "answer":  1
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "New friends",
+                                   "image":  "img/stories/st_t01_new_friend/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a boy and a girl"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "at school"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "hello and play"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "A girl says ___.",
+                                  "A boy says ___.",
+                                  "The friends ___."
+                              ],
+                   "level2":  [
+                                  "hello",
+                                  "hi",
+                                  "play",
+                                  "goodbye"
+                              ]
+               }
+}

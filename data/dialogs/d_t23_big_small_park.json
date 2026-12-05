@@ -1,0 +1,52 @@
+{
+    "id":  "d_t23_big_small_park",
+    "topic":  "t23",
+    "title":  "Big and Small in the Park",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t23_big_small_park.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t23_big_small_park_l1.mp3",
+                      "by":  "ben",
+                      "vi":  "Chú chó kia to quá!",
+                      "en":  "That dog is big!",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t23_big_small_park_l2.mp3",
+                      "by":  "lily",
+                      "vi":  "Ừ, nhưng chú chó con này nhỏ xíu.",
+                      "en":  "Yes, but this puppy is small.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t23_big_small_park_l3.mp3",
+                      "by":  "ben",
+                      "vi":  "Chó con dễ thương quá.",
+                      "en":  "The puppy is very cute.",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "I am wearing a coat.",
+                                       "The bus is at the stop.",
+                                       "Yes, but this puppy is small."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

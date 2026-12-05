@@ -1,0 +1,343 @@
+# id|mô tả (tiếng Anh) — chỉ ghi từ cần mô tả; từ không có ở đây dùng "one <word>"
+hello|Ben waving one hand high with a big smile
+hi|Lily giving a small casual wave
+goodbye|Ben walking away with a backpack, looking back and waving
+bye|Lily waving from the window of a yellow school bus
+good_morning|Lily stretching in bed by a window with a rising sun
+good_afternoon|Ben waving in a park under a high bright sun
+good_night|Lily in pajamas in bed, crescent moon in the window
+name|a blank name badge pinned on Ben's shirt, Ben pointing at it
+i|Ben pointing at himself with his thumb
+you|Lily pointing straight toward the viewer
+yes|Ben nodding with a thumbs up
+no|Lily shaking her head with arms crossed in an X
+please|Ben with palms together, asking politely
+thank_you|Lily receiving a gift box and bowing slightly with a happy smile
+sorry|Ben looking apologetic next to a knocked-over cup
+boy|Ben standing, full body
+girl|Lily standing, full body
+friend|Ben and Lily walking arm over shoulder
+teacher|an adult woman teacher holding an open book beside a blank board
+student|Ben sitting at a school desk with a backpack
+one|exactly 1 red apple
+two|exactly 2 red apples side by side
+three|exactly 3 red apples in a row
+four|exactly 4 orange balls in a 2x2 square
+five|exactly 5 yellow stars: 3 on top, 2 below
+six|exactly 6 blue balls: 2 rows of 3
+seven|exactly 7 strawberries: 4 on top, 3 below
+eight|exactly 8 green blocks: 2 rows of 4
+nine|exactly 9 purple balls: 3 rows of 3
+ten|exactly 10 red cherries: 2 rows of 5
+eleven|exactly 11 blue dots: two rows of 5 and 1 extra below
+twelve|exactly 12 eggs in a carton: 2 rows of 6
+thirteen|exactly 13 orange dots: two rows of 5 and 3 below
+fourteen|exactly 14 green dots: two rows of 5 and 4 below
+fifteen|exactly 15 pink dots: 3 rows of 5
+sixteen|exactly 16 blue dots: 4 rows of 4
+seventeen|exactly 17 red dots: 3 rows of 5 and 2 below
+eighteen|exactly 18 purple dots: 3 rows of 6
+nineteen|exactly 19 yellow dots: 3 rows of 5 and 4 below
+twenty|exactly 20 green dots: 4 rows of 5
+red|a big paint splash, pure red
+blue|a big paint splash, pure blue
+yellow|a big paint splash, pure yellow
+green|a big paint splash, pure green
+orange|a big paint splash, pure orange color (no fruit)
+purple|a big paint splash, pure purple
+pink|a big paint splash, pure pink
+brown|a big paint splash, pure brown
+black|a big paint splash, pure black
+white|a big white paint splash with a thick dark outline
+gray|a big paint splash, medium gray
+color|an artist palette with many paint colors and a brush
+circle|a flat red circle shape
+square|a flat blue square shape
+triangle|a flat green triangle shape
+rectangle|a flat orange wide rectangle shape
+star|a flat yellow five-point star
+heart|a flat pink heart shape
+oval|a flat purple oval shape
+diamond|a flat light-blue rhombus shape
+shape|a group of a circle, a square and a triangle
+line|one thick straight dark line, diagonal
+bag|a simple handbag with two handles
+school_bag|a school backpack with shoulder straps
+book|a closed hardcover book
+notebook|a spiral-bound notebook
+crayon|one wax crayon with paper wrapper
+marker|one felt-tip marker with its cap off
+glue|a glue stick bottle with an orange cap
+desk|a school desk with no chair
+board|a blank green chalkboard with wooden frame
+clock|a round wall clock with only hands and tick marks, no numbers
+map|an unfolded paper map with simple land and sea, no labels
+paper|a single blank sheet of paper with a folded corner
+sharpener|a small pencil sharpener with curly shavings
+classroom|a classroom with desks, chairs and a blank board
+school|a school building with a flag and a gate, no signs
+stand_up|Ben rising from his chair to stand, small upward motion lines
+sit_down|Lily sitting down onto a chair
+open|Ben opening a book
+close|Lily closing a book with both hands
+look|Ben looking through a magnifying glass
+listen|Lily cupping her hand behind her ear
+point|Ben pointing his index finger at a ball
+write|Lily writing with a pencil on paper (no readable writing)
+read|Ben reading an open picture book
+draw|Lily drawing a house with crayons
+say|Ben talking, an empty speech bubble
+repeat|Lily and a parrot saying the same thing, two matching empty speech bubbles
+come_here|an adult teacher beckoning Ben to come closer
+go_out|Ben walking out through an open classroom door
+be_quiet|Lily with one finger on her lips
+raise_your_hand|Ben seated at a desk raising one hand
+clap|Lily clapping her hands
+touch|Ben touching a soft teddy bear with one finger
+count|Lily counting three apples on her fingers
+sing|Ben singing with musical notes around
+head|Ben's face and head with a soft yellow circle highlight around the whole head
+face|a close-up of Lily's face
+eye|a close-up of one eye
+ear|a close-up of one ear
+nose|a close-up of one nose
+mouth|a close-up of a smiling mouth
+tooth|one clean white tooth
+hair|the back of Lily's head showing her hair
+neck|Ben from shoulders up, neck highlighted with a yellow glow
+shoulder|Ben touching his shoulder, shoulder highlighted with a yellow glow
+arm|a child's whole arm
+hand|one open child's hand with five fingers
+finger|one hand with only the index finger raised
+leg|a child's whole leg
+knee|a child's bent leg with the knee highlighted with a yellow glow
+foot|one bare child's foot
+toe|a bare foot with the big toe highlighted with a yellow glow
+body|Ben standing full body in shorts and T-shirt, arms out
+tummy|Lily patting her tummy
+back|Ben seen from behind, back highlighted with a yellow glow
+family|a family: father, mother, boy and girl together
+mother|a mother hugging her child
+father|a father holding his child's hand
+mom|a smiling mom in an apron
+dad|a smiling dad carrying a child on his shoulders
+brother|an older boy playing with a younger sister, the boy highlighted
+sister|an older girl reading to a younger brother, the girl highlighted
+baby|a baby sitting with a rattle
+grandmother|an elderly woman with gray hair in a rocking chair
+grandfather|an elderly man with gray hair and a walking stick
+grandma|a grandma hugging a child
+grandpa|a grandpa flying a kite with a child
+uncle|an adult man waving, next to a child and the child's father
+aunt|an adult woman giving a child a present
+cousin|two children of similar age playing together at a family picnic
+toy|a toy box full of toys
+car|a red toy car
+train|a colorful toy train
+plane|a toy airplane
+boat|a toy sailboat
+bike|a child's bicycle
+block|colorful wooden building blocks without letters
+game|a board game with dice and pawns, no numbers
+jump_rope|a jump rope with two handles
+puppet|a hand puppet
+spinning_top|a spinning top toy
+pet|a child hugging a puppy and a cat
+mouse|a small gray mouse
+chicken|a chicken (adult bird) walking
+hen|a brown hen sitting on eggs in a nest
+rooster|a rooster crowing, tall red comb and long tail
+chick|a small yellow baby chick
+puppy|a very young puppy
+kitten|a very young kitten
+farm|a farm with a red barn, fence and field
+animal|a group of a lion, an elephant and a monkey
+hippo|a hippopotamus
+zoo|a zoo entrance with animals behind a fence, no signs
+food|a table with several kinds of food
+rice|a bowl of cooked white rice
+egg|one whole egg and one fried egg
+meat|a piece of cooked meat on a plate
+cookie|one chocolate chip cookie
+chocolate|a chocolate bar, no brand
+fries|a plain paper box of french fries
+hot_dog|a hot dog in a bun
+jam|a jar of strawberry jam, no label
+honey|a jar of honey with a honey dipper, no label
+cereal|a bowl of cereal with milk
+breakfast|a child eating breakfast at a table with a rising sun in the window
+lunch|a child eating lunch at school, bright midday sun
+dinner|a family eating dinner at night, moon in the window
+snack|a small plate with cookies and fruit slices
+yummy|Ben licking his lips and rubbing his tummy with food in front
+fruit|a basket of mixed fruit
+grapes|a bunch of purple grapes
+vegetable|a basket of mixed vegetables
+corn|an ear of yellow corn
+drink|Lily drinking from a glass with a straw
+water|a clear glass of water
+juice|a glass of orange juice
+tea|a cup of hot tea with steam
+clothes|several clothes hanging on a rack
+pants|a pair of long trousers
+shorts|a pair of short trousers
+jeans|a pair of blue denim jeans
+jacket|a light zip jacket
+coat|a long warm winter coat
+cap|a baseball cap, no logo
+glasses|a pair of eyeglasses
+uniform|a school uniform on a hanger
+house|a house seen from outside
+home|a happy family at the front door of their house
+room|an empty room with a window and a door
+living_room|a living room with sofa, table and lamp
+bedroom|a bedroom with bed and wardrobe
+kitchen|a kitchen with stove and counter
+bathroom|a bathroom with bathtub, sink and mirror
+tv|a flat television with a blank screen
+picture|a framed landscape painting on a wall
+box|an open cardboard box
+phone|a simple smartphone with a blank screen
+key|one metal door key
+happy|Lily with a big happy smile
+sad|Ben with a sad face and a tear
+angry|Ben frowning with angry eyebrows
+tired|Lily slumped and yawning after running
+hungry|Ben holding his empty tummy, thinking of food
+thirsty|Lily sweating and reaching for a glass of water
+sleepy|Ben rubbing his eyes holding a pillow
+scared|Lily looking frightened, hands near her face
+excited|Ben jumping with both arms up and sparkling eyes
+sick|Lily in bed with a thermometer and red cheeks
+fine|Ben calm and smiling with a thumbs up
+ok|Lily making an OK hand sign
+weather|a sky split into sun, rain cloud and wind
+sunny|a child in a sun hat on a bright sunny day
+rainy|a child with an umbrella in the rain
+cloudy|a sky full of gray clouds over a hill
+windy|a child holding a hat while strong wind bends a tree
+snowy|snow falling on a house with a snowman
+hot|a child sweating and fanning herself under a blazing sun
+cold|a child shivering in a scarf
+warm|a child in a light sweater smiling in gentle sunshine
+cool|a child enjoying a gentle breeze under a shady tree
+sun|the sun alone
+rain|a cloud with falling raindrops
+doctor|a doctor with a stethoscope
+nurse|a nurse holding a clipboard
+cook|a chef with a tall hat holding a pan
+worker|a construction worker with a hard hat
+vet|a veterinarian examining a dog
+artist|a painter with palette and easel
+shopkeeper|a shopkeeper behind a small shop counter
+motorbike|a motorbike
+on_foot|Ben walking to school on a sidewalk
+road|an empty road going into the distance
+street|a city street with houses on both sides, no signs
+traffic_light|a traffic light with red, yellow and green lamps
+market|an open-air market with fruit and vegetable stalls
+supermarket|inside a supermarket with shelves and a cart, no brands
+shop|a small shop front with a display window, no signs
+hospital|a hospital building with a red cross symbol only
+library|a library with bookshelves and a child reading
+movie_theater|inside a cinema with red seats and a blank screen
+bakery|a bakery with bread on shelves
+bank|a bank building with columns and a coin symbol
+post_office|a post office with a mailbox and envelopes
+bus_stop|a bus stop shelter with a bench, no text
+museum|inside a museum with a dinosaur skeleton
+city|a city skyline with tall buildings
+village|a village with small houses and rice fields
+town|a small town with a few buildings and a square
+bookstore|a bookstore with books on tables and a cashier
+get_up|Ben getting out of bed
+wake_up|Lily opening her eyes in bed next to a ringing alarm clock without numbers
+wash_my_face|Ben splashing water on his face at a sink
+brush_my_teeth|Lily brushing her teeth
+have_breakfast|Ben eating bread and milk in the morning
+go_to_school|Lily with a backpack walking to a school building
+have_lunch|Ben eating rice at a school lunch table
+go_home|Lily walking toward her house in the late afternoon
+do_homework|Ben doing homework at a desk with a lamp
+watch_tv|Lily watching television on a sofa
+take_a_bath|Ben in a bathtub with bubbles
+have_dinner|Lily eating dinner with her parents at night
+go_to_bed|Ben climbing into bed in pajamas
+sleep|Lily sleeping peacefully
+eat|Ben eating a bowl of noodles
+comb_my_hair|Lily combing her hair at a mirror
+play|Ben and Lily playing with a ball
+study|Lily studying with open books
+help|Ben helping Lily pick up fallen books
+clean|Ben wiping a table with a cloth
+wash|Lily washing a plate
+tidy_up|Ben putting toys into a box
+get_dressed|Lily putting on her shirt
+morning|a sunrise over a house with a rooster
+afternoon|a high sun with long gentle shadows over a playground
+evening|an orange sunset over houses
+night|a dark blue sky with moon and stars over a house
+day|a bright daytime sky over a green park
+today|a blank calendar page with one box circled and a sun
+every_day|a row of repeating sun and moon pairs
+run|Ben running
+walk|Lily walking
+jump|Ben jumping high
+swim|Lily swimming in a pool
+fly|a bird flying
+climb|Ben climbing a ladder
+dance|Lily dancing
+hop|Ben hopping on one foot
+kick|Lily kicking a ball
+throw|Ben throwing a ball
+catch|Lily catching a ball
+ride|Ben riding a bicycle
+skate|Lily roller skating
+football|Ben playing soccer with a ball and goal
+basketball|Lily shooting a basketball at a hoop
+badminton|Ben playing badminton with racket and shuttlecock
+volleyball|Lily playing volleyball over a net
+tennis|Ben playing tennis
+hide_and_seek|Ben covering his eyes against a tree while Lily hides behind a bush
+play_the_piano|Lily playing the piano
+play_the_guitar|Ben playing the guitar
+can|Ben proudly lifting a box, flexing his arm
+cant|Lily unable to reach a high shelf
+like|Ben smiling with a thumbs up at an ice cream
+love|Lily hugging her teddy bear with hearts around
+big|a huge elephant next to a tiny mouse, the elephant highlighted with a yellow glow
+small|a huge elephant next to a tiny mouse, the mouse highlighted with a yellow glow
+long|a long pencil and a short pencil, the long one highlighted
+short|a long pencil and a short pencil, the short one highlighted
+tall|a tall giraffe next to a small dog, the giraffe highlighted
+old|a very old worn shoe with patches
+new|a shiny brand new shoe with sparkles
+young|a young child next to a grandfather, the child highlighted
+fast|a rabbit running fast with speed lines
+slow|a turtle walking slowly
+heavy|Ben struggling to lift a heavy rock
+light|a feather floating above a hand
+good|Lily getting a gold star for tidy work
+bad|Ben frowning at spilled milk and a mess
+full|a glass completely full of juice
+empty|an empty glass
+wet|a wet dog dripping water
+dry|a clean dry towel in the sun
+soft|a hand pressing a soft pillow
+hard|a hand knocking on a hard rock
+loud|a boy hitting a drum with big sound waves
+quiet|a girl reading silently while a cat sleeps
+strong|a strong man lifting a barbell
+weak|a thin drooping plant needing water
+easy|Ben happily finishing a simple 3-piece puzzle
+difficult|Lily puzzled over a very large jigsaw puzzle
+cute|a very cute baby panda
+funny|a clown making a silly face while a child laughs
+pretty|a pretty flower in bloom
+nice|Ben sharing his cookie with Lily
+in|a small orange cat inside a blue box
+on|a small orange cat sitting on top of a blue box
+under|a small orange cat under a blue table
+next_to|a small orange cat sitting beside a blue box
+behind|a small orange cat peeking from behind a blue box
+in_front_of|a small orange cat sitting in front of a blue box

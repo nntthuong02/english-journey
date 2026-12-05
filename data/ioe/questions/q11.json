@@ -1,0 +1,1082 @@
+[
+    {
+        "id":  "q11_0001",
+        "type":  "Q11",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I am Lily.",
+                        "I is Lily.",
+                        "I are Lily.",
+                        "I be Lily."
+                    ],
+        "answer":  0,
+        "explainVi":  "I đi với am."
+    },
+    {
+        "id":  "q11_0002",
+        "type":  "Q11",
+        "topic":  "t01",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct greeting.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Good mornings!",
+                        "Good morning!",
+                        "Morning good!",
+                        "A good morning!"
+                    ],
+        "answer":  1,
+        "explainVi":  "Lời chào buổi sáng là Good morning!"
+    },
+    {
+        "id":  "q11_0003",
+        "type":  "Q11",
+        "topic":  "t02",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I am six year old.",
+                        "I is six years old.",
+                        "I am six years old.",
+                        "I six years am old."
+                    ],
+        "answer":  2,
+        "explainVi":  "Sau số sáu dùng years old."
+    },
+    {
+        "id":  "q11_0004",
+        "type":  "Q11",
+        "topic":  "t02",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct question.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "How many cat are there?",
+                        "How much cats are there?",
+                        "How many cats is there?",
+                        "How many cats are there?"
+                    ],
+        "answer":  3,
+        "explainVi":  "Many đi với cats số nhiều và are."
+    },
+    {
+        "id":  "q11_0005",
+        "type":  "Q11",
+        "topic":  "t03",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "It is a blue ball.",
+                        "It is an blue ball.",
+                        "It blue is a ball.",
+                        "It is a ball blue."
+                    ],
+        "answer":  0,
+        "explainVi":  "Tính từ blue đứng trước ball; dùng a."
+    },
+    {
+        "id":  "q11_0006",
+        "type":  "Q11",
+        "topic":  "t04",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct question.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "What shape it is?",
+                        "What shape is it?",
+                        "Shape what is it?",
+                        "What is shape it?"
+                    ],
+        "answer":  1,
+        "explainVi":  "Trật tự câu hỏi là What shape is it?"
+    },
+    {
+        "id":  "q11_0007",
+        "type":  "Q11",
+        "topic":  "t05",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This is an pen.",
+                        "These is a pen.",
+                        "This is a pen.",
+                        "This a pen is."
+                    ],
+        "answer":  2,
+        "explainVi":  "Pen bắt đầu bằng phụ âm nên dùng a."
+    },
+    {
+        "id":  "q11_0008",
+        "type":  "Q11",
+        "topic":  "t05",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I have two pencil.",
+                        "I has two pencils.",
+                        "I have two pencil\u0027s.",
+                        "I have two pencils."
+                    ],
+        "answer":  3,
+        "explainVi":  "Two đi với danh từ số nhiều pencils."
+    },
+    {
+        "id":  "q11_0009",
+        "type":  "Q11",
+        "topic":  "t06",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct instruction.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Open your book.",
+                        "Opens your book.",
+                        "Opening your book.",
+                        "Your book open."
+                    ],
+        "answer":  0,
+        "explainVi":  "Mệnh lệnh dùng động từ nguyên mẫu Open."
+    },
+    {
+        "id":  "q11_0010",
+        "type":  "Q11",
+        "topic":  "t06",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct instruction.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Please sits down.",
+                        "Sit down, please.",
+                        "Please sitting down.",
+                        "Sit please down."
+                    ],
+        "answer":  1,
+        "explainVi":  "Sit down là cụm mệnh lệnh."
+    },
+    {
+        "id":  "q11_0011",
+        "type":  "Q11",
+        "topic":  "t07",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I have two foot.",
+                        "I have two feets.",
+                        "I have two feet.",
+                        "I has two feet."
+                    ],
+        "answer":  2,
+        "explainVi":  "Số nhiều của foot là feet."
+    },
+    {
+        "id":  "q11_0012",
+        "type":  "Q11",
+        "topic":  "t08",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "She are my sister.",
+                        "Her is my sister.",
+                        "She my sister is.",
+                        "She is my sister."
+                    ],
+        "answer":  3,
+        "explainVi":  "She đi với is."
+    },
+    {
+        "id":  "q11_0013",
+        "type":  "Q11",
+        "topic":  "t09",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct question.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Do you have a kite?",
+                        "Do you has a kite?",
+                        "Does you have a kite?",
+                        "Do have you a kite?"
+                    ],
+        "answer":  0,
+        "explainVi":  "Sau Do you dùng have."
+    },
+    {
+        "id":  "q11_0014",
+        "type":  "Q11",
+        "topic":  "t10",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The dog have a tail.",
+                        "The dog has a tail.",
+                        "The dog haves a tail.",
+                        "The dog is have a tail."
+                    ],
+        "answer":  1,
+        "explainVi":  "The dog số ít đi với has."
+    },
+    {
+        "id":  "q11_0015",
+        "type":  "Q11",
+        "topic":  "t11",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A tiger can runs.",
+                        "A tiger cans run.",
+                        "A tiger can run.",
+                        "A tiger can running."
+                    ],
+        "answer":  2,
+        "explainVi":  "Sau can là động từ nguyên mẫu run."
+    },
+    {
+        "id":  "q11_0016",
+        "type":  "Q11",
+        "topic":  "t12",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I want a rice.",
+                        "I want an rice.",
+                        "I wants some rice.",
+                        "I want some rice."
+                    ],
+        "answer":  3,
+        "explainVi":  "Rice không đếm được, dùng some."
+    },
+    {
+        "id":  "q11_0017",
+        "type":  "Q11",
+        "topic":  "t13",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I eat an apple.",
+                        "I eat a apple.",
+                        "I eats an apple.",
+                        "I eat apple an."
+                    ],
+        "answer":  0,
+        "explainVi":  "Apple bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+        "id":  "q11_0018",
+        "type":  "Q11",
+        "topic":  "t14",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I am wear a hat.",
+                        "I am wearing a hat.",
+                        "I wearing a hat.",
+                        "I is wearing a hat."
+                    ],
+        "answer":  1,
+        "explainVi":  "Am wearing là cấu trúc hiện tại tiếp diễn với I."
+    },
+    {
+        "id":  "q11_0019",
+        "type":  "Q11",
+        "topic":  "t15",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The cat are in the box.",
+                        "The cat in is the box.",
+                        "The cat is in the box.",
+                        "The cat is on the box."
+                    ],
+        "answer":  2,
+        "explainVi":  "The cat số ít đi với is; in là ở trong."
+    },
+    {
+        "id":  "q11_0020",
+        "type":  "Q11",
+        "topic":  "t16",
+        "level":  1,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I is happy.",
+                        "I are happy.",
+                        "I happy am.",
+                        "I am happy."
+                    ],
+        "answer":  3,
+        "explainVi":  "I đi với am."
+    },
+    {
+        "id":  "q11_0021",
+        "type":  "Q11",
+        "topic":  "t17",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "It is rainy today.",
+                        "It are rainy today.",
+                        "It rainy is today.",
+                        "Today it rainy."
+                    ],
+        "answer":  0,
+        "explainVi":  "It đi với is trước rainy."
+    },
+    {
+        "id":  "q11_0022",
+        "type":  "Q11",
+        "topic":  "t18",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "She is an doctor.",
+                        "She is a doctor.",
+                        "She are a doctor.",
+                        "She a doctor is."
+                    ],
+        "answer":  1,
+        "explainVi":  "Doctor bắt đầu bằng phụ âm nên dùng a."
+    },
+    {
+        "id":  "q11_0023",
+        "type":  "Q11",
+        "topic":  "t19",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I go school by bus to.",
+                        "I go to school on bus by.",
+                        "I go to school by bus.",
+                        "I goes to school by bus."
+                    ],
+        "answer":  2,
+        "explainVi":  "Go to school by bus có trật tự đúng."
+    },
+    {
+        "id":  "q11_0024",
+        "type":  "Q11",
+        "topic":  "t20",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "We goes to the library.",
+                        "We go library to the.",
+                        "We going to the library.",
+                        "We go to the library."
+                    ],
+        "answer":  3,
+        "explainVi":  "We đi với go, và to chỉ đích đến."
+    },
+    {
+        "id":  "q11_0025",
+        "type":  "Q11",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "We read on Monday.",
+                        "We read in Monday.",
+                        "We read at Monday.",
+                        "We reading on Monday."
+                    ],
+        "answer":  0,
+        "explainVi":  "Ngày trong tuần đi với on."
+    },
+    {
+        "id":  "q11_0026",
+        "type":  "Q11",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "February come after January.",
+                        "February comes after January.",
+                        "February comes before January.",
+                        "February coming after January."
+                    ],
+        "answer":  1,
+        "explainVi":  "Tháng Hai đứng sau tháng Một."
+    },
+    {
+        "id":  "q11_0027",
+        "type":  "Q11",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A year have twelve months.",
+                        "A year has twelve month.",
+                        "A year has twelve months.",
+                        "A year is twelve months has."
+                    ],
+        "answer":  2,
+        "explainVi":  "A year số ít dùng has, twelve dùng months."
+    },
+    {
+        "id":  "q11_0028",
+        "type":  "Q11",
+        "topic":  "t21",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This is my one day.",
+                        "This is my first days.",
+                        "This is first my day.",
+                        "This is my first day."
+                    ],
+        "answer":  3,
+        "explainVi":  "First là số thứ tự, đứng trước day."
+    },
+    {
+        "id":  "q11_0029",
+        "type":  "Q11",
+        "topic":  "t05",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I find words in a dictionary.",
+                        "I finds words in a dictionary.",
+                        "I find word in an dictionary.",
+                        "I find words on a dictionary."
+                    ],
+        "answer":  0,
+        "explainVi":  "I đi với find; in a dictionary là trong từ điển."
+    },
+    {
+        "id":  "q11_0030",
+        "type":  "Q11",
+        "topic":  "t05",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Our lesson start now.",
+                        "Our lesson starts now.",
+                        "Our lessons starts now.",
+                        "Our lesson now starts it."
+                    ],
+        "answer":  1,
+        "explainVi":  "Our lesson số ít đi với starts."
+    },
+    {
+        "id":  "q11_0031",
+        "type":  "Q11",
+        "topic":  "t05",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The teacher ask a question.",
+                        "The teacher asks an question.",
+                        "The teacher asks a question.",
+                        "The teacher is ask a question."
+                    ],
+        "answer":  2,
+        "explainVi":  "Teacher số ít dùng asks; question đi với a."
+    },
+    {
+        "id":  "q11_0032",
+        "type":  "Q11",
+        "topic":  "t05",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The letters is on the board.",
+                        "The letter are on the board.",
+                        "The letters on the board is.",
+                        "The letters are on the board."
+                    ],
+        "answer":  3,
+        "explainVi":  "Letters số nhiều đi với are."
+    },
+    {
+        "id":  "q11_0033",
+        "type":  "Q11",
+        "topic":  "t10",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "An ant carries a crumb.",
+                        "A ant carries a crumb.",
+                        "An ant carry a crumb.",
+                        "An ant carries an crumb."
+                    ],
+        "answer":  0,
+        "explainVi":  "Ant dùng an; chủ ngữ số ít dùng carries."
+    },
+    {
+        "id":  "q11_0034",
+        "type":  "Q11",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A crab have two claws.",
+                        "A crab has two claws.",
+                        "A crab has two claw.",
+                        "An crab has two claws."
+                    ],
+        "answer":  1,
+        "explainVi":  "Crab số ít dùng has; two dùng claws."
+    },
+    {
+        "id":  "q11_0035",
+        "type":  "Q11",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The snails moves slowly.",
+                        "The snail move slowly.",
+                        "The snails move slowly.",
+                        "The snails moving slowly."
+                    ],
+        "answer":  2,
+        "explainVi":  "Snails số nhiều đi với move."
+    },
+    {
+        "id":  "q11_0036",
+        "type":  "Q11",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A bat fly at night.",
+                        "A bat flies in night.",
+                        "An bat flies at night.",
+                        "A bat flies at night."
+                    ],
+        "answer":  3,
+        "explainVi":  "Bat số ít dùng flies; at night là ban đêm."
+    },
+    {
+        "id":  "q11_0037",
+        "type":  "Q11",
+        "topic":  "t11",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The cheetah runs fast.",
+                        "The cheetah run fast.",
+                        "The cheetah runs fastly.",
+                        "The cheetah fast runs is."
+                    ],
+        "answer":  0,
+        "explainVi":  "Cheetah số ít dùng runs; fast là trạng từ đúng."
+    },
+    {
+        "id":  "q11_0038",
+        "type":  "Q11",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Peas is green.",
+                        "Peas are green.",
+                        "Pea are green.",
+                        "Peas green are."
+                    ],
+        "answer":  1,
+        "explainVi":  "Peas số nhiều đi với are."
+    },
+    {
+        "id":  "q11_0039",
+        "type":  "Q11",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This onion are large.",
+                        "This onions is large.",
+                        "This onion is large.",
+                        "This is onion large."
+                    ],
+        "answer":  2,
+        "explainVi":  "This onion số ít đi với is."
+    },
+    {
+        "id":  "q11_0040",
+        "type":  "Q11",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The lemon taste sour.",
+                        "The lemon tastes sourly.",
+                        "The lemon sour tastes is.",
+                        "The lemon tastes sour."
+                    ],
+        "answer":  3,
+        "explainVi":  "Lemon số ít đi với tastes; sour là tính từ."
+    },
+    {
+        "id":  "q11_0041",
+        "type":  "Q11",
+        "topic":  "t13",
+        "level":  2,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I put blueberries on my oatmeal.",
+                        "I put blueberrys on my oatmeal.",
+                        "I puts blueberries on my oatmeal.",
+                        "I put blueberries in my oatmeal on."
+                    ],
+        "answer":  0,
+        "explainVi":  "Số nhiều của blueberry là blueberries."
+    },
+    {
+        "id":  "q11_0042",
+        "type":  "Q11",
+        "topic":  "t15",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The lid are on the jar.",
+                        "The lid is on the jar.",
+                        "The lid on is the jar.",
+                        "The lids is on the jar."
+                    ],
+        "answer":  1,
+        "explainVi":  "Lid số ít đi với is; on chỉ vị trí ở trên."
+    },
+    {
+        "id":  "q11_0043",
+        "type":  "Q11",
+        "topic":  "t15",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Mom cook in the kitchen.",
+                        "Mom cooks at the kitchen in.",
+                        "Mom cooks in the kitchen.",
+                        "Mom is cooks in the kitchen."
+                    ],
+        "answer":  2,
+        "explainVi":  "Mom số ít đi với cooks."
+    },
+    {
+        "id":  "q11_0044",
+        "type":  "Q11",
+        "topic":  "t15",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I dries my hands with a towel.",
+                        "I dry my hand with an towel.",
+                        "I dry my hands by a towel with.",
+                        "I dry my hands with a towel."
+                    ],
+        "answer":  3,
+        "explainVi":  "I dùng dry; towel bắt đầu bằng phụ âm dùng a."
+    },
+    {
+        "id":  "q11_0045",
+        "type":  "Q11",
+        "topic":  "t15",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The curtains cover the window.",
+                        "The curtains covers the window.",
+                        "The curtain cover the window.",
+                        "The curtains is cover the window."
+                    ],
+        "answer":  0,
+        "explainVi":  "Curtains số nhiều đi với cover."
+    },
+    {
+        "id":  "q11_0046",
+        "type":  "Q11",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The river flow past our village.",
+                        "The river flows past our village.",
+                        "The river flows passed our village.",
+                        "The river is flows past our village."
+                    ],
+        "answer":  1,
+        "explainVi":  "River số ít dùng flows; past nghĩa là đi qua."
+    },
+    {
+        "id":  "q11_0047",
+        "type":  "Q11",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The roots grows in the soil.",
+                        "The root grow in the soil.",
+                        "The roots grow in the soil.",
+                        "The roots in the soil grows."
+                    ],
+        "answer":  2,
+        "explainVi":  "Roots số nhiều đi với grow."
+    },
+    {
+        "id":  "q11_0048",
+        "type":  "Q11",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "A island is in the lake.",
+                        "An island are in the lake.",
+                        "An island in the lake are.",
+                        "An island is in the lake."
+                    ],
+        "answer":  3,
+        "explainVi":  "Island bắt đầu bằng âm nguyên âm dùng an."
+    },
+    {
+        "id":  "q11_0049",
+        "type":  "Q11",
+        "topic":  "t17",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The forest has tall trees.",
+                        "The forest have tall trees.",
+                        "The forest has tall tree.",
+                        "The forest is has tall trees."
+                    ],
+        "answer":  0,
+        "explainVi":  "Forest số ít dùng has; trees số nhiều."
+    },
+    {
+        "id":  "q11_0050",
+        "type":  "Q11",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "She play the violin.",
+                        "She plays the violin.",
+                        "She plays a violin the.",
+                        "She is plays the violin."
+                    ],
+        "answer":  1,
+        "explainVi":  "She số ít dùng plays; nhạc cụ đi với the."
+    },
+    {
+        "id":  "q11_0051",
+        "type":  "Q11",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "We plays chess on Saturday.",
+                        "We play chess in Saturday.",
+                        "We play chess on Saturday.",
+                        "We playing chess on Saturday."
+                    ],
+        "answer":  2,
+        "explainVi":  "We dùng play; thứ trong tuần đi với on."
+    },
+    {
+        "id":  "q11_0052",
+        "type":  "Q11",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "I like read stories.",
+                        "I likes reading stories.",
+                        "I like reading storys.",
+                        "I like reading stories."
+                    ],
+        "answer":  3,
+        "explainVi":  "Like có thể đi với reading; stories là số nhiều đúng."
+    },
+    {
+        "id":  "q11_0053",
+        "type":  "Q11",
+        "topic":  "t22",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "They go fishing by the lake.",
+                        "They goes fishing by the lake.",
+                        "They go fish by the lake.",
+                        "They going fishing by the lake."
+                    ],
+        "answer":  0,
+        "explainVi":  "They đi với go; go fishing là cụm đúng."
+    },
+    {
+        "id":  "q11_0054",
+        "type":  "Q11",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "This bridge are narrow.",
+                        "This bridge is narrow.",
+                        "These bridge is narrow.",
+                        "This bridge narrow is."
+                    ],
+        "answer":  1,
+        "explainVi":  "This bridge số ít đi với is."
+    },
+    {
+        "id":  "q11_0055",
+        "type":  "Q11",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The soup too is salty.",
+                        "The soup is salty too much.",
+                        "The soup is too salty.",
+                        "The soup are too salty."
+                    ],
+        "answer":  2,
+        "explainVi":  "Too đứng ngay trước tính từ salty."
+    },
+    {
+        "id":  "q11_0056",
+        "type":  "Q11",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Her hair are curly.",
+                        "Her hairs is curly.",
+                        "Her hair curly is.",
+                        "Her hair is curly."
+                    ],
+        "answer":  3,
+        "explainVi":  "Hair trong câu này là danh từ không đếm được, đi với is."
+    },
+    {
+        "id":  "q11_0057",
+        "type":  "Q11",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "The stone feels rough.",
+                        "The stone feel rough.",
+                        "The stone feels roughly.",
+                        "The stone is feels rough."
+                    ],
+        "answer":  0,
+        "explainVi":  "Stone số ít dùng feels; rough là tính từ."
+    },
+    {
+        "id":  "q11_0058",
+        "type":  "Q11",
+        "topic":  "t23",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "Be carefully near the stove.",
+                        "Be careful near the stove.",
+                        "Being careful near the stove.",
+                        "Careful be near stove the."
+                    ],
+        "answer":  1,
+        "explainVi":  "Sau Be dùng tính từ careful."
+    },
+    {
+        "id":  "q11_0059",
+        "type":  "Q11",
+        "topic":  "t24",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "There is two cups on the tray.",
+                        "There are two cup on the tray.",
+                        "There are two cups on the tray.",
+                        "There two cups are on the tray."
+                    ],
+        "answer":  2,
+        "explainVi":  "Two cups số nhiều nên dùng There are."
+    },
+    {
+        "id":  "q11_0060",
+        "type":  "Q11",
+        "topic":  "t24",
+        "level":  3,
+        "skill":  "grammar:sentence_check",
+        "stem":  "Choose the correct sentence.",
+        "image":  null,
+        "audio":  null,
+        "options":  [
+                        "These is my books.",
+                        "This are my books.",
+                        "These are my book.",
+                        "These are my books."
+                    ],
+        "answer":  3,
+        "explainVi":  "These đi với are và danh từ số nhiều books."
+    }
+]

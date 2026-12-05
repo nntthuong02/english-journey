@@ -1,0 +1,178 @@
+{
+    "id":  "st_t15_cat_in_box",
+    "topic":  "t15",
+    "title":  "The Cat and the Box",
+    "knownWordRatio":  1,
+    "pages":  [
+                  {
+                      "n":  1,
+                      "image":  "img/stories/st_t15_cat_in_box/1.webp",
+                      "imagePrompt":  "An empty cardboard box sits on the living room floor, with no text.",
+                      "text":  "A box in the living room.",
+                      "words":  [
+                                    "a",
+                                    "box",
+                                    "in",
+                                    "living",
+                                    "room",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t15_cat_in_box_p1.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  2,
+                      "image":  "img/stories/st_t15_cat_in_box/2.webp",
+                      "imagePrompt":  "A small cat peeks from inside the cardboard box, with no text.",
+                      "text":  "A cat can hide in the box.",
+                      "words":  [
+                                    "a",
+                                    "box",
+                                    "can",
+                                    "cat",
+                                    "hide",
+                                    "in",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t15_cat_in_box_p2.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  3,
+                      "image":  "img/stories/st_t15_cat_in_box/3.webp",
+                      "imagePrompt":  "A child checks beneath a table while the box stays nearby, with no text.",
+                      "text":  "Look under the table. No cat!",
+                      "words":  [
+                                    "cat",
+                                    "look",
+                                    "no",
+                                    "table",
+                                    "the",
+                                    "under"
+                                ],
+                      "audio":  "audio/stories/st_t15_cat_in_box_p3.mp3",
+                      "timings":  [
+
+                                  ]
+                  },
+                  {
+                      "n":  4,
+                      "image":  "img/stories/st_t15_cat_in_box/4.webp",
+                      "imagePrompt":  "The child finds the cat looking out of the open box, with no text.",
+                      "text":  "Here! The cat in the box!",
+                      "words":  [
+                                    "box",
+                                    "cat",
+                                    "here",
+                                    "in",
+                                    "the"
+                                ],
+                      "audio":  "audio/stories/st_t15_cat_in_box_p4.mp3",
+                      "timings":  [
+
+                                  ]
+                  }
+              ],
+    "quiz":  [
+                 {
+                     "q":  "Where does the cat hide?",
+                     "qVi":  "Con mèo trốn ở đâu?",
+                     "type":  "where",
+                     "options":  [
+                                     "in the box",
+                                     "under the bed",
+                                     "behind the door"
+                                 ],
+                     "answer":  0
+                 },
+                 {
+                     "q":  "Who hides in the box?",
+                     "qVi":  "Ai trốn trong hộp?",
+                     "type":  "who",
+                     "options":  [
+                                     "the dog",
+                                     "the rabbit",
+                                     "the cat"
+                                 ],
+                     "answer":  2
+                 },
+                 {
+                     "q":  "Where do they look but find no cat?",
+                     "qVi":  "Họ tìm ở đâu nhưng không thấy mèo?",
+                     "type":  "where",
+                     "options":  [
+                                     "under the table",
+                                     "on the bed",
+                                     "behind the door"
+                                 ],
+                     "answer":  0
+                 }
+             ],
+    "pictureMap":  {
+                       "slots":  [
+                                     "beginning",
+                                     "middle",
+                                     "middle",
+                                     "end"
+                                 ],
+                       "pages":  [
+                                     1,
+                                     2,
+                                     3,
+                                     4
+                                 ]
+                   },
+    "mindMap":  {
+                    "center":  {
+                                   "label":  "Cat and box",
+                                   "image":  "img/stories/st_t15_cat_in_box/1.webp"
+                               },
+                    "branches":  [
+                                     {
+                                         "key":  "who",
+                                         "label":  "Who?",
+                                         "items":  [
+                                                       "a child and cat"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "where",
+                                         "label":  "Where?",
+                                         "items":  [
+                                                       "in the living room"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "what",
+                                         "label":  "What?",
+                                         "items":  [
+                                                       "hide and find"
+                                                   ]
+                                     },
+                                     {
+                                         "key":  "feeling",
+                                         "label":  "Feeling?",
+                                         "items":  [
+                                                       "happy"
+                                                   ]
+                                     }
+                                 ]
+                },
+    "retell":  {
+                   "level1":  [
+                                  "A box in the ___.",
+                                  "The cat can ___ in it.",
+                                  "The cat is in the ___."
+                              ],
+                   "level2":  [
+                                  "cat",
+                                  "box",
+                                  "hide",
+                                  "here"
+                              ]
+               }
+}

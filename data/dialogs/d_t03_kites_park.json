@@ -1,0 +1,52 @@
+{
+    "id":  "d_t03_kites_park",
+    "topic":  "t03",
+    "title":  "Kites at the Park",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t03_kites_park.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t03_kites_park_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Con diều nào là của bạn, Ben?",
+                      "en":  "Which kite is yours, Ben?",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t03_kites_park_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Con diều màu xanh lá là của mình.",
+                      "en":  "The green kite is mine.",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t03_kites_park_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Nó bay cao quá!",
+                      "en":  "It is flying high!",
+                      "id":  "l3"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  2,
+                       "options":  [
+                                       "I am hungry.",
+                                       "This is my bedroom.",
+                                       "The green kite is mine."
+                                   ],
+                       "after":  "l1"
+                   }
+               ]
+}

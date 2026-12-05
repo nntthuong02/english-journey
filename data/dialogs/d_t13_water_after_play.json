@@ -1,0 +1,59 @@
+{
+    "id":  "d_t13_water_after_play",
+    "topic":  "t13",
+    "title":  "Water After Play at the Park",
+    "characters":  [
+                       {
+                           "voice":  "boy",
+                           "name":  "Ben",
+                           "id":  "ben"
+                       },
+                       {
+                           "voice":  "girl",
+                           "name":  "Lily",
+                           "id":  "lily"
+                       }
+                   ],
+    "scene":  "img/dialogs/d_t13_water_after_play.webp",
+    "lines":  [
+                  {
+                      "audio":  "audio/dialogs/d_t13_water_after_play_l1.mp3",
+                      "by":  "lily",
+                      "vi":  "Bạn trông khát nước quá, Ben.",
+                      "en":  "You look thirsty, Ben.",
+                      "id":  "l1"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t13_water_after_play_l2.mp3",
+                      "by":  "ben",
+                      "vi":  "Cho mình xin ít nước được không?",
+                      "en":  "Can I have some water, please?",
+                      "id":  "l2"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t13_water_after_play_l3.mp3",
+                      "by":  "lily",
+                      "vi":  "Được chứ. Của bạn đây.",
+                      "en":  "Of course. Here you are.",
+                      "id":  "l3"
+                  },
+                  {
+                      "audio":  "audio/dialogs/d_t13_water_after_play_l4.mp3",
+                      "by":  "ben",
+                      "vi":  "Cảm ơn bạn!",
+                      "en":  "Thank you!",
+                      "id":  "l4"
+                  }
+              ],
+    "choose":  [
+                   {
+                       "answer":  0,
+                       "options":  [
+                                       "Of course. Here you are.",
+                                       "My hat is red.",
+                                       "It is a square."
+                                   ],
+                       "after":  "l2"
+                   }
+               ]
+}
