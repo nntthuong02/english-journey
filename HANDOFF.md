@@ -8,7 +8,11 @@ REPO WRITER: NONE
 
 ## Nhật ký (mới nhất ở trên)
 
-- 2026-12-06 05:44 | CODEX | IMG12 | DONE | 2 PNG mới 1536×1024; 6 PNG có sẵn 1264×848 bỏ qua; reviews/IMG12-report.md
+- 2026-12-06 06:11 | ANTIGRAVITY | UXFLASH | DONE | Thêm công tắc "Gợi ý tiếng Việt" (mặc định bật, nhớ qua localStorage, role="switch"), hiện word.vi trên "Tap the card to flip" và hiện từ tiếng Anh bên dưới khi đã lật (chừa chỗ chống nhảy bố cục) ở 1280x800 & 390px; lint/29 files 165 tests/build/35-35 e2e + 2 ảnh pass; reviews/UXFLASH-report.md
+
+- 2026-12-06 06:06 | ANTIGRAVITY | FIXOFFLINE | DONE | Precache 571 entries (17798.97 KiB) gồm toàn bộ public/img & font trong sw.js, sửa WordImage không kẹt placeholder khi quay lại thẻ/online, sửa race test wire1.spec.ts srs-review (lỗi do test); lint/29 files 164 tests/build/e2e x2 (34/34) pass; reviews/FIXOFFLINE-report.md
+
+- 2026-12-06 05:57 | ANTIGRAVITY | FIXCHECK | DONE | Chấm ngay khi chọn đáp án / điền đủ ô ở S04/S05/S16/S24/S27 (giữ nguyên S25 thi thử & cổng phụ huynh), chặn cộng điểm/sao lặp; lint/28 files 162 tests/build/34-34 e2e pass; reviews/FIXCHECK-report.md
 
 
 

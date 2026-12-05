@@ -99,15 +99,27 @@ export function PictureMapScreen() {
   const remainingTray = trayOrder.filter((pageNum) => !placedSet.has(pageNum));
 
   const placePageIntoSlot = (pageNum: number, slotIdx: number) => {
-    setPlacedPages((prev) => {
-      const next = prev.map((val) => (val === pageNum ? null : val));
-      next[slotIdx] = pageNum;
-      return next;
-    });
+    const next = placedPages.map((val) => (val === pageNum ? null : val));
+    next[slotIdx] = pageNum;
+    setPlacedPages(next);
     setSelectedTrayPage(null);
     setDraggingPage(null);
     setHoverSlotIdx(null);
-    setCheckState('idle');
+
+    if (next.every((p) => p !== null)) {
+      const allMatch = next.every((p, idx) => p === expectedPages[idx]);
+      setCheckState(allMatch ? 'correct' : 'wrong');
+      if (allMatch) {
+        void player.play('sfx_great_job', {
+          kind: 'sentence',
+          lang: 'en-US',
+          rate: preferredVoiceRate,
+          text: 'Great job!',
+        });
+      }
+    } else {
+      setCheckState('idle');
+    }
   };
 
   const handleClearSlot = (slotIdx: number) => {
@@ -117,23 +129,6 @@ export function PictureMapScreen() {
       return next;
     });
     setCheckState('idle');
-  };
-
-  const handleCheckOrder = () => {
-    if (placedPages.some((p) => p === null)) {
-      setCheckState('wrong');
-      return;
-    }
-    const allMatch = placedPages.every((p, idx) => p === expectedPages[idx]);
-    setCheckState(allMatch ? 'correct' : 'wrong');
-    if (allMatch) {
-      void player.play('sfx_great_job', {
-        kind: 'sentence',
-        lang: 'en-US',
-        rate: preferredVoiceRate,
-        text: 'Great job!',
-      });
-    }
   };
 
   const handlePointerDownCard = (pageNum: number, e: React.PointerEvent<HTMLButtonElement>) => {
@@ -356,9 +351,6 @@ export function PictureMapScreen() {
                   <PrintPdfSvg className={styles.printIcon} />
                   <span>In phiếu (PDF)</span>
                 </span>
-              </Button>
-              <Button variant="secondary" onClick={handleCheckOrder}>
-                Kiểm tra thứ tự
               </Button>
               <Button variant="primary" onClick={() => navigate(`/story/${story.id}/mind-map`)}>
                 Sang Mind Map

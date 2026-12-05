@@ -1,0 +1,5 @@
+Bạn là ANTIGRAVITY. Task FIXOFFLINE. Thư mục G:\Workspace\html\English. KHÔNG commit/push. Giữ nguyên các thay đổi FIXCHECK đang chưa commit.
+1. Owner thấy ảnh không hiện (flashcard apple ra placeholder, icon "Quay lại" vỡ) khi server tắt: PWA mở được app từ cache nhưng dist/sw.js không precache ảnh nào. Sửa vite.config.ts (VitePWA workbox: globPatterns gồm webp/png/svg/font, maximumFileSizeToCacheInBytes đủ cho ảnh lớn nhất) để toàn bộ public/img có offline. Báo tổng dung lượng precache. Kiểm tra sau build rằng sw.js có img/words/apple.webp.
+2. WordImage: ảnh lỗi tải một lần không được kẹt placeholder mãi khi quay lại thẻ đó.
+3. e2e tests/e2e/wire1.spec.ts:237 fail ổn định sau FIXCHECK: không thấy "Great job!" ở /practice/srs-review trước nút Next. Tìm đúng nguyên nhân: nếu app có lỗi (tự chấm không chạy ở một dạng câu trong srs-review) thì sửa app, nếu test sai thì sửa test. Ghi rõ là cái nào. Không nới assertion để cho qua.
+Nghiệm thu: lint, test, build, và e2e chạy 2 lần liên tiếp đều qua hết. Report reviews/FIXOFFLINE-report.md (dòng 1 STATUS:), thêm 1 dòng HANDOFF.md. Tiết kiệm token, không chụp ảnh.

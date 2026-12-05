@@ -208,7 +208,7 @@ test('WIRE3 GĐ4–GĐ5 E2E: S00 -> IOE (S23–S28, Q5 word order, Q9 picture, E
   for (const tok of ['What', 'is', 'your', 'name', '?']) {
     await page.getByRole('button', { name: tok, exact: true }).click();
   }
-  await page.getByRole('button', { name: 'Kiểm tra' }).click();
+  await expect(page.getByRole('button', { name: 'Kiểm tra' })).toHaveCount(0);
   await expect(page.getByText('Chính xác!')).toBeVisible();
 
   await page.getByRole('button', { name: 'Q9' }).click();
@@ -219,7 +219,6 @@ test('WIRE3 GĐ4–GĐ5 E2E: S00 -> IOE (S23–S28, Q5 word order, Q9 picture, E
   // Trigger a wrong answer on Q6 -> saved into Dexie Mistakes
   await page.getByRole('button', { name: 'Q6' }).click();
   await page.getByRole('button', { name: /be$/i }).click();
-  await page.getByRole('button', { name: 'Kiểm tra' }).click();
   await expect(page.getByText(/Thử lại nhé!/i)).toBeVisible();
 
   // 3. S25 Mock Exam submit -> S26 Result -> S27 Mistakes

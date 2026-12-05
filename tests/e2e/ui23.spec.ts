@@ -95,7 +95,7 @@ test('UI23 interactive flows and extra viewports (1440x900, 768x1024)', async ({
 
   await page.goto('/ioe/practice?type=Q6');
   await page.getByRole('button', { name: /^[A-D]\s+is$/i }).click();
-  await page.getByRole('button', { name: 'Kiểm tra' }).click();
+  await expect(page.getByRole('button', { name: 'Kiểm tra' })).toHaveCount(0);
   await expect(page.getByText(/Chính xác!/i)).toBeVisible();
 
   await page.goto('/ioe/exam/level-1');

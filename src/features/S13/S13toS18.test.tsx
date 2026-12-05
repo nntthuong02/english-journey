@@ -184,7 +184,7 @@ describe('UI13 Screens S13–S18', () => {
       fireEvent.click(slot);
     }
 
-    fireEvent.click(screen.getByRole('button', { name: 'Kiểm tra thứ tự' }));
+    expect(screen.queryByRole('button', { name: 'Kiểm tra thứ tự' })).not.toBeInTheDocument();
     expect(screen.getByText(/Đúng thứ tự Đầu – Giữa – Cuối rồi/i)).toBeInTheDocument();
   });
 

@@ -28,6 +28,7 @@ import {
   decodeVietnameseText,
   IOE_TYPE_LIST,
   IOE_TYPE_MAP,
+  isIoeAnswerComplete,
   parseQ5Tokens,
 } from '../shared/ioeHelpers';
 import { IoeQuestionView, type IoeQuestionFeedbackMode } from '../shared/IoeQuestionView';
@@ -263,25 +264,8 @@ export function IoePracticeScreen() {
     setSearchParams({ type });
   };
 
-  const handleAnswerChange = (nextVal: IoeAnswerInput) => {
-    setAnswer(nextVal);
-    if (feedback !== 'none') {
-      setFeedback('none');
-      setWrongSlots([]);
-    }
-  };
-
-  const handleCheck = () => {
-    const isMissingAnswer =
-      answer === undefined || (Array.isArray(answer) && answer.length === 0);
-    if (isMissingAnswer) {
-      setFeedback('wrong');
-      setWrongSlots([]);
-      setExplainVi(`Bé hãy chọn hoặc điền đáp án trước nhé! ${decodeVietnameseText(activeQuestion.explainVi)}`);
-      return;
-    }
-
-    const result = checkIoeAnswer(activeQuestion, answer);
+  const evaluateAnswer = (submittedAnswer: IoeAnswerInput) => {
+    const result = checkIoeAnswer(activeQuestion, submittedAnswer);
     setFeedback(result.correct ? 'correct' : 'wrong');
     setWrongSlots(result.wrongSlotIndices);
     setExplainVi(decodeVietnameseText(activeQuestion.explainVi));
@@ -324,6 +308,19 @@ export function IoePracticeScreen() {
           void mistakesRepo.recordWrong(activeProfile.id, activeQuestion.questionKey, nextAsk);
         }
       }
+    }
+  };
+
+  const handleAnswerChange = (nextVal: IoeAnswerInput) => {
+    if (feedback === 'correct') return;
+    setAnswer(nextVal);
+    if (isIoeAnswerComplete(activeQuestion, nextVal)) {
+      evaluateAnswer(nextVal);
+      return;
+    }
+    if (feedback !== 'none') {
+      setFeedback('none');
+      setWrongSlots([]);
     }
   };
 
@@ -500,14 +497,9 @@ export function IoePracticeScreen() {
                       </Button>
                     </>
                   ) : (
-                    <>
-                      <Button key="skip-default" variant="secondary" onClick={handleNext}>
-                        Đổi câu khác
-                      </Button>
-                      <Button key="check-default" variant="primary" onClick={handleCheck}>
-                        Kiểm tra
-                      </Button>
-                    </>
+                    <Button key="skip-default" variant="secondary" onClick={handleNext}>
+                      Đổi câu khác
+                    </Button>
                   )}
                 </div>
               </div>

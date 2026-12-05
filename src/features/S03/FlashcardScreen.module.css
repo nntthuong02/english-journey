@@ -101,9 +101,117 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: center;
+  justify-content: flex-start;
+  min-height: 480px;
+  padding-top: var(--space-24);
   gap: var(--space-24);
   min-width: 0;
+}
+
+.hintSwitch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--touch-min);
+  padding: 6px 14px;
+  border: 2px solid rgba(47, 128, 237, 0.25);
+  border-radius: var(--radius-pill);
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    transform 120ms ease;
+}
+
+.hintSwitch:hover {
+  background-color: #e8f2ff;
+}
+
+.hintSwitch:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.hintSwitchOn {
+  background-color: #e7f8ef;
+  border-color: #27ae60;
+}
+
+.hintSwitchOn:hover {
+  background-color: #daf3e5;
+}
+
+.hintSwitchLabel {
+  white-space: nowrap;
+}
+
+.hintSwitchTrack {
+  position: relative;
+  width: 48px;
+  height: 28px;
+  border-radius: var(--radius-pill);
+  background-color: #cbd5e1;
+  transition: background-color 150ms ease;
+  flex-shrink: 0;
+}
+
+.hintSwitchOn .hintSwitchTrack {
+  background-color: #27ae60;
+}
+
+.hintSwitchThumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.24);
+  transition: transform 150ms ease;
+}
+
+.hintSwitchOn .hintSwitchThumb {
+  transform: translateX(20px);
+}
+
+.hintBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.hintMeaningVi {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 38px;
+  line-height: 44px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.hintWordEnSlot {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.hintWordEn {
+  margin: 0;
+  font-family: var(--font-word);
+  font-size: 34px;
+  line-height: 44px;
+  font-weight: 700;
+  color: var(--color-primary);
 }
 
 .promptGroup {
@@ -247,7 +355,35 @@
   .sidePanel {
     align-items: center;
     text-align: center;
+    min-height: auto;
+    padding-top: 0;
     gap: var(--space-16);
+  }
+
+  .hintSwitch {
+    min-height: var(--touch-min-mobile);
+    padding: 6px 12px;
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  .hintBlock {
+    align-items: center;
+  }
+
+  .hintMeaningVi {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .hintWordEnSlot {
+    min-height: 36px;
+    justify-content: center;
+  }
+
+  .hintWordEn {
+    font-size: 28px;
+    line-height: 36px;
   }
 
   .pagerBtn {

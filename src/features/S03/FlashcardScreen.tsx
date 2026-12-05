@@ -26,6 +26,34 @@ import styles from './FlashcardScreen.module.css';
 
 export type FlashcardViewStage = 'front' | 'back' | 'slow' | 'recording' | 'playback' | 'done';
 
+export const FLASHCARD_VI_HINT_STORAGE_KEY = 'kiddo_flashcard_vi_hint';
+
+function readFlashcardViHintSetting(): boolean {
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) {
+      return true;
+    }
+    const raw = window.localStorage.getItem(FLASHCARD_VI_HINT_STORAGE_KEY);
+    if (raw === '0' || raw === 'false') {
+      return false;
+    }
+    return true;
+  } catch {
+    return true;
+  }
+}
+
+function writeFlashcardViHintSetting(enabled: boolean): void {
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) {
+      return;
+    }
+    window.localStorage.setItem(FLASHCARD_VI_HINT_STORAGE_KEY, enabled ? '1' : '0');
+  } catch {
+    // Ignore storage errors in restricted environments
+  }
+}
+
 const VALID_STAGES = new Set<FlashcardViewStage>([
   'front',
   'back',
@@ -65,6 +93,7 @@ export function FlashcardScreen() {
 
   const [cardIndex, setCardIndex] = useState(initialIndex);
   const [stage, setStage] = useState<FlashcardViewStage>(paramStage ?? 'front');
+  const [showViHint, setShowViHint] = useState<boolean>(() => readFlashcardViHintSetting());
   const [guideState, setGuideState] = useState<AudioButtonState>('idle');
   const [normalAudioState, setNormalAudioState] = useState<AudioButtonState>('idle');
   const [slowAudioState, setSlowAudioState] = useState<AudioButtonState>('idle');
@@ -368,6 +397,14 @@ export function FlashcardScreen() {
     setStage('front');
   };
 
+  const handleToggleViHint = () => {
+    setShowViHint((prev) => {
+      const next = !prev;
+      writeFlashcardViHintSetting(next);
+      return next;
+    });
+  };
+
   const handleReplayDeck = () => {
     sessionStartedAtRef.current = new Date().toISOString();
     sessionSavedRef.current = false;
@@ -416,6 +453,20 @@ export function FlashcardScreen() {
           onBack={() => navigate(`/topic/${activeTopicId}`)}
           onAudioGuide={handleAudioGuide}
           backAriaLabel={`Quay lại đảo ${topic?.title ?? activeTopicId}`}
+          extraRight={
+            <button
+              type="button"
+              role="switch"
+              aria-checked={showViHint}
+              className={`${styles.hintSwitch} ${showViHint ? styles.hintSwitchOn : ''}`.trim()}
+              onClick={handleToggleViHint}
+            >
+              <span className={styles.hintSwitchLabel}>Gợi ý tiếng Việt</span>
+              <span className={styles.hintSwitchTrack} aria-hidden="true">
+                <span className={styles.hintSwitchThumb} />
+              </span>
+            </button>
+          }
         />
 
         <section className={styles.cardShell} aria-label="Khu vực học flashcard">
@@ -491,6 +542,21 @@ export function FlashcardScreen() {
               </div>
 
               <div className={styles.sidePanel}>
+                {showViHint ? (
+                  <div className={styles.hintBlock} data-testid="flashcard-vi-hint">
+                    <p className={styles.hintMeaningVi} lang="vi">
+                      {currentWord.vi}
+                    </p>
+                    <div className={styles.hintWordEnSlot}>
+                      {stage !== 'front' ? (
+                        <p className={styles.hintWordEn} lang="en">
+                          {currentWord.word}
+                        </p>
+                      ) : null}
+                    </div>
+                  </div>
+                ) : null}
+
                 <div className={styles.promptGroup}>
                   <h2 className={styles.panelTitle} lang="en">
                     {stageCopy[stage].en}
@@ -518,9 +584,11 @@ export function FlashcardScreen() {
                       <RecordButton state={recordState} onClick={() => void handleToggleRecord()} />
                     </div>
 
-                    <p className={styles.wordReminder} lang="en">
-                      {currentWord.word}
-                    </p>
+                    {!showViHint ? (
+                      <p className={styles.wordReminder} lang="en">
+                        {currentWord.word}
+                      </p>
+                    ) : null}
                   </>
                 ) : null}
 

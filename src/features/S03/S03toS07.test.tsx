@@ -1,9 +1,10 @@
 import 'fake-indexeddb/auto';
-import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { useProfileStore } from '../../app/profileStore';
 import { routes } from '../../app/router';
+import { getWordsByTopic } from '../../content';
 import { clearAllDatabaseData, db, profilesRepo, progressRepo, sessionsRepo } from '../../db';
 
 vi.mock('../../audio', async () => {
@@ -56,6 +57,58 @@ describe('UI07 screens S03–S07', () => {
     expect(screen.getByRole('button', { name: 'Practice' })).toBeInTheDocument();
   });
 
+  it('shows Vietnamese hint by default, reveals English on flip, hides on back/next or toggle off, and persists preference', () => {
+    const words = getWordsByTopic('t05');
+    expect(words.length).toBeGreaterThanOrEqual(2);
+    const firstWord = words[0]!;
+    const secondWord = words[1]!;
+
+    const router1 = createMemoryRouter(routes, { initialEntries: ['/topic/t05/cards'] });
+    const { unmount } = render(<RouterProvider router={router1} />);
+
+    // Default ON: switch checked, Vietnamese meaning visible, English word hidden before flip
+    const hintSwitch = screen.getByRole('switch', { name: 'Gợi ý tiếng Việt' });
+    expect(hintSwitch).toHaveAttribute('aria-checked', 'true');
+
+    const hintBox = screen.getByTestId('flashcard-vi-hint');
+    expect(within(hintBox).getByText(firstWord.vi)).toBeInTheDocument();
+    expect(within(hintBox).queryByText(firstWord.word)).not.toBeInTheDocument();
+
+    // Flipping card reveals English word below Vietnamese meaning
+    fireEvent.click(screen.getByRole('button', { name: 'Flip card' }));
+    expect(within(hintBox).getByText(firstWord.vi)).toBeInTheDocument();
+    expect(within(hintBox).getByText(firstWord.word)).toBeInTheDocument();
+
+    // Going to next card hides English word again and shows next Vietnamese meaning
+    fireEvent.click(screen.getByRole('button', { name: 'Thẻ tiếp theo' }));
+    expect(within(hintBox).getByText(secondWord.vi)).toBeInTheDocument();
+    expect(within(hintBox).queryByText(secondWord.word)).not.toBeInTheDocument();
+
+    // Flipping by clicking the card reveals second English word, then flipping back hides it
+    fireEvent.click(screen.getByRole('button', { name: `Lật xem nghĩa từ ${secondWord.word}` }));
+    expect(within(hintBox).getByText(secondWord.word)).toBeInTheDocument();
+    fireEvent.click(
+      screen.getByRole('button', { name: `Lật về mặt trước của từ ${secondWord.word}` }),
+    );
+    expect(within(hintBox).queryByText(secondWord.word)).not.toBeInTheDocument();
+
+    // Turning switch OFF hides hint completely (even when flipped)
+    fireEvent.click(hintSwitch);
+    expect(hintSwitch).toHaveAttribute('aria-checked', 'false');
+    expect(screen.queryByTestId('flashcard-vi-hint')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Flip card' }));
+    expect(screen.queryByTestId('flashcard-vi-hint')).not.toBeInTheDocument();
+
+    unmount();
+
+    // Reload / remount remembers OFF preference
+    const router2 = createMemoryRouter(routes, { initialEntries: ['/topic/t05/cards'] });
+    render(<RouterProvider router={router2} />);
+    const reloadedSwitch = screen.getByRole('switch', { name: 'Gợi ý tiếng Việt' });
+    expect(reloadedSwitch).toHaveAttribute('aria-checked', 'false');
+    expect(screen.queryByTestId('flashcard-vi-hint')).not.toBeInTheDocument();
+  });
+
   it('renders S04 levels L1–L4 and L7 with Check/Correct/Wrong states', () => {
     const l1Router = createMemoryRouter(routes, {
       initialEntries: ['/practice/t05-listen?topic=t05&level=L1&state=correct'],
@@ -76,7 +129,8 @@ describe('UI07 screens S03–S07', () => {
       screen.getByRole('heading', { name: 'L2 · Fill one letter', level: 1 }),
     ).toBeInTheDocument();
     expect(screen.getByText('Look at the blue letters')).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Try again' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Try again' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Check' })).not.toBeInTheDocument();
     unmountL2();
 
     const l3Router = createMemoryRouter(routes, {
@@ -203,11 +257,15 @@ describe('UI07 screens S03–S07', () => {
       fireEvent.keyDown(window, { key: 'p' });
       fireEvent.keyDown(window, { key: 'e' });
       fireEvent.keyDown(window, { key: 'n' });
-      fireEvent.click(screen.getByRole('button', { name: 'Check' }));
+      expect(screen.queryByRole('button', { name: 'Check' })).not.toBeInTheDocument();
       await waitFor(async () => {
         const updated = await progressRepo.get(profile.id, 'pen');
         expect(updated?.box).toBe(5);
       });
+      // Typing again after correct does not double-record SRS progress
+      fireEvent.keyDown(window, { key: 'n' });
+      const afterRepeat = await progressRepo.get(profile.id, 'pen');
+      expect(afterRepeat?.correct).toBe(4);
       fireEvent.click(screen.getByRole('button', { name: 'Next' }));
       await waitFor(async () => {
         const savedSessions = await sessionsRepo.listByProfile(profile.id);

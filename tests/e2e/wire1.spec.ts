@@ -103,7 +103,7 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
     const targetWord = WORD_BY_TEXT.get(wordText);
     expect(targetWord).toBeDefined();
     await page.getByRole('button', { name: targetWord!.vi, exact: true }).click();
-    await page.getByRole('button', { name: 'Check' }).click();
+    await expect(page.getByRole('button', { name: 'Check' })).toHaveCount(0);
     await expect(page.getByText('Great job!')).toBeVisible();
     await page.getByRole('button', { name: 'Next' }).click();
   }
@@ -132,25 +132,20 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
       }
       if (wrongIndex >= 0) {
         await choiceBtns.nth(wrongIndex).click();
-        await page.getByRole('button', { name: 'Check' }).click();
         await expect(page.getByText('Look at the blue letters')).toBeVisible();
-        await page.getByRole('button', { name: 'Try again' }).click();
+        await blankBtn.click();
       }
     }
 
-    // Solve blank correctly by trying choices until Check passes
+    // Solve blank correctly by trying choices until auto-check passes
     let solved = false;
     for (let c = 0; c < choiceCount; c += 1) {
       await choiceBtns.nth(c).click();
-      await page.getByRole('button', { name: 'Check' }).click();
       if (await page.getByText('Great job!').isVisible()) {
         solved = true;
         break;
       }
-      await page.getByRole('button', { name: 'Try again' }).click();
-      if (await blankBtn.isVisible()) {
-        // Blank cleared by Try again
-      }
+      await blankBtn.click();
     }
     expect(solved).toBe(true);
     await page.getByRole('button', { name: 'Next' }).click();
@@ -168,7 +163,6 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
       await btn.click();
       await page.locator(`[data-right-pair-id="${pairId}"]`).click();
     }
-    await page.getByRole('button', { name: 'Check' }).click();
     await expect(page.getByText('Great job!')).toBeVisible();
     await page.getByRole('button', { name: 'Next' }).click();
   }
@@ -216,9 +210,10 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
   await expect(page.getByRole('heading', { name: 'Words ready to review' })).toBeVisible();
   await page.getByRole('button', { name: 'Review' }).click();
   await expect(page).toHaveURL(/\/practice\/srs-review\?mode=review/);
-  await expect(page.getByRole('button', { name: 'Check' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Check' })).toHaveCount(0);
 
-  // Solve the single due review item (L1 or L2)
+  // Solve the single due review item (L1, L2, L3, L4, or L7)
+  await expect(page.getByText('Đang tải bài ôn tập...')).toHaveCount(0);
   const audioBtnReview = page.locator('button[aria-label^="Nghe từ "]');
   const reviewAria = await audioBtnReview.getAttribute('aria-label');
   const reviewWordText = (reviewAria ?? '').replace(/^Nghe từ\s+/, '').trim();
@@ -228,17 +223,37 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
   const isL1 = await page
     .getByRole('heading', { name: 'Listen and pick', exact: true })
     .isVisible();
+  const isL7 = await page
+    .getByRole('heading', { name: 'Listen and type', exact: true })
+    .isVisible();
+
   if (isL1) {
     await page.getByRole('button', { name: reviewWordObj!.vi, exact: true }).click();
-    await page.getByRole('button', { name: 'Check' }).click();
+  } else if (isL7) {
+    for (const ch of reviewWordObj!.word.replace(/[^a-zA-Z]/g, '').toLowerCase()) {
+      await page.getByRole('button', { name: `Phím ${ch}`, exact: true }).click();
+    }
   } else {
-    const choiceBtns = page.locator('div[aria-label="Chọn chữ cái"] button');
-    const count = await choiceBtns.count();
-    for (let c = 0; c < count; c += 1) {
-      await choiceBtns.nth(c).click();
-      await page.getByRole('button', { name: 'Check' }).click();
-      if (await page.getByText('Great job!').isVisible()) break;
-      await page.getByRole('button', { name: 'Try again' }).click();
+    // L2, L3, or L4: read fixed slots & blanks to determine exact expected letters
+    const slotGroup = page
+      .locator('div[aria-label="Các ô chữ của từ"], div[aria-label="Xếp các chữ cái đúng thứ tự"]')
+      .first();
+    const slotBtns = slotGroup.locator('button');
+    const slotCount = await slotBtns.count();
+    const wordLetters = reviewWordObj!.word.replace(/[^a-zA-Z]/g, '').toLowerCase().split('');
+    const missingLetters: string[] = [];
+    for (let s = 0; s < slotCount; s += 1) {
+      const label = (await slotBtns.nth(s).getAttribute('aria-label')) ?? '';
+      if (label.startsWith('Ô trống')) {
+        missingLetters.push(wordLetters[s] ?? '');
+      }
+    }
+    for (const ch of missingLetters) {
+      await page
+        .locator('div[aria-label="Chọn chữ cái"] button:not([disabled])')
+        .filter({ hasText: new RegExp(`^${ch}$`, 'i') })
+        .first()
+        .click();
     }
   }
   await expect(page.getByText('Great job!')).toBeVisible();

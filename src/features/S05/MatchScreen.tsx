@@ -215,19 +215,55 @@ export function MatchScreen() {
 
   const connectPair = (leftPairId: string, rightPairId: string) => {
     if (viewState === 'matched') return;
-    setConnections((prev) => {
-      const next = { ...prev };
-      // Ensure 1-to-1 connection: clear previous left using same rightPairId
-      for (const [k, v] of Object.entries(next)) {
-        if (v === rightPairId) {
-          delete next[k];
+    const next = { ...connections };
+    // Ensure 1-to-1 connection: clear previous left using same rightPairId
+    for (const [k, v] of Object.entries(next)) {
+      if (v === rightPairId) {
+        delete next[k];
+      }
+    }
+    next[leftPairId] = rightPairId;
+    setConnections(next);
+    setSelectedLeftId(null);
+
+    if (Object.keys(next).length >= exercise.leftItems.length) {
+      const result = checkExerciseAnswer(exercise, next);
+      if (result.correct) {
+        void player.play('great_job', {
+          kind: 'word',
+          lang: 'en-US',
+          rate: 'normal',
+          text: 'Great job!',
+        });
+      }
+
+      if (!hasPreviewState && !checkedRoundsRef.current.has(roundIdx)) {
+        checkedRoundsRef.current.add(roundIdx);
+        for (const pair of exercise.pairs) {
+          const pairCorrect = next[pair.pairId] === pair.pairId;
+          sessionItemsRef.current.push({
+            wordId: pair.wordId,
+            level,
+            correct: pairCorrect,
+            attempts: 1,
+          });
+          if (activeProfile) {
+            void recordWordSrsPractice(
+              activeProfile.id,
+              pair.wordId,
+              level,
+              pairCorrect,
+              [],
+              new Date(),
+            );
+          }
         }
       }
-      next[leftPairId] = rightPairId;
-      return next;
-    });
-    setSelectedLeftId(null);
-    setViewState('default');
+
+      setViewState(result.correct ? 'matched' : 'wrong');
+    } else {
+      setViewState('default');
+    }
   };
 
   const handleLeftClick = (pairId: string) => {
@@ -309,47 +345,6 @@ export function MatchScreen() {
       window.removeEventListener('pointercancel', handlePointerUp);
     };
   });
-
-  const handleCheck = () => {
-    if (Object.keys(connections).length < exercise.leftItems.length) {
-      setViewState('wrong');
-      return;
-    }
-    const result = checkExerciseAnswer(exercise, connections);
-    if (result.correct) {
-      void player.play('great_job', {
-        kind: 'word',
-        lang: 'en-US',
-        rate: 'normal',
-        text: 'Great job!',
-      });
-    }
-
-    if (!hasPreviewState && !checkedRoundsRef.current.has(roundIdx)) {
-      checkedRoundsRef.current.add(roundIdx);
-      for (const pair of exercise.pairs) {
-        const pairCorrect = connections[pair.pairId] === pair.pairId;
-        sessionItemsRef.current.push({
-          wordId: pair.wordId,
-          level,
-          correct: pairCorrect,
-          attempts: 1,
-        });
-        if (activeProfile) {
-          void recordWordSrsPractice(
-            activeProfile.id,
-            pair.wordId,
-            level,
-            pairCorrect,
-            [],
-            new Date(),
-          );
-        }
-      }
-    }
-
-    setViewState(result.correct ? 'matched' : 'wrong');
-  };
 
   const handleNext = async () => {
     const activeId = topic?.id ?? resolvedTopicId;
@@ -589,11 +584,7 @@ export function MatchScreen() {
                 <Button variant="primary" onClick={() => void handleNext()}>
                   Next
                 </Button>
-              ) : (
-                <Button variant="primary" onClick={handleCheck}>
-                  Check
-                </Button>
-              )}
+              ) : null}
             </div>
 
             <div className={styles.toastRight}>

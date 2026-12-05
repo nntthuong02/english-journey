@@ -20,13 +20,22 @@ export function WordImage({
   fallbackVisual,
   className,
 }: WordImageProps) {
-  const [hasError, setHasError] = useState(false);
+  const normalizedSrc = src?.trim() ? src : null;
+  const [prevSrc, setPrevSrc] = useState<string | null>(normalizedSrc);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+
+  if (normalizedSrc !== prevSrc) {
+    setPrevSrc(normalizedSrc);
+    setFailedSrc(null);
+  }
 
   useEffect(() => {
-    setHasError(false);
-  }, [src]);
+    const handleOnline = () => setFailedSrc(null);
+    window.addEventListener('online', handleOnline);
+    return () => window.removeEventListener('online', handleOnline);
+  }, []);
 
-  const normalizedSrc = src?.trim() ? src : null;
+  const hasError = normalizedSrc !== null && failedSrc === normalizedSrc;
   const showImage = normalizedSrc !== null && !hasError;
 
   if (!showImage) {
@@ -86,7 +95,7 @@ export function WordImage({
       className={`${styles.image} ${className ?? ''}`.trim()}
       loading="lazy"
       decoding="async"
-      onError={() => setHasError(true)}
+      onError={() => setFailedSrc(normalizedSrc)}
     />
   );
 }

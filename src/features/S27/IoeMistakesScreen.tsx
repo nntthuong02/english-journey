@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { appendIoeAttempts } from '../../app/ioeState';
 import { useProfileStore } from '../../app/profileStore';
@@ -19,7 +19,7 @@ import {
   type IoeAnswerInput,
   type IoeExercise,
 } from '../../ioe';
-import { decodeVietnameseText, IOE_TYPE_MAP } from '../shared/ioeHelpers';
+import { decodeVietnameseText, IOE_TYPE_MAP, isIoeAnswerComplete } from '../shared/ioeHelpers';
 import { IoeQuestionView, type IoeQuestionFeedbackMode } from '../shared/IoeQuestionView';
 import { LessonHeader } from '../shared/LessonHeader';
 import { playGuideVi } from '../shared/storyHelpers';
@@ -82,6 +82,7 @@ export function IoeMistakesScreen() {
   const [wrongSlots, setWrongSlots] = useState<number[]>([]);
   const [explainVi, setExplainVi] = useState<string>('');
   const [statusNote, setStatusNote] = useState<string | null>(null);
+  const awardedKeysRef = useRef<Set<string>>(new Set());
   const [guideState, setGuideState] = useState<AudioButtonState>('idle');
 
   const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.6 : 0.85;
@@ -154,16 +155,9 @@ export function IoeMistakesScreen() {
     setStatusNote(null);
   }, [activeRecord?.questionKey]);
 
-  const handleCheck = () => {
+  const evaluateAnswer = (submittedAnswer: IoeAnswerInput) => {
     if (!activeQuestion || !activeRecord) return;
-    const isMissing = answer === undefined || (Array.isArray(answer) && answer.length === 0);
-    if (isMissing) {
-      setFeedback('wrong');
-      setExplainVi(`Bé hãy chọn đáp án trước nhé! ${decodeVietnameseText(activeQuestion.explainVi)}`);
-      return;
-    }
-
-    const res = checkIoeAnswer(activeQuestion, answer);
+    const res = checkIoeAnswer(activeQuestion, submittedAnswer);
     setFeedback(res.correct ? 'correct' : 'wrong');
     setWrongSlots(res.wrongSlotIndices);
     setExplainVi(decodeVietnameseText(activeQuestion.explainVi));
@@ -195,7 +189,8 @@ export function IoeMistakesScreen() {
       } else if (outcome.record) {
         void mistakesRepo.save(outcome.record);
       }
-      if (res.correct) {
+      if (res.correct && !awardedKeysRef.current.has(activeRecord.questionKey)) {
+        awardedKeysRef.current.add(activeRecord.questionKey);
         const now = new Date().toISOString();
         void sessionsRepo.create({
           profileId: activeProfile.id,
@@ -207,6 +202,19 @@ export function IoeMistakesScreen() {
           items: [{ wordId: activeQuestion.questionKey, correct: true }],
         });
       }
+    }
+  };
+
+  const handleAnswerChange = (val: IoeAnswerInput) => {
+    if (!activeQuestion || feedback === 'correct') return;
+    setAnswer(val);
+    if (isIoeAnswerComplete(activeQuestion, val)) {
+      evaluateAnswer(val);
+      return;
+    }
+    if (feedback !== 'none') {
+      setFeedback('none');
+      setWrongSlots([]);
     }
   };
 
@@ -326,10 +334,7 @@ export function IoeMistakesScreen() {
                 <IoeQuestionView
                   question={activeQuestion}
                   value={answer}
-                  onChange={(val) => {
-                    setAnswer(val);
-                    if (feedback !== 'none') setFeedback('none');
-                  }}
+                  onChange={handleAnswerChange}
                   feedback={feedback}
                   wrongSlotIndices={wrongSlots}
                   voiceRate={voiceRate}
@@ -361,11 +366,7 @@ export function IoeMistakesScreen() {
                     <Button variant="primary" onClick={handleConfirmDone}>
                       Hoàn thành câu này
                     </Button>
-                  ) : (
-                    <Button variant="primary" onClick={handleCheck}>
-                      Kiểm tra
-                    </Button>
-                  )}
+                  ) : null}
                 </div>
               </div>
             </div>

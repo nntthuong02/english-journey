@@ -5,7 +5,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { clearIoeAttempts } from '../../app/ioeState';
 import { useProfileStore } from '../../app/profileStore';
 import { routes } from '../../app/router';
-import { clearAllDatabaseData, db, mistakesRepo, profilesRepo } from '../../db';
+import { clearAllDatabaseData, db, mistakesRepo, profilesRepo, sessionsRepo } from '../../db';
 import { loadStaticIoeQuestions, toStaticIoeWrapper } from '../../ioe';
 import { decodeVietnameseText } from '../shared/ioeHelpers';
 
@@ -80,8 +80,7 @@ describe('UI23 & WIRE3 Screens S23–S28', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'Q10' }));
     expect(await screen.findByRole('heading', { name: 'IOE · Q10' })).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Kiểm tra' }));
-    expect(await screen.findByText(/Thử lại nhé!/i)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Kiểm tra' })).not.toBeInTheDocument();
   });
 
   it('S24 Q5 supports tap word ordering (not A-D MCQ) and Q9 renders word picture hint without topic code', async () => {
@@ -98,7 +97,6 @@ describe('UI23 & WIRE3 Screens S23–S28', () => {
       const escaped = token.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       fireEvent.click(screen.getByRole('button', { name: new RegExp(`^${escaped}$`) }));
     }
-    fireEvent.click(screen.getByRole('button', { name: 'Kiểm tra' }));
     expect(await screen.findByText('Chính xác!')).toBeInTheDocument();
     unmount();
 
@@ -125,13 +123,48 @@ describe('UI23 & WIRE3 Screens S23–S28', () => {
 
     expect(await screen.findByRole('heading', { name: 'IOE · Q6' })).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /be$/i }));
-    fireEvent.click(screen.getByRole('button', { name: 'Kiểm tra' }));
     expect(await screen.findByText(/Thử lại nhé!/i)).toBeInTheDocument();
 
     await waitFor(async () => {
       const saved = await mistakesRepo.listByProfile(profile.id);
       expect(saved).toHaveLength(1);
       expect(saved[0].questionKey).toBe('ioe:static:q6_0001');
+    });
+
+    // Retrying with the correct option grades immediately without awarding a duplicate star
+    const correctBtn = screen.getByRole('button', { name: /is$/i });
+    fireEvent.click(correctBtn);
+    expect(await screen.findByText('Chính xác!')).toBeInTheDocument();
+    fireEvent.click(correctBtn);
+    const sessions = await sessionsRepo.listByProfile(profile.id);
+    expect(sessions).toHaveLength(0);
+  });
+
+  it('S24 prevents double-scoring when clicking the correct answer repeatedly', async () => {
+    const profile = await profilesRepo.create({
+      id: 'p_ioe_nodup',
+      name: 'Na',
+      avatar: '/img/ui/avatar_kid.png',
+    });
+
+    const router = createMemoryRouter(routes, {
+      initialEntries: ['/ioe/practice?type=Q6'],
+    });
+    render(<RouterProvider router={router} />);
+
+    expect(await screen.findByRole('heading', { name: 'IOE · Q6' })).toBeInTheDocument();
+    const correctBtn = screen.getByRole('button', { name: /is$/i });
+    fireEvent.click(correctBtn);
+    expect(await screen.findByText('Chính xác!')).toBeInTheDocument();
+
+    // Repeated clicks on the same or another option must not award a second star
+    fireEvent.click(correctBtn);
+    fireEvent.click(screen.getByRole('button', { name: /are$/i }));
+
+    await waitFor(async () => {
+      const sessions = await sessionsRepo.listByProfile(profile.id);
+      expect(sessions).toHaveLength(1);
+      expect(sessions[0].stars).toBe(1);
     });
   });
 

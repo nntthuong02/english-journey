@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { AudioButton, ProgressBar, type AudioButtonState } from '../../components';
 import styles from './LessonHeader.module.css';
 
@@ -11,6 +12,7 @@ export interface LessonHeaderProps {
   onBack: () => void;
   onAudioGuide: () => void;
   backAriaLabel?: string;
+  extraRight?: ReactNode;
 }
 
 /**
@@ -27,6 +29,7 @@ export function LessonHeader({
   onBack,
   onAudioGuide,
   backAriaLabel = 'Quay lại',
+  extraRight,
 }: LessonHeaderProps) {
   return (
     <header className={styles.header}>
@@ -57,6 +60,7 @@ export function LessonHeader({
       </div>
 
       <div className={styles.right}>
+        {extraRight}
         <div className={styles.progressWrap}>
           <ProgressBar value={progressValue} max={progressMax} label={progressLabel} />
         </div>

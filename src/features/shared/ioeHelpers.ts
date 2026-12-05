@@ -1,5 +1,5 @@
 import { decodeUtf8Mojibake } from '../../content/textEncoding';
-import type { IoeExamScoreReport, IoeExercise, IoeQuestionType } from '../../ioe';
+import type { IoeAnswerInput, IoeExamScoreReport, IoeExercise, IoeQuestionType } from '../../ioe';
 
 /**
  * Safely repairs double-encoded UTF-8 Vietnamese strings if a JSON source was saved with Latin-1/CP1252 mojibake,
@@ -175,6 +175,45 @@ export function getQuestionPromptVi(question: IoeExercise): string {
     return question.stemVi;
   }
   return IOE_TYPE_MAP[question.type]?.descVi ?? 'Chọn đáp án đúng nhất nhé.';
+}
+
+export function isIoeAnswerComplete(
+  question: IoeExercise,
+  answer: IoeAnswerInput | undefined,
+): boolean {
+  if (answer === undefined) return false;
+  switch (question.type) {
+    case 'Q2':
+    case 'Q3':
+    case 'Q4': {
+      if (!('expectedLetters' in question)) {
+        return typeof answer === 'number' || (typeof answer === 'string' && answer.length > 0);
+      }
+      const len = Array.isArray(answer)
+        ? answer.length
+        : typeof answer === 'string'
+          ? [...answer].length
+          : 0;
+      return len >= question.expectedLetters.length;
+    }
+    case 'Q5': {
+      const expectedCount = parseQ5Tokens(question.stem).length;
+      return Array.isArray(answer) && answer.length >= expectedCount;
+    }
+    case 'Q8': {
+      if (!('leftItems' in question)) {
+        return typeof answer === 'number' || (typeof answer === 'string' && answer.length > 0);
+      }
+      return (
+        typeof answer === 'object' &&
+        answer !== null &&
+        !Array.isArray(answer) &&
+        Object.keys(answer).length >= question.leftItems.length
+      );
+    }
+    default:
+      return typeof answer === 'number' || (typeof answer === 'string' && answer.length > 0);
+  }
 }
 
 const LAST_EXAM_REPORT_KEY = 'kiddo_last_ioe_report';

@@ -136,7 +136,7 @@ test('UI07 interactive flows: S03 flip -> S04 L1/L2/L7 -> S05 match -> S06 -> S0
   expect(keyRect?.width ?? 0).toBeGreaterThanOrEqual(64);
   expect(keyRect?.height ?? 0).toBeGreaterThanOrEqual(64);
   await page.keyboard.type('pen');
-  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByRole('button', { name: 'Check' })).toHaveCount(0);
   await expect(page.getByText('Great job!')).toBeVisible();
 
   // S05 interactive tap-to-match + dev switch hidden
@@ -151,7 +151,7 @@ test('UI07 interactive flows: S03 flip -> S04 L1/L2/L7 -> S05 match -> S06 -> S0
     await btn.click();
     await page.locator(`[data-right-pair-id="${pairId}"]`).click();
   }
-  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByRole('button', { name: 'Check' })).toHaveCount(0);
   await expect(page.getByText('Great job!')).toBeVisible();
   await page.getByRole('button', { name: 'Next' }).click();
 });

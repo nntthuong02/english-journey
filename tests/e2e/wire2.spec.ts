@@ -122,7 +122,7 @@ test('WIRE2 GĐ2–GĐ3 E2E: S00 -> S02 -> S13 (dialog+record) -> S14–S18 (sto
       .click();
     await page.getByRole('button', { name: new RegExp(`^Ô ${i + 1}:`) }).click();
   }
-  await page.getByRole('button', { name: 'Kiểm tra thứ tự' }).click();
+  await expect(page.getByRole('button', { name: 'Kiểm tra thứ tự' })).toHaveCount(0);
   await expect(page.getByText(/Đúng thứ tự Đầu – Giữa – Cuối rồi/i)).toBeVisible();
   await page.getByRole('button', { name: 'Sang Mind Map' }).click();
 

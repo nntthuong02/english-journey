@@ -435,46 +435,6 @@ export function PracticeScreen() {
       });
   };
 
-  const handlePickChoiceTile = (tileId: string) => {
-    if (viewState === 'correct') return;
-    setViewState('default');
-    setPickedTileIds((prev) => {
-      const emptyIdx = prev.findIndex((id) => id === null);
-      if (emptyIdx === -1) return prev;
-      const next = prev.slice();
-      next[emptyIdx] = tileId;
-      return next;
-    });
-  };
-
-  const handleClearSlot = (blankIdx: number) => {
-    if (viewState === 'correct') return;
-    setViewState('default');
-    setPickedTileIds((prev) => {
-      const next = prev.slice();
-      next[blankIdx] = null;
-      return next;
-    });
-  };
-
-  const handleTypeKey = useCallback(
-    (letter: string) => {
-      if (exercise.kind !== 'L7' || viewState === 'correct') return;
-      setViewState('default');
-      setTypedLetters((prev) => {
-        if (prev.length >= exercise.expectedLetters.length) return prev;
-        return [...prev, letter.toLowerCase()];
-      });
-    },
-    [exercise, viewState],
-  );
-
-  const handleBackspace = useCallback(() => {
-    if (exercise.kind !== 'L7' || viewState === 'correct') return;
-    setViewState('default');
-    setTypedLetters((prev) => prev.slice(0, -1));
-  }, [exercise.kind, viewState]);
-
   const recordAttemptOutcome = useCallback(
     (correct: boolean, letterErrorKeys: readonly string[] = []) => {
       if (correct) {
@@ -509,53 +469,59 @@ export function PracticeScreen() {
     [activeEntryLevel, activeProfile, currentWord, hasPreviewState, itemIndex],
   );
 
-  const handleCheck = useCallback(() => {
-    if (viewState === 'wrong') {
-      // Try again resets current wrong answer for another attempt
-      setViewState('retry');
-      if (exercise.kind === 'L1') {
-        setSelectedOption(null);
-      } else if (exercise.kind === 'L7') {
-        setTypedLetters([]);
+  const handlePickChoiceTile = (tileId: string) => {
+    if (viewState === 'correct') return;
+    if (exercise.kind !== 'L2' && exercise.kind !== 'L3' && exercise.kind !== 'L4') return;
+    const emptyIdx = pickedTileIds.findIndex((id) => id === null);
+    if (emptyIdx === -1) return;
+    const next = pickedTileIds.slice();
+    next[emptyIdx] = tileId;
+    setPickedTileIds(next);
+
+    if (next.every((id) => id !== null)) {
+      const tilePool = exercise.kind === 'L4' ? exercise.tiles : exercise.choices;
+      const letters = next.map((id) => tilePool.find((tile) => tile.id === id)?.char ?? '');
+      const result = checkExerciseAnswer(exercise, letters);
+      recordAttemptOutcome(result.correct, result.letterErrorKeys);
+      setViewState(result.correct ? 'correct' : 'wrong');
+    } else {
+      setViewState('default');
+    }
+  };
+
+  const handleClearSlot = (blankIdx: number) => {
+    if (viewState === 'correct') return;
+    setViewState('default');
+    setPickedTileIds((prev) => {
+      const next = prev.slice();
+      next[blankIdx] = null;
+      return next;
+    });
+  };
+
+  const handleTypeKey = useCallback(
+    (letter: string) => {
+      if (exercise.kind !== 'L7' || viewState === 'correct') return;
+      if (typedLetters.length >= exercise.expectedLetters.length) return;
+      const next = [...typedLetters, letter.toLowerCase()];
+      setTypedLetters(next);
+
+      if (next.length >= exercise.expectedLetters.length) {
+        const result = checkExerciseAnswer(exercise, next);
+        recordAttemptOutcome(result.correct, result.letterErrorKeys);
+        setViewState(result.correct ? 'correct' : 'wrong');
       } else {
-        setPickedTileIds((prev) => prev.map(() => null));
+        setViewState('default');
       }
-      return;
-    }
+    },
+    [exercise, recordAttemptOutcome, typedLetters, viewState],
+  );
 
-    if (exercise.kind === 'L1') {
-      if (selectedOption === null) {
-        setViewState('retry');
-        return;
-      }
-      const result = checkExerciseAnswer(exercise, selectedOption);
-      recordAttemptOutcome(result.correct, result.letterErrorKeys);
-      setViewState(result.correct ? 'correct' : 'wrong');
-      return;
-    }
-
-    if (exercise.kind === 'L7') {
-      if (typedLetters.length < exercise.expectedLetters.length) {
-        setViewState('retry');
-        return;
-      }
-      const result = checkExerciseAnswer(exercise, typedLetters);
-      recordAttemptOutcome(result.correct, result.letterErrorKeys);
-      setViewState(result.correct ? 'correct' : 'wrong');
-      return;
-    }
-
-    // L2, L3, L4
-    const tilePool = exercise.kind === 'L4' ? exercise.tiles : exercise.choices;
-    const letters = pickedTileIds.map((id) => tilePool.find((tile) => tile.id === id)?.char ?? '');
-    if (letters.some((ch) => !ch)) {
-      setViewState('retry');
-      return;
-    }
-    const result = checkExerciseAnswer(exercise, letters);
-    recordAttemptOutcome(result.correct, result.letterErrorKeys);
-    setViewState(result.correct ? 'correct' : 'wrong');
-  }, [exercise, pickedTileIds, recordAttemptOutcome, selectedOption, typedLetters, viewState]);
+  const handleBackspace = useCallback(() => {
+    if (exercise.kind !== 'L7' || viewState === 'correct') return;
+    setViewState('default');
+    setTypedLetters((prev) => prev.slice(0, -1));
+  }, [exercise.kind, viewState]);
 
   const handleNext = async () => {
     player.stop();
@@ -608,16 +574,13 @@ export function PracticeScreen() {
       if (event.key === 'Backspace') {
         event.preventDefault();
         handleBackspace();
-      } else if (event.key === 'Enter') {
-        event.preventDefault();
-        handleCheck();
       } else if (/^[a-zA-Z]$/.test(event.key)) {
         handleTypeKey(event.key);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [exercise.kind, handleBackspace, handleCheck, handleTypeKey]);
+  }, [exercise.kind, handleBackspace, handleTypeKey]);
 
   const meta = LEVEL_META[activeEntryLevel];
   const activeTopicId = topic?.id ?? resolvedTopicId;
@@ -695,8 +658,10 @@ export function PracticeScreen() {
                 showLabel={false}
                 onClick={() => {
                   if (viewState === 'correct') return;
-                  setViewState('default');
                   setSelectedOption(idx);
+                  const result = checkExerciseAnswer(exercise, idx);
+                  recordAttemptOutcome(result.correct, result.letterErrorKeys);
+                  setViewState(result.correct ? 'correct' : 'wrong');
                 }}
               />
             );
@@ -969,11 +934,7 @@ export function PracticeScreen() {
                 <Button variant="primary" onClick={() => void handleNext()}>
                   Next
                 </Button>
-              ) : (
-                <Button variant="primary" onClick={handleCheck}>
-                  {viewState === 'wrong' ? 'Try again' : 'Check'}
-                </Button>
-              )}
+              ) : null}
             </div>
 
             <div className={styles.toastRight}>{renderToast()}</div>
