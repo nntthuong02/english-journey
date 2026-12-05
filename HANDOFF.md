@@ -8,6 +8,10 @@ REPO WRITER: NONE
 
 ## Nhật ký (mới nhất ở trên)
 
+- 2026-12-06 05:35 | CODEX | IMG10 | DONE | 8 PNG 1536×1024, đã xem từng sheet; reviews/IMG10-report.md
+
+- 2026-12-06 05:29 | CODEX | IMG09 | DONE | 8 PNG 1536×1024, đã xem từng sheet; reviews/IMG09-report.md
+
 - 2026-12-06 05:12 | CODEX | IMG07 | DONE | 8 PNG 1536×1024, đã xem từng sheet; reviews/IMG07-report.md
 
 - 2026-12-06 05:07 | CODEX | IMG06 | DONE | 8 PNG 1536×1024, đã xem từng sheet; reviews/IMG06-report.md
