@@ -953,6 +953,91 @@
     ]
   },
   {
+    "sheet": "assets-src\\sheets\\v_t14_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [
+      "boots.webp",
+      "scarf.webp",
+      "gloves.webp",
+      "uniform.webp",
+      "glasses.webp"
+    ],
+    "warn": [],
+    "skip": []
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t15_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [
+      "house.webp",
+      "home.webp",
+      "room.webp",
+      "living_room.webp",
+      "bedroom.webp"
+    ],
+    "warn": [
+      "home (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": []
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t15_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [
+      "kitchen.webp",
+      "bathroom.webp",
+      "garden.webp",
+      "stairs.webp",
+      "wall.webp"
+    ],
+    "warn": [],
+    "skip": []
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t15_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [
+      "floor.webp",
+      "bed.webp",
+      "table.webp",
+      "sofa.webp",
+      "lamp.webp"
+    ],
+    "warn": [
+      "floor (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "sofa (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": []
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t15_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [
+      "tv.webp",
+      "fridge.webp",
+      "cupboard.webp",
+      "shelf.webp",
+      "mirror.webp"
+    ],
+    "warn": [],
+    "skip": []
+  },
+  {
     "sheet": "assets-src\\sheets\\v_t22_a.png",
     "size": [
       1264,

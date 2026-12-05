@@ -29,7 +29,7 @@ npm-debug.log*
 Thumbs.db
 
 # Anh nguon nang, anh chup, thu vien tam, file co thong tin ca nhan
-assets-src/.vendor/
+assets-src/.vendor*/
 assets-src/sheets/
 assets-src/preview/
 reviews/screens/
