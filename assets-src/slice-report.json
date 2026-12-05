@@ -1229,17 +1229,17 @@
       1536,
       1024
     ],
-    "ok": [
-      "bus.webp",
-      "taxi.webp",
-      "truck.webp",
-      "motorbike.webp",
-      "ship.webp"
-    ],
+    "ok": [],
     "warn": [
       "ship (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
     ],
-    "skip": []
+    "skip": [
+      "bus.webp đã có (dùng --overwrite để ghi đè)",
+      "taxi.webp đã có (dùng --overwrite để ghi đè)",
+      "truck.webp đã có (dùng --overwrite để ghi đè)",
+      "motorbike.webp đã có (dùng --overwrite để ghi đè)",
+      "ship.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t19_b.png",
@@ -1247,15 +1247,15 @@
       1536,
       1024
     ],
-    "ok": [
-      "helicopter.webp",
-      "scooter.webp",
-      "van.webp",
-      "ambulance.webp",
-      "fire_truck.webp"
-    ],
+    "ok": [],
     "warn": [],
-    "skip": []
+    "skip": [
+      "helicopter.webp đã có (dùng --overwrite để ghi đè)",
+      "scooter.webp đã có (dùng --overwrite để ghi đè)",
+      "van.webp đã có (dùng --overwrite để ghi đè)",
+      "ambulance.webp đã có (dùng --overwrite để ghi đè)",
+      "fire_truck.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t19_c.png",
@@ -1263,17 +1263,17 @@
       1536,
       1024
     ],
-    "ok": [
-      "rocket.webp",
-      "on_foot.webp",
-      "road.webp",
-      "street.webp",
-      "traffic_light.webp"
-    ],
+    "ok": [],
     "warn": [
       "on_foot (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
     ],
-    "skip": []
+    "skip": [
+      "rocket.webp đã có (dùng --overwrite để ghi đè)",
+      "on_foot.webp đã có (dùng --overwrite để ghi đè)",
+      "road.webp đã có (dùng --overwrite để ghi đè)",
+      "street.webp đã có (dùng --overwrite để ghi đè)",
+      "traffic_light.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t20_a.png",
@@ -1281,18 +1281,18 @@
       1536,
       1024
     ],
-    "ok": [
-      "park.webp",
-      "supermarket.webp",
-      "market.webp",
-      "shop.webp",
-      "hospital.webp"
-    ],
+    "ok": [],
     "warn": [
       "park (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
       "market (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
     ],
-    "skip": []
+    "skip": [
+      "park.webp đã có (dùng --overwrite để ghi đè)",
+      "supermarket.webp đã có (dùng --overwrite để ghi đè)",
+      "market.webp đã có (dùng --overwrite để ghi đè)",
+      "shop.webp đã có (dùng --overwrite để ghi đè)",
+      "hospital.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t20_b.png",
@@ -1300,18 +1300,18 @@
       1536,
       1024
     ],
-    "ok": [
-      "library.webp",
-      "movie_theater.webp",
-      "restaurant.webp",
-      "bakery.webp",
-      "playground.webp"
-    ],
+    "ok": [],
     "warn": [
       "restaurant (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
       "playground (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
     ],
-    "skip": []
+    "skip": [
+      "library.webp đã có (dùng --overwrite để ghi đè)",
+      "movie_theater.webp đã có (dùng --overwrite để ghi đè)",
+      "restaurant.webp đã có (dùng --overwrite để ghi đè)",
+      "bakery.webp đã có (dùng --overwrite để ghi đè)",
+      "playground.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t20_c.png",
@@ -1319,19 +1319,19 @@
       1536,
       1024
     ],
-    "ok": [
-      "beach.webp",
-      "swimming_pool.webp",
-      "bus_stop.webp",
-      "post_office.webp",
-      "bank.webp"
-    ],
+    "ok": [],
     "warn": [
       "beach (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
       "swimming_pool (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
       "bus_stop (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
     ],
-    "skip": []
+    "skip": [
+      "beach.webp đã có (dùng --overwrite để ghi đè)",
+      "swimming_pool.webp đã có (dùng --overwrite để ghi đè)",
+      "bus_stop.webp đã có (dùng --overwrite để ghi đè)",
+      "post_office.webp đã có (dùng --overwrite để ghi đè)",
+      "bank.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t20_d.png",
@@ -1339,15 +1339,15 @@
       1536,
       1024
     ],
-    "ok": [
-      "museum.webp",
-      "city.webp",
-      "village.webp",
-      "town.webp",
-      "bookstore.webp"
-    ],
+    "ok": [],
     "warn": [],
-    "skip": []
+    "skip": [
+      "museum.webp đã có (dùng --overwrite để ghi đè)",
+      "city.webp đã có (dùng --overwrite để ghi đè)",
+      "village.webp đã có (dùng --overwrite để ghi đè)",
+      "town.webp đã có (dùng --overwrite để ghi đè)",
+      "bookstore.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t21_a.png",
@@ -1355,13 +1355,7 @@
       1536,
       1024
     ],
-    "ok": [
-      "get_up.webp",
-      "wake_up.webp",
-      "wash_my_face.webp",
-      "brush_my_teeth.webp",
-      "have_breakfast.webp"
-    ],
+    "ok": [],
     "warn": [
       "get_up (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
       "wake_up (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
@@ -1369,7 +1363,111 @@
       "brush_my_teeth (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
       "have_breakfast (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
     ],
-    "skip": []
+    "skip": [
+      "get_up.webp đã có (dùng --overwrite để ghi đè)",
+      "wake_up.webp đã có (dùng --overwrite để ghi đè)",
+      "wash_my_face.webp đã có (dùng --overwrite để ghi đè)",
+      "brush_my_teeth.webp đã có (dùng --overwrite để ghi đè)",
+      "have_breakfast.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t21_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "go_to_school (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "have_lunch (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "watch_tv (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "go_to_school.webp đã có (dùng --overwrite để ghi đè)",
+      "have_lunch.webp đã có (dùng --overwrite để ghi đè)",
+      "go_home.webp đã có (dùng --overwrite để ghi đè)",
+      "do_homework.webp đã có (dùng --overwrite để ghi đè)",
+      "watch_tv.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t21_c.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "have_dinner (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "go_to_bed (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "eat (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "take_a_bath.webp đã có (dùng --overwrite để ghi đè)",
+      "have_dinner.webp đã có (dùng --overwrite để ghi đè)",
+      "go_to_bed.webp đã có (dùng --overwrite để ghi đè)",
+      "sleep.webp đã có (dùng --overwrite để ghi đè)",
+      "eat.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t21_d.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "play (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "help (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "clean (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "comb_my_hair.webp đã có (dùng --overwrite để ghi đè)",
+      "play.webp đã có (dùng --overwrite để ghi đè)",
+      "study.webp đã có (dùng --overwrite để ghi đè)",
+      "help.webp đã có (dùng --overwrite để ghi đè)",
+      "clean.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t21_e.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "get_dressed (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "afternoon (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "wash.webp đã có (dùng --overwrite để ghi đè)",
+      "tidy_up.webp đã có (dùng --overwrite để ghi đè)",
+      "get_dressed.webp đã có (dùng --overwrite để ghi đè)",
+      "morning.webp đã có (dùng --overwrite để ghi đè)",
+      "afternoon.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t21_f.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "day (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "every_day (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "evening.webp đã có (dùng --overwrite để ghi đè)",
+      "night.webp đã có (dùng --overwrite để ghi đè)",
+      "day.webp đã có (dùng --overwrite để ghi đè)",
+      "today.webp đã có (dùng --overwrite để ghi đè)",
+      "every_day.webp đã có (dùng --overwrite để ghi đè)"
+    ]
   },
   {
     "sheet": "assets-src\\sheets\\v_t22_a.png",
@@ -1517,6 +1615,62 @@
       "soft.webp đã có (dùng --overwrite để ghi đè)",
       "hard.webp đã có (dùng --overwrite để ghi đè)"
     ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t23_e.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "loud (cột 1, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "quiet (cột 2, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "strong (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "loud.webp đã có (dùng --overwrite để ghi đè)",
+      "quiet.webp đã có (dùng --overwrite để ghi đè)",
+      "strong.webp đã có (dùng --overwrite để ghi đè)",
+      "weak.webp đã có (dùng --overwrite để ghi đè)",
+      "easy.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t23_f.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [],
+    "warn": [
+      "funny (cột 3, hàng 1): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "pretty (cột 1, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại",
+      "nice (cột 2, hàng 2): hình chạm mép ô — có thể bị cắt hoặc tràn sang ô khác, kiểm tra/sinh lại"
+    ],
+    "skip": [
+      "difficult.webp đã có (dùng --overwrite để ghi đè)",
+      "cute.webp đã có (dùng --overwrite để ghi đè)",
+      "funny.webp đã có (dùng --overwrite để ghi đè)",
+      "pretty.webp đã có (dùng --overwrite để ghi đè)",
+      "nice.webp đã có (dùng --overwrite để ghi đè)"
+    ]
+  },
+  {
+    "sheet": "assets-src\\sheets\\v_t24_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "ok": [
+      "in.webp",
+      "on.webp",
+      "under.webp",
+      "next_to.webp",
+      "behind.webp"
+    ],
+    "warn": [],
+    "skip": []
   },
   {
     "sheet": "assets-src\\sheets\\v_t24_b.png",
