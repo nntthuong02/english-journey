@@ -3,13 +3,13 @@ import { assetUrl } from '../app/assets';
 
 export const TTS_DEFAULT_LANG = 'en-US';
 export const TTS_RATE_NORMAL = 0.85;
-export const TTS_RATE_SLOW = 0.6;
+export const TTS_RATE_SLOW = 0.5;
 
 export type AudioRateOption = 'normal' | 'slow' | number;
 export type AudioKind = 'word' | 'sentence' | 'dialog' | 'story' | 'sfx' | 'vi';
 
 export interface PlayOptions {
-  /** 'normal' (mp3 1.0 / TTS 0.85), 'slow' (_slow.mp3 / TTS 0.6), or numeric playback rate */
+  /** 'normal' (mp3 1.0 / TTS 0.85), 'slow' (_slow.mp3 / TTS 0.5), or numeric playback rate */
   rate?: AudioRateOption;
   /** Explicit audio file path or URL (e.g. 'audio/words/pencil_case.mp3') */
   src?: string;
@@ -96,7 +96,7 @@ export function resolveHowlerRate(rate: AudioRateOption = 'normal', src = ''): n
   }
   if (rate === 'slow') {
     // Dedicated *_slow.mp3 files are already recorded slowly; play them at 1.0x.
-    return /_slow\.[a-z0-9]+$/i.test(src) ? 1.0 : 0.7;
+    return /_slow\.[a-z0-9]+$/i.test(src) ? 1.0 : 0.5;
   }
   return 1.0;
 }
@@ -448,7 +448,7 @@ function playWithSpeech(
 
 export const player = {
   /**
-   * Plays audio for an id/path via Howler mp3, falling back to Web Speech API (en-US, 0.85 / slow 0.6)
+   * Plays audio for an id/path via Howler mp3, falling back to Web Speech API (en-US, 0.85 / slow 0.5)
    * when mp3 is missing or `audio.fallbackTTS` is enabled.
    */
   async play(id: string, options: PlayOptions = {}): Promise<PlayResult> {

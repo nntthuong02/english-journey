@@ -74,7 +74,7 @@ export function IoeKeyboardScreen() {
   const hydrate = useProfileStore((s) => s.hydrate);
 
   const activeMode = parseDrillMode(searchParams.get('state'));
-  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.6 : 0.85;
+  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.5 : 0.85;
 
   useEffect(() => {
     void hydrate();
@@ -261,9 +261,9 @@ export function IoeKeyboardScreen() {
       });
   };
 
-  const handlePlaySpeakerDrill = (rate: 0.85 | 0.6) => {
-    const setter = rate === 0.6 ? setSpeakerSlowState : setSpeakerNormalState;
-    const audioSrc = rate === 0.6 ? speakerTarget.audio.slow : speakerTarget.audio.normal;
+  const handlePlaySpeakerDrill = (rate: 0.85 | 0.5) => {
+    const setter = rate === 0.5 ? setSpeakerSlowState : setSpeakerNormalState;
+    const audioSrc = rate === 0.5 ? speakerTarget.audio.slow : speakerTarget.audio.normal;
     setListenedCount((c) => c + 1);
     setter('playing');
     void player
@@ -544,7 +544,7 @@ export function IoeKeyboardScreen() {
                   <AudioButton
                     mode="slow"
                     state={speakerSlowState}
-                    onClick={() => handlePlaySpeakerDrill(0.6)}
+                    onClick={() => handlePlaySpeakerDrill(0.5)}
                     ariaLabel="Bấm rùa nghe chậm"
                   />
                 </div>

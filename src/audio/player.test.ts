@@ -223,7 +223,7 @@ describe('audio/player', () => {
     expect(resolveTtsRate('normal')).toBe(TTS_RATE_NORMAL);
     expect(resolveTtsRate('slow')).toBe(TTS_RATE_SLOW);
     expect(resolveHowlerRate('slow', '/audio/words/cat_slow.mp3')).toBe(1.0);
-    expect(resolveHowlerRate('slow', '/audio/dialogs/d1.mp3')).toBe(0.7);
+    expect(resolveHowlerRate('slow', '/audio/dialogs/d1.mp3')).toBe(0.5);
     expect(deriveTtsText('audio/words/pencil_case_slow.mp3')).toBe('pencil case');
   });
 
@@ -244,7 +244,7 @@ describe('audio/player', () => {
     expect(onEnd).toHaveBeenCalledTimes(1);
   });
 
-  it('uses Web Speech API directly when audio.fallbackTTS is true (normal 0.85 / slow 0.6)', async () => {
+  it('uses Web Speech API directly when audio.fallbackTTS is true (normal 0.85 / slow 0.5)', async () => {
     audio.fallbackTTS = true;
     audio.unlocked = true;
 
@@ -256,9 +256,9 @@ describe('audio/player', () => {
     expect(spokenUtterances[0].text).toBe('pencil case');
 
     const slowRes = await player.play('pencil_case', { rate: 'slow' });
-    expect(slowRes).toEqual({ ok: true, source: 'tts', rate: 0.6 });
+    expect(slowRes).toEqual({ ok: true, source: 'tts', rate: 0.5 });
     expect(spokenUtterances[1].lang).toBe('en-US');
-    expect(spokenUtterances[1].rate).toBe(0.6);
+    expect(spokenUtterances[1].rate).toBe(0.5);
     expect(spokenUtterances[1].text).toBe('pencil case');
     expect(audio.lastSource).toBe('tts');
   });
@@ -268,14 +268,14 @@ describe('audio/player', () => {
     howlMocks.setBehavior('loaderror');
 
     const first = await player.play('cat', { text: 'cat', rate: 'slow' });
-    expect(first).toEqual({ ok: true, source: 'tts', rate: 0.6 });
+    expect(first).toEqual({ ok: true, source: 'tts', rate: 0.5 });
     expect(howlMocks.MockHowl).toHaveBeenCalledTimes(1);
     expect(howlMocks.instances[0].unloaded).toBe(true);
-    expect(spokenUtterances[0].rate).toBe(0.6);
+    expect(spokenUtterances[0].rate).toBe(0.5);
 
     // Second play of the same missing slow file skips creating another failing Howl
     const second = await player.play('cat', { text: 'cat', rate: 'slow' });
-    expect(second).toEqual({ ok: true, source: 'tts', rate: 0.6 });
+    expect(second).toEqual({ ok: true, source: 'tts', rate: 0.5 });
     expect(howlMocks.MockHowl).toHaveBeenCalledTimes(1);
   });
 

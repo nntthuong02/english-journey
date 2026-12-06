@@ -79,7 +79,7 @@ export function ShowAndTellScreen() {
     [allTopics, item],
   );
 
-  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.6 : 0.85;
+  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.5 : 0.85;
 
   const [level, setLevel] = useState<ShowTellLevel>(
     preset === 'level2' ? 2 : preset === 'level3' ? 3 : 1,

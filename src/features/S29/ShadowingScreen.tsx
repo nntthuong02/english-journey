@@ -132,7 +132,7 @@ export function ShadowingScreen() {
     [topics, video],
   );
 
-  const profileVoiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.65 : 0.9;
+  const profileVoiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.5 : 0.9;
 
   const initialStep: ShadowingStep =
     preset === 'repeat'
@@ -397,7 +397,7 @@ export function ShadowingScreen() {
       .play(`${video.id}_${activeSegment.id}`, {
         kind: 'sentence',
         lang: 'en-US',
-        rate: speedRate === 0.75 ? 0.65 : profileVoiceRate,
+        rate: speedRate === 0.75 ? 0.5 : profileVoiceRate,
         text: activeSegment.text,
         onEnd: () => setLineAudioState('idle'),
         onError: () => setLineAudioState('idle'),

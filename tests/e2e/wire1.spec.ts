@@ -288,7 +288,7 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
   await page.getByRole('link', { name: 'Tuỳ chỉnh' }).click();
   await expect(page).toHaveURL(/\/parent\/settings$/);
   await page.getByRole('button', { name: '10 phút' }).click();
-  await page.getByRole('button', { name: 'Chậm rãi (0.6x)' }).click();
+  await page.getByRole('button', { name: 'Chậm rãi (0.5x)' }).click();
   await expect(page.getByText(/Đã lưu cài đặt/i)).toBeVisible();
 
   const downloadPromise = page.waitForEvent('download');

@@ -85,7 +85,7 @@ export function IoeMistakesScreen() {
   const awardedKeysRef = useRef<Set<string>>(new Set());
   const [guideState, setGuideState] = useState<AudioButtonState>('idle');
 
-  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.6 : 0.85;
+  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.5 : 0.85;
 
   useEffect(() => {
     let cancelled = false;

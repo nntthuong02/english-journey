@@ -8,6 +8,7 @@ import {
   rewardsRepo,
   sessionsRepo,
 } from '../db';
+import { resolveHowlerRate, resolveTtsRate, TTS_RATE_NORMAL, TTS_RATE_SLOW } from '../audio';
 import {
   completeStudySession,
   recordWordSrsFlashcard,
@@ -36,6 +37,11 @@ describe('studySessionHelpers', () => {
     expect(resolveProfileVoiceRate(null)).toBe('normal');
     expect(resolveProfileVoiceRate(normalProfile)).toBe('normal');
     expect(resolveProfileVoiceRate(slowProfile)).toBe('slow');
+    expect(TTS_RATE_NORMAL).toBe(0.85);
+    expect(TTS_RATE_SLOW).toBe(0.5);
+    expect(resolveTtsRate(resolveProfileVoiceRate(normalProfile))).toBe(0.85);
+    expect(resolveTtsRate(resolveProfileVoiceRate(slowProfile))).toBe(0.5);
+    expect(resolveHowlerRate(resolveProfileVoiceRate(slowProfile), '/audio/dialogs/d1.mp3')).toBe(0.5);
   });
 
   it('persists Leitner flashcard intro, recall promotion/reset, and session + sticker rewards', async () => {

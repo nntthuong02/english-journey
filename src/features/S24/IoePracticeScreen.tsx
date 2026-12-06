@@ -174,7 +174,7 @@ export function IoePracticeScreen() {
   const [explainVi, setExplainVi] = useState<string>('');
   const [guideState, setGuideState] = useState<AudioButtonState>('idle');
 
-  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.6 : 0.85;
+  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.5 : 0.85;
 
   useEffect(() => {
     const cleanExplain = decodeVietnameseText(activeQuestion.explainVi);

@@ -59,7 +59,7 @@ export function computeStoryWordTimings(
   if (tokens.length === 0) return [];
 
   const speedScale =
-    rate === 'slow' ? 1.4 : typeof rate === 'number' && Number.isFinite(rate) && rate > 0 ? 0.85 / rate : 1;
+    rate === 'slow' ? 1.7 : typeof rate === 'number' && Number.isFinite(rate) && rate > 0 ? 0.85 / rate : 1;
 
   if (
     explicitTimings &&

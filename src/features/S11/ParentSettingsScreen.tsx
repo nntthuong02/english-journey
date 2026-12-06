@@ -448,7 +448,7 @@ export function ParentSettingsScreen() {
                   aria-pressed={voiceRate === 'slow'}
                   onClick={() => void handleSaveSettings(dailyLimitMin, 'slow')}
                 >
-                  Chậm rãi (0.6x)
+                  Chậm rãi (0.5x)
                 </button>
               </div>
             </div>

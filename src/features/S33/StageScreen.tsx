@@ -45,7 +45,7 @@ export function StageScreen() {
   const preset = parseStageState(searchParams.get('state'));
   const topics = useMemo(() => loadTopics(), []);
   const showTellTopics = useMemo(() => loadShowAndTellTopics(), []);
-  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.6 : 0.85;
+  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.5 : 0.85;
 
   const [dbRecordings, setDbRecordings] = useState<RecordingRecord[]>([]);
   const [selectedId, setSelectedId] = useState<string>(SAMPLE_STAGE_PERFORMANCES[0].id);

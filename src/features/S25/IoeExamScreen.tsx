@@ -62,7 +62,7 @@ export function IoeExamScreen() {
     void hydrate();
   }, [hydrate]);
 
-  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.6 : 0.85;
+  const voiceRate = resolveProfileVoiceRate(activeProfile) === 'slow' ? 0.5 : 0.85;
 
   const exam = useMemo(
     () =>

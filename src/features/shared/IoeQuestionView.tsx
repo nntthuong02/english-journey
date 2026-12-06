@@ -41,7 +41,7 @@ export interface IoeQuestionViewProps {
   feedback?: IoeQuestionFeedbackMode;
   wrongSlotIndices?: readonly number[];
   showWordLabelsOnQ1?: boolean;
-  voiceRate?: 0.85 | 0.6;
+  voiceRate?: 0.85 | 0.5;
   compact?: boolean;
 }
 
@@ -77,7 +77,7 @@ function Q8MatchBoard({
   value?: IoeAnswerInput;
   onChange: (answer: IoeAnswerInput) => void;
   feedback: IoeQuestionFeedbackMode;
-  voiceRate?: 0.85 | 0.6;
+  voiceRate?: 0.85 | 0.5;
 }) {
   const connections: Record<string, string> =
     typeof value === 'object' && value !== null && !Array.isArray(value)
@@ -262,7 +262,7 @@ function LetterQuestionSection({
   onChange: (answer: IoeAnswerInput) => void;
   feedback: IoeQuestionFeedbackMode;
   wrongSlotIndices: readonly number[];
-  voiceRate?: 0.85 | 0.6;
+  voiceRate?: 0.85 | 0.5;
 }) {
   const [normalState, setNormalState] = useState<AudioButtonState>('idle');
   const [slowState, setSlowState] = useState<AudioButtonState>('idle');
@@ -288,9 +288,9 @@ function LetterQuestionSection({
 
   const imgSrc = getWordImageSrc({ id: question.wordId, image: question.image });
 
-  const playWord = (rate: 0.85 | 0.6) => {
-    const setter = rate === 0.6 ? setSlowState : setNormalState;
-    const audioPath = rate === 0.6 ? question.audio.slow : question.audio.normal;
+  const playWord = (rate: 0.85 | 0.5) => {
+    const setter = rate === 0.5 ? setSlowState : setNormalState;
+    const audioPath = rate === 0.5 ? question.audio.slow : question.audio.normal;
     setter('playing');
     void player
       .play(audioPath, {
@@ -354,7 +354,7 @@ function LetterQuestionSection({
           <AudioButton
             mode="slow"
             state={slowState}
-            onClick={() => playWord(0.6)}
+            onClick={() => playWord(0.5)}
             ariaLabel={`Nghe chậm từ ${question.word}`}
           />
         </div>
@@ -444,7 +444,7 @@ function Q5WordOrderSection({
   onChange: (answer: IoeAnswerInput) => void;
   feedback: IoeQuestionFeedbackMode;
   wrongSlotIndices: readonly number[];
-  voiceRate?: 0.85 | 0.6;
+  voiceRate?: 0.85 | 0.5;
 }) {
   const bankTokens = useMemo(() => {
     const raw = parseQ5Tokens(question.stem);
@@ -599,7 +599,7 @@ function Q5WordOrderSection({
         </button>
         {feedback === 'correct' ? (
           <AudioButton
-            mode={voiceRate === 0.6 ? 'slow' : 'normal'}
+            mode={voiceRate === 0.5 ? 'slow' : 'normal'}
             state={audioState}
             onClick={handlePlaySentence}
             ariaLabel="Nghe câu đúng"
@@ -641,9 +641,9 @@ export function IoeQuestionView({
 
   if (question.type === 'Q1' && !isStaticIoeQuestion(question)) {
     const selectedIdx = typeof value === 'number' ? value : -1;
-    const playQ1 = (rate: 0.85 | 0.6) => {
-      const setter = rate === 0.6 ? setQ1SlowState : setQ1NormalState;
-      const src = rate === 0.6 ? question.audio.slow : question.audio.normal;
+    const playQ1 = (rate: 0.85 | 0.5) => {
+      const setter = rate === 0.5 ? setQ1SlowState : setQ1NormalState;
+      const src = rate === 0.5 ? question.audio.slow : question.audio.normal;
       setter('playing');
       void player
         .play(src, {
@@ -679,7 +679,7 @@ export function IoeQuestionView({
             <AudioButton
               mode="slow"
               state={q1SlowState}
-              onClick={() => playQ1(0.6)}
+              onClick={() => playQ1(0.5)}
               ariaLabel="Nghe chậm"
             />
           </div>
