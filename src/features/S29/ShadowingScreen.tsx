@@ -88,6 +88,31 @@ const STEP_META: readonly { id: ShadowingStep; num: string; label: string; hintV
   },
 ];
 
+export const SHADOWING_VI_SUBTITLE_STORAGE_KEY = 'kiddo_shadowing_vi_subtitle';
+
+function readShadowingViSetting(): boolean {
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) {
+      return false;
+    }
+    const raw = window.localStorage.getItem(SHADOWING_VI_SUBTITLE_STORAGE_KEY);
+    return raw === '1' || raw === 'true';
+  } catch {
+    return false;
+  }
+}
+
+function writeShadowingViSetting(enabled: boolean): void {
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) {
+      return;
+    }
+    window.localStorage.setItem(SHADOWING_VI_SUBTITLE_STORAGE_KEY, enabled ? '1' : '0');
+  } catch {
+    // Ignore storage errors in restricted environments
+  }
+}
+
 export function ShadowingScreen() {
   const { id } = useParams();
   const [searchParams] = useSearchParams();
@@ -143,6 +168,7 @@ export function ShadowingScreen() {
   const [guideState, setGuideState] = useState<AudioButtonState>('idle');
   const [lineAudioState, setLineAudioState] = useState<AudioButtonState>('idle');
   const [activeWordIdx, setActiveWordIdx] = useState(0);
+  const [showViSubtitle, setShowViSubtitle] = useState<boolean>(() => readShadowingViSetting());
 
   const recorderRef = useRef<AudioRecorder | null>(null);
   const recordedBlobsRef = useRef<Record<string, Blob>>({});
@@ -180,13 +206,16 @@ export function ShadowingScreen() {
     setIsWaitingRepeat(preset === 'repeat');
     setSpeedRate(preset === 'repeat' ? 0.75 : 1);
     setActiveSegmentIdx(preset === 'dub' && segments.length > 1 ? 1 : 0);
+    setDubRole(
+      video ? video.dubRole ?? getAvailableDubRoles(video.segments)[0] ?? 'Lily' : 'Lily',
+    );
     setRecordState(preset === 'dub' ? 'has-recording' : 'idle');
     setForcePreviewStage(false);
     setYtEmbedBlocked(false);
     setMicNote(null);
     setSavedNote(null);
     sessionAwardedRef.current = false;
-  }, [initialStep, preset, segments.length, video?.id]);
+  }, [initialStep, preset, segments.length, video]);
 
   useEffect(() => {
     const clipPlayer = clipPlayerRef.current;
@@ -501,6 +530,14 @@ export function ShadowingScreen() {
     shadowingControllerRef.current?.skipToNext();
   };
 
+  const handleToggleViSubtitle = () => {
+    setShowViSubtitle((prev) => {
+      const next = !prev;
+      writeShadowingViSetting(next);
+      return next;
+    });
+  };
+
   const activeMeta = STEP_META.find((item) => item.id === step) ?? STEP_META[0];
   const hasAnyRecording =
     recordState === 'has-recording' ||
@@ -620,13 +657,41 @@ export function ShadowingScreen() {
                   </div>
                 </div>
 
-                <SubtitleKaraoke
-                  mode={subtitleMode}
-                  text={activeSegment?.text ?? 'Hello everyone!'}
-                  keywords={video.keywords}
-                  activeWordIndex={isPlaying ? activeWordIdx : -1}
-                  className={styles.karaokeBox}
-                />
+                <div className={styles.subtitleGroup}>
+                  <div className={styles.subtitleToolbar}>
+                    <span className={styles.subtitleLabel}>Phụ đề câu</span>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={showViSubtitle}
+                      className={`${styles.viSwitch} ${showViSubtitle ? styles.viSwitchOn : ''}`.trim()}
+                      onClick={handleToggleViSubtitle}
+                    >
+                      <span className={styles.viSwitchLabel}>Hiện nghĩa tiếng Việt</span>
+                      <span className={styles.viSwitchTrack} aria-hidden="true">
+                        <span className={styles.viSwitchThumb} />
+                      </span>
+                    </button>
+                  </div>
+
+                  <SubtitleKaraoke
+                    mode={subtitleMode}
+                    text={activeSegment?.text ?? 'Hello everyone!'}
+                    keywords={video.keywords}
+                    activeWordIndex={isPlaying ? activeWordIdx : -1}
+                    className={styles.karaokeBox}
+                  />
+
+                  {showViSubtitle ? (
+                    <p
+                      className={styles.viSubtitle}
+                      lang="vi"
+                      data-testid="shadowing-vi-subtitle"
+                    >
+                      {activeSegment?.vi ?? 'Chưa có nghĩa tiếng Việt cho câu này.'}
+                    </p>
+                  ) : null}
+                </div>
 
                 <div className={styles.transportRow}>
                   <Button variant="primary" size="compact" onClick={handleTogglePlay}>
@@ -668,6 +733,7 @@ export function ShadowingScreen() {
                       state={lineAudioState}
                       onClick={handlePlayLineAudio}
                       ariaLabel="Nghe câu mẫu"
+                      label="Nghe mẫu"
                     />
                   </div>
                   <p className={styles.stepHint}>{activeMeta.hintVi}</p>

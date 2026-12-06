@@ -262,6 +262,95 @@ describe('content validator', () => {
       true,
     );
   });
+
+  it('validates videos.json rules (start<end, no overlap, youtubeId 11 chars or null, embeddable=true when id set)', () => {
+    const topics = loadTopics();
+    const words = loadWords();
+
+    const okResult = validateContentBundle({
+      topics,
+      words,
+      videos: [
+        {
+          id: 'v_t01_ok',
+          youtubeId: 'tVlcKp3bWH8',
+          channel: 'Super Simple Songs',
+          title: 'Hello!',
+          topic: 't01',
+          level: 1,
+          embeddable: true,
+          checkedAt: '2026-12-06',
+          segments: [
+            {
+              id: 's1',
+              start: 6.9,
+              end: 9.9,
+              text: 'Hello, hello, hello!',
+              vi: 'Xin chào!',
+              viSource: 'caption',
+              role: null,
+            },
+            {
+              id: 's2',
+              start: 9.9,
+              end: 11.3,
+              text: 'How are you?',
+              vi: 'Bạn khỏe không?',
+              viSource: 'machine',
+              role: null,
+            },
+          ],
+          dubRole: null,
+          keywords: ['hello', 'how are you'],
+        },
+        {
+          id: 'v_t02_todo',
+          youtubeId: null,
+          channel: 'Numberblocks',
+          title: 'TODO Counting',
+          topic: 't02',
+          level: 2,
+          embeddable: false,
+          checkedAt: null,
+          segments: [],
+          dubRole: null,
+          keywords: ['one', 'two'],
+        },
+      ],
+    });
+    expect(okResult.valid).toBe(true);
+    expect(okResult.summary.videosCount).toBe(2);
+
+    const badResult = validateContentBundle({
+      topics,
+      words,
+      videos: [
+        {
+          id: 'v_t01_bad',
+          youtubeId: 'tVlcKp3bWH8',
+          channel: 'Super Simple Songs',
+          title: 'Bad video',
+          topic: 't99',
+          level: 1,
+          embeddable: false,
+          checkedAt: '2026-12-06',
+          segments: [
+            { id: 's1', start: 5.0, end: 5.0, text: 'Zero length', role: null },
+            { id: 's2', start: 2.0, end: 6.0, text: 'First', role: null },
+            { id: 's3', start: 4.5, end: 8.0, text: 'Overlaps s2', role: null },
+          ],
+          dubRole: null,
+          keywords: [],
+        },
+      ],
+    });
+
+    expect(badResult.valid).toBe(false);
+    expect(badResult.errors.some((e) => e.includes('unknown topic "t99"'))).toBe(true);
+    expect(badResult.errors.some((e) => e.includes('embeddable must be true'))).toBe(true);
+    expect(badResult.errors.some((e) => e.includes('must satisfy start < end'))).toBe(true);
+    expect(badResult.errors.some((e) => e.includes('overlap'))).toBe(true);
+  });
 });
 
 describe('docs/06 extended schemas', () => {
@@ -373,13 +462,15 @@ describe('docs/06 extended schemas', () => {
         topic: 't12',
         level: 1,
         embeddable: true,
-        checkedAt: '2026-12-10',
+        checkedAt: '2026-12-06',
         segments: [
           {
             id: 'g1',
             start: 12.4,
             end: 15.1,
             text: 'Do you like broccoli ice cream?',
+            vi: 'Bạn có thích kem bông cải không?',
+            viSource: 'machine',
             role: null,
           },
         ],
@@ -387,6 +478,64 @@ describe('docs/06 extended schemas', () => {
         keywords: ['like', 'ice cream'],
       }).success,
     ).toBe(true);
+
+    expect(
+      VideoItemSchema.safeParse({
+        id: 'v_t01_null_id',
+        youtubeId: null,
+        channel: 'Super Simple Songs',
+        title: 'Placeholder Video',
+        topic: 't01',
+        level: 1,
+        embeddable: false,
+        checkedAt: null,
+        segments: [],
+        dubRole: null,
+        keywords: ['hello'],
+      }).success,
+    ).toBe(true);
+
+    expect(
+      VideoItemSchema.safeParse({
+        id: 'v_t01_bad_id',
+        youtubeId: 'short',
+        channel: 'Super Simple Songs',
+        title: 'Bad ID',
+        topic: 't01',
+        level: 1,
+        embeddable: true,
+        checkedAt: '2026-12-06',
+        segments: [],
+        dubRole: null,
+        keywords: [],
+      }).success,
+    ).toBe(false);
+
+    expect(
+      VideoItemSchema.safeParse({
+        id: 'v_t01_bad_visource',
+        youtubeId: 'frN3nvhIHUk',
+        channel: 'Super Simple Songs',
+        title: 'Bad viSource',
+        topic: 't01',
+        level: 1,
+        embeddable: true,
+        checkedAt: '2026-12-06',
+        segments: [
+          {
+            id: 'g1',
+            start: 1,
+            end: 3,
+            text: 'Hello!',
+            vi: 'Xin chào!',
+            viSource: 'manual',
+            role: null,
+          },
+        ],
+        dubRole: null,
+        keywords: [],
+      }).success,
+    ).toBe(false);
 
     expect(
       ShowAndTellTopicSchema.safeParse({

@@ -1,6 +1,6 @@
 import type { z } from 'zod';
-import { SentencesFileSchema, TopicsFileSchema, WordsFileSchema } from './schemas';
-import type { SentencePattern, Topic, Word } from './types';
+import { SentencesFileSchema, TopicsFileSchema, VideosFileSchema, WordsFileSchema } from './schemas';
+import type { SentencePattern, Topic, VideoItem, Word } from './types';
 
 export const DEFAULT_MIN_WORDS = 500;
 
@@ -9,6 +9,7 @@ export interface ValidationSummary {
   wordsCount: number;
   coreWordsCount: number;
   sentencesCount: number;
+  videosCount: number;
 }
 
 export interface ValidationResult {
@@ -22,6 +23,7 @@ export interface ValidateContentInput {
   topics: unknown;
   words: unknown;
   sentences?: unknown;
+  videos?: unknown;
   minWords?: number;
 }
 
@@ -179,8 +181,70 @@ function validateSentences(
   return patterns;
 }
 
+function validateVideos(
+  rawVideos: unknown,
+  topicIds: Set<string> | null,
+  errors: string[],
+  warnings: string[],
+): VideoItem[] {
+  if (rawVideos === undefined) {
+    warnings.push('videos.json: file not found yet (skipped until CT07)');
+    return [];
+  }
+
+  const parsed = VideosFileSchema.safeParse(rawVideos);
+  if (!parsed.success) {
+    errors.push(...formatZodIssues('videos.json', parsed.error.issues));
+    return [];
+  }
+
+  const videos = parsed.data;
+  for (const dupId of collectDuplicates(videos.map((v) => v.id))) {
+    errors.push(`videos.json: duplicate video id "${dupId}"`);
+  }
+
+  for (const video of videos) {
+    if (topicIds && !topicIds.has(video.topic)) {
+      errors.push(`videos.json: "${video.id}" references unknown topic "${video.topic}"`);
+    }
+
+    if (video.youtubeId !== null && !video.embeddable) {
+      errors.push(
+        `videos.json: "${video.id}" has youtubeId "${video.youtubeId}" so embeddable must be true`,
+      );
+    }
+
+    for (const dupSegId of collectDuplicates(video.segments.map((s) => s.id))) {
+      errors.push(`videos.json: "${video.id}" has duplicate segment id "${dupSegId}"`);
+    }
+
+    for (const seg of video.segments) {
+      if (!(seg.start < seg.end)) {
+        errors.push(
+          `videos.json: "${video.id}" segment "${seg.id}" must satisfy start < end (${seg.start} >= ${seg.end})`,
+        );
+      }
+    }
+
+    const sortedSegs = [...video.segments].sort((a, b) =>
+      a.start !== b.start ? a.start - b.start : a.end - b.end,
+    );
+    for (let i = 1; i < sortedSegs.length; i += 1) {
+      const prev = sortedSegs[i - 1];
+      const curr = sortedSegs[i];
+      if (curr.start < prev.end) {
+        errors.push(
+          `videos.json: "${video.id}" segments "${prev.id}" (${prev.start}-${prev.end}) and "${curr.id}" (${curr.start}-${curr.end}) overlap`,
+        );
+      }
+    }
+  }
+
+  return videos;
+}
+
 /**
- * Validates topics, words, and optional sentences against Zod schemas,
+ * Validates topics, words, and optional sentences/videos against Zod schemas,
  * uniqueness constraints, minimum 500-word requirement, and cross-references.
  */
 export function validateContentBundle(input: ValidateContentInput): ValidationResult {
@@ -195,6 +259,7 @@ export function validateContentBundle(input: ValidateContentInput): ValidationRe
   const wordIds = words ? new Set(words.map((w) => w.id)) : null;
 
   const sentences = validateSentences(input.sentences, topicIds, wordIds, errors, warnings);
+  const videos = validateVideos(input.videos, topicIds, errors, warnings);
 
   const coreWordsCount = words ? words.filter((w) => w.pack === 'core').length : 0;
 
@@ -207,6 +272,7 @@ export function validateContentBundle(input: ValidateContentInput): ValidationRe
       wordsCount: words?.length ?? 0,
       coreWordsCount,
       sentencesCount: sentences.length,
+      videosCount: videos.length,
     },
   };
 }

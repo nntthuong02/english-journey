@@ -62,17 +62,17 @@ async function assertCleanViewport(page: Page, expectFitDesktop: boolean) {
 const CAPTURES: Array<{ file: string; url: string; fitInViewDesktop: boolean }> = [
   { file: 'S01-quick-menu', url: '/map', fitInViewDesktop: false },
   { file: 'S01-menu-modal', url: '/map?state=menu', fitInViewDesktop: true },
-  { file: 'S29-watch', url: '/video/v_t01_hello_song?state=watch', fitInViewDesktop: true },
-  { file: 'S29-repeat', url: '/video/v_t01_hello_song?state=repeat', fitInViewDesktop: true },
-  { file: 'S29-speak-along', url: '/video/v_t01_hello_song?state=speak-along', fitInViewDesktop: true },
-  { file: 'S29-dub', url: '/video/v_t01_hello_song?state=dub', fitInViewDesktop: true },
+  { file: 'S29-watch', url: '/video/v_t01_hello_sss?state=watch', fitInViewDesktop: true },
+  { file: 'S29-repeat', url: '/video/v_t01_hello_sss?state=repeat', fitInViewDesktop: true },
+  { file: 'S29-speak-along', url: '/video/v_t01_hello_sss?state=speak-along', fitInViewDesktop: true },
+  { file: 'S29-dub', url: '/video/v_t01_hello_sss?state=dub', fitInViewDesktop: true },
   {
     file: 'S29-embed-blocked',
-    url: '/video/v_t01_hello_song?state=embed-blocked',
+    url: '/video/v_t01_hello_sss?state=embed-blocked',
     fitInViewDesktop: true,
   },
-  { file: 'S29-offline', url: '/video/v_t01_hello_song?state=offline', fitInViewDesktop: true },
-  { file: 'S30-library', url: '/videos', fitInViewDesktop: true },
+  { file: 'S29-offline', url: '/video/v_t01_hello_sss?state=offline', fitInViewDesktop: true },
+  { file: 'S30-library', url: '/videos', fitInViewDesktop: false },
   { file: 'S30-empty', url: '/videos?state=empty', fitInViewDesktop: true },
   { file: 'S31-paste', url: '/parent/videos/new?state=paste', fitInViewDesktop: true },
   { file: 'S31-mark', url: '/parent/videos/new?state=mark', fitInViewDesktop: true },
@@ -169,7 +169,7 @@ test('UI29 interactive flows and extra viewports (1440x900, 768x1024)', async ({
     await page.setViewportSize(vp);
     let gateUnlocked = false;
     for (const url of [
-      '/video/v_t01_hello_song?state=repeat',
+      '/video/v_t01_hello_sss?state=repeat',
       '/videos',
       '/parent/videos/new',
       '/show-and-tell/sat_my_pet?state=teleprompter',

@@ -47,17 +47,53 @@
 
 .toolbarRow {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-12);
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
 }
 
 .filterPills {
   display: flex;
   align-items: center;
   gap: 6px;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+}
+
+.toolbarActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-12);
   flex-wrap: wrap;
+}
+
+.levelPills {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.levelPill {
+  min-height: 40px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #ffe4a3;
+  background-color: #fff9ec;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.levelPillActive {
+  background-color: #ffb020;
+  border-color: #1f2a44;
+  color: var(--color-text);
 }
 
 .filterPill {
@@ -71,6 +107,8 @@
   font-size: 15px;
   font-weight: 800;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .filterPillActive {

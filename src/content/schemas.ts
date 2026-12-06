@@ -233,11 +233,15 @@ export const IoeExamConfigSchema = z.record(
   IoeExamLevelConfigSchema,
 ) satisfies z.ZodType<IoeExamConfig>;
 
+export const VideoViSourceSchema = z.enum(['caption', 'machine']);
+
 export const VideoSegmentSchema = z.object({
   id: SnakeCaseIdSchema,
   start: z.number().nonnegative(),
   end: z.number().nonnegative(),
   text: NonEmptyStringSchema,
+  vi: NonEmptyStringSchema.optional(),
+  viSource: VideoViSourceSchema.optional(),
   role: NonEmptyStringSchema.nullable(),
 });
 
@@ -257,6 +261,8 @@ export const VideoItemSchema = z.object({
   dubRole: NonEmptyStringSchema.nullable(),
   keywords: z.array(NonEmptyStringSchema),
 }) satisfies z.ZodType<VideoItem>;
+
+export const VideosFileSchema = z.array(VideoItemSchema);
 
 export const ShowAndTellFrameSchema = z.object({
   open: NonEmptyStringSchema,

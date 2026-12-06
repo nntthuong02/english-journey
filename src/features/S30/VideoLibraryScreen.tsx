@@ -2,12 +2,13 @@ import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { buildParentGateUrl } from '../../app/parentGate';
 import { useProfileStore } from '../../app/profileStore';
-import { StarRatingSvg, VideoThumbSvg } from '../../assets/placeholder';
+import { StarRatingSvg, VideoOfflineSvg, VideoThumbSvg } from '../../assets/placeholder';
 import { player } from '../../audio';
 import { Button, type AudioButtonState } from '../../components';
 import { loadTopics, loadVideos } from '../../content';
 import { recordingsRepo, sessionsRepo } from '../../db';
 import type { RecordingRecord, SessionRecord } from '../../db/types';
+import { extractYouTubeId, isOffline } from '../../video';
 import { LessonHeader } from '../shared/LessonHeader';
 import {
   getTopicAccentColor,
@@ -18,12 +19,13 @@ import {
 import { playGuideVi } from '../shared/storyHelpers';
 import styles from './VideoLibraryScreen.module.css';
 
-type LibraryPresetState = 'default' | 'filtered' | 'empty';
+type LibraryPresetState = 'default' | 'filtered' | 'empty' | 'offline';
 
 function parseLibraryState(raw: string | null): LibraryPresetState {
   const lower = (raw ?? '').toLowerCase();
   if (lower === 'filtered') return 'filtered';
   if (lower === 'empty') return 'empty';
+  if (lower === 'offline') return 'offline';
   return 'default';
 }
 
@@ -36,10 +38,25 @@ export function VideoLibraryScreen() {
   const preset = parseLibraryState(searchParams.get('state'));
   const topics = useMemo(() => loadTopics(), []);
   const bundledVideos = useMemo(() => loadVideos(), []);
-  const videos = useMemo(() => resolveVideos(), []);
+  const videos = useMemo(
+    () => resolveVideos().filter((v) => Boolean(extractYouTubeId(v.youtubeId))),
+    [],
+  );
 
   const [sessions, setSessions] = useState<SessionRecord[]>([]);
   const [recordings, setRecordings] = useState<RecordingRecord[]>([]);
+  const [navigatorOffline, setNavigatorOffline] = useState(() => isOffline());
+
+  useEffect(() => {
+    const handleOnline = () => setNavigatorOffline(false);
+    const handleOffline = () => setNavigatorOffline(true);
+    window.addEventListener('online', handleOnline);
+    window.addEventListener('offline', handleOffline);
+    return () => {
+      window.removeEventListener('online', handleOnline);
+      window.removeEventListener('offline', handleOffline);
+    };
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -65,6 +82,7 @@ export function VideoLibraryScreen() {
     if (topicParam) return topicParam;
     return preset === 'filtered' ? 't05' : 'all';
   });
+  const [selectedLevel, setSelectedLevel] = useState<0 | 1 | 2 | 3>(0);
   const [guideState, setGuideState] = useState<AudioButtonState>('idle');
 
   useEffect(() => {
@@ -96,11 +114,16 @@ export function VideoLibraryScreen() {
     return list;
   }, [topics, videos]);
 
+  const showOffline = preset === 'offline' || navigatorOffline;
+
   const visibleVideos = useMemo(() => {
     if (preset === 'empty') return [];
-    if (selectedTopic === 'all') return videos;
-    return videos.filter((item) => item.topic === selectedTopic);
-  }, [preset, selectedTopic, videos]);
+    return videos.filter((item) => {
+      if (selectedTopic !== 'all' && item.topic !== selectedTopic) return false;
+      if (selectedLevel !== 0 && item.level !== selectedLevel) return false;
+      return true;
+    });
+  }, [preset, selectedLevel, selectedTopic, videos]);
 
   const starsByVideoId = useMemo(() => {
     const map: Record<string, number> = {};
@@ -175,16 +198,52 @@ export function VideoLibraryScreen() {
               })}
             </div>
 
-            <Button
-              variant="secondary"
-              size="compact"
-              onClick={() => navigate(buildParentGateUrl('/parent/videos/new'))}
-            >
-              + Ba mẹ thêm video
-            </Button>
+            <div className={styles.toolbarActions}>
+              <div className={styles.levelPills} role="group" aria-label="Lọc video theo mức">
+                {([0, 1, 2, 3] as const).map((lvl) => {
+                  const active = selectedLevel === lvl;
+                  const label = lvl === 0 ? 'Mọi mức' : `Cấp ${lvl}`;
+                  return (
+                    <button
+                      key={lvl}
+                      type="button"
+                      className={`${styles.levelPill} ${active ? styles.levelPillActive : ''}`}
+                      onClick={() => setSelectedLevel(lvl)}
+                    >
+                      {label}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <Button
+                variant="secondary"
+                size="compact"
+                onClick={() => navigate(buildParentGateUrl('/parent/videos/new'))}
+              >
+                + Ba mẹ thêm video
+              </Button>
+            </div>
           </div>
 
-          {visibleVideos.length === 0 ? (
+          {showOffline ? (
+            <div className={styles.emptyCard} role="status">
+              <VideoOfflineSvg className={styles.emptyThumb} />
+              <h2 className={styles.emptyTitle}>Cần mạng để xem video</h2>
+              <p className={styles.emptyDesc}>
+                Hiện máy đang ngoại tuyến nên chưa tải được video YouTube. Bé có thể quay lại học từ
+                vựng, đọc truyện hoặc chơi game không cần mạng nhé!
+              </p>
+              <div className={styles.emptyActions}>
+                <Button variant="primary" onClick={() => navigate('/map')}>
+                  Về bản đồ đảo
+                </Button>
+                <Button variant="secondary" onClick={() => navigate('/stories')}>
+                  Đọc truyện offline
+                </Button>
+              </div>
+            </div>
+          ) : visibleVideos.length === 0 ? (
             <div className={styles.emptyCard}>
               <VideoThumbSvg accent="#BAE6FD" className={styles.emptyThumb} />
               <h2 className={styles.emptyTitle}>Chưa có video cho chủ đề này</h2>
@@ -197,6 +256,7 @@ export function VideoLibraryScreen() {
                   variant="primary"
                   onClick={() => {
                     setSelectedTopic('all');
+                    setSelectedLevel(0);
                     navigate('/videos');
                   }}
                 >

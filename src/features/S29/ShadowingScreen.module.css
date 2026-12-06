@@ -118,13 +118,14 @@
 .youtubeIframe {
   width: 100%;
   aspect-ratio: 16 / 9;
+  max-height: 270px;
   border: 0;
   display: block;
 }
 
 .stageSvg {
   width: 100%;
-  max-height: 246px;
+  max-height: 220px;
   height: auto;
   display: block;
 }
@@ -155,10 +156,118 @@
   color: #991b1b;
 }
 
+.subtitleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.subtitleToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.subtitleLabel {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--color-text-muted);
+}
+
+.viSwitch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 4px 12px;
+  border: 2px solid rgba(47, 128, 237, 0.25);
+  border-radius: var(--radius-pill);
+  background-color: #f4f8ff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.viSwitch:hover {
+  background-color: #e8f2ff;
+}
+
+.viSwitch:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.viSwitchOn {
+  background-color: #e7f8ef;
+  border-color: #27ae60;
+}
+
+.viSwitchOn:hover {
+  background-color: #daf3e5;
+}
+
+.viSwitchLabel {
+  white-space: nowrap;
+}
+
+.viSwitchTrack {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: var(--radius-pill);
+  background-color: #cbd5e1;
+  transition: background-color 150ms ease;
+  flex-shrink: 0;
+}
+
+.viSwitchOn .viSwitchTrack {
+  background-color: #27ae60;
+}
+
+.viSwitchThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.24);
+  transition: transform 150ms ease;
+}
+
+.viSwitchOn .viSwitchThumb {
+  transform: translateX(20px);
+}
+
 .karaokeBox {
   max-width: 100%;
-  min-height: 76px;
-  padding: var(--space-12) var(--space-16);
+  min-height: 68px;
+  padding: 10px var(--space-16);
+}
+
+.viSubtitle {
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 14px;
+  background-color: #fff9ec;
+  border: 2px solid #ffd470;
+  font-family: var(--font-ui);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: center;
 }
 
 .transportRow {

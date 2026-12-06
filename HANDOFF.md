@@ -8,6 +8,8 @@ REPO WRITER: NONE
 
 ## Nhật ký (mới nhất ở trên)
 
+- 2026-12-06 17:06 | ANTIGRAVITY | CT07 | DONE | Tạo data/videos.json với 41 video chính thức phủ đủ t01–t24 (420 câu, kiểm tra oEmbed + playableInEmbed, 10 video caption:vi + 31 machine, có role/dubRole); cập nhật types/schemas/validator (vi, viSource, start<end, không chồng, youtubeId 11 ký tự|null, embeddable=true), thêm công tắc "Hiện nghĩa tiếng Việt" mặc định tắt ở S29 & lọc null youtubeId + trạng thái offline/trống ở S30; validate:data/lint/32 files 188 tests/build/40-40 e2e + 4 ảnh pass; reviews/CT07-report.md
+
 - 2026-12-06 14:48 | ANTIGRAVITY | FB02 | DONE | Màn đăng nhập Google/Khách trước S00 (sessionStorage theo phiên, cảnh báo rõ, offline khoá Google & giữ khách, bypass khi chưa cấu hình), nhắc khách ở S11, badge "Đã lưu lên mạng"/"Chưa đồng bộ" trên thanh trên, tự đồng bộ debounce 2s khi hoàn thành bài/quiz/IOE/nói/sticker/nhiệm vụ & retry khi online; lint/32 files 187 tests/build/39-39 e2e + 6 ảnh 1280 & 390 pass; reviews/FB02-report.md
 
 - 2026-12-06 14:35 | ANTIGRAVITY | FIXPARENT | DONE | Đổi nhãn "Phụ huynh" -> "Cài đặt" ở TopBarKid/MapScreen/ParentHeader/S09 (tab "Tuỳ chỉnh" & "Tiến độ", giữ route cũ); đưa S11 làm trang mặc định sau S09 với thẻ "Đồng bộ đám mây" lên trên cùng, bỏ nút "Mở cài đặt" thừa ở S10; lint/30 files 173 tests/build/36-36 e2e pass + ảnh S10/S11 1280 & 390; reviews/FIXPARENT-report.md

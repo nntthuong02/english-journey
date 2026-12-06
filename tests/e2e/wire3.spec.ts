@@ -262,7 +262,9 @@ test('WIRE3 GĐ4–GĐ5 E2E: S00 -> IOE (S23–S28, Q5 word order, Q9 picture, E
   await page.getByRole('button', { name: 'Xem Sân khấu' }).click();
   await expect(page).toHaveURL(/\/stage$/);
   await expect(page.getByText('Show & Tell: My pet').first()).toBeVisible();
-  await expect(page.getByText(/Lồng tiếng: Hello! How Are You Today\?/i).first()).toBeVisible();
+  await expect(
+    page.getByText(/Lồng tiếng: Hello! \(Greeting & Feelings Song\)/i).first(),
+  ).toBeVisible();
 
   // Empty state check for S32 & S30
   await page.goto('/show-and-tell?state=empty');

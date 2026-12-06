@@ -4,6 +4,8 @@ import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { lockParentGate, unlockParentGate } from '../../app/parentGate';
 import { routes } from '../../app/router';
+import { saveCustomVideo } from '../shared/speakingHelpers';
+import { SHADOWING_VI_SUBTITLE_STORAGE_KEY } from './ShadowingScreen';
 
 vi.mock('../../audio', async () => {
   const actual = await vi.importActual<typeof import('../../audio')>('../../audio');
@@ -69,15 +71,29 @@ describe('UI29 & WIRE3 S01 Menu, Parent Guard, and Screens S29–S33', () => {
     expect(modalQueries.getByRole('button', { name: /Thêm video/i })).toBeInTheDocument();
   });
 
-  it('S29 ShadowingScreen renders 4 steps, speak-along passes, embed-blocked, and offline states', async () => {
+  it('S29 ShadowingScreen renders 4 steps, speak-along passes, embed-blocked, offline states, and Vietnamese toggle (default off + persisted)', async () => {
     const router = createMemoryRouter(routes, {
-      initialEntries: ['/video/v_t01_hello_song?state=speak-along'],
+      initialEntries: ['/video/v_t01_hello_sss?state=speak-along'],
     });
     const { unmount } = render(<RouterProvider router={router} />);
 
     expect(
-      await screen.findByRole('heading', { name: 'Hello! How Are You Today?' }),
+      await screen.findByRole('heading', { name: 'Hello! (Greeting & Feelings Song)' }),
     ).toBeInTheDocument();
+
+    // Vietnamese subtitle toggle is OFF by default
+    const viSwitch = screen.getByRole('switch', { name: 'Hiện nghĩa tiếng Việt' });
+    expect(viSwitch).toHaveAttribute('aria-checked', 'false');
+    expect(screen.queryByTestId('shadowing-vi-subtitle')).not.toBeInTheDocument();
+
+    // Turning ON shows Vietnamese meaning below subtitle and persists in localStorage
+    fireEvent.click(viSwitch);
+    expect(viSwitch).toHaveAttribute('aria-checked', 'true');
+    expect(screen.getByTestId('shadowing-vi-subtitle')).toHaveTextContent(
+      'Xin chào, xin chào, xin chào!',
+    );
+    expect(window.localStorage.getItem(SHADOWING_VI_SUBTITLE_STORAGE_KEY)).toBe('1');
+
     expect(screen.getByRole('tab', { name: /3 Nói cùng/i })).toHaveAttribute(
       'aria-selected',
       'true',
@@ -89,8 +105,20 @@ describe('UI29 & WIRE3 S01 Menu, Parent Guard, and Screens S29–S33', () => {
     expect(screen.getByRole('button', { name: 'Phát phim lồng tiếng' })).toBeInTheDocument();
     unmount();
 
+    // Remount remembers persisted switch state
+    const rememberedRouter = createMemoryRouter(routes, {
+      initialEntries: ['/video/v_t01_hello_sss?state=watch'],
+    });
+    const { unmount: unmountRemembered } = render(<RouterProvider router={rememberedRouter} />);
+    const rememberedSwitch = await screen.findByRole('switch', { name: 'Hiện nghĩa tiếng Việt' });
+    expect(rememberedSwitch).toHaveAttribute('aria-checked', 'true');
+    expect(screen.getByTestId('shadowing-vi-subtitle')).toHaveTextContent(
+      'Xin chào, xin chào, xin chào!',
+    );
+    unmountRemembered();
+
     const blockedRouter = createMemoryRouter(routes, {
-      initialEntries: ['/video/v_t01_hello_song?state=embed-blocked'],
+      initialEntries: ['/video/v_t01_hello_sss?state=embed-blocked'],
     });
     const { unmount: unmountBlocked } = render(<RouterProvider router={blockedRouter} />);
     expect(
@@ -100,22 +128,54 @@ describe('UI29 & WIRE3 S01 Menu, Parent Guard, and Screens S29–S33', () => {
     unmountBlocked();
 
     const offlineRouter = createMemoryRouter(routes, {
-      initialEntries: ['/video/v_t01_hello_song?state=offline'],
+      initialEntries: ['/video/v_t01_hello_sss?state=offline'],
     });
     render(<RouterProvider router={offlineRouter} />);
     expect(await screen.findByRole('heading', { name: 'Cần mạng để xem video' })).toBeInTheDocument();
   });
 
-  it('S30 VideoLibraryScreen filters by topic and navigates to empty state', async () => {
+  it('S30 VideoLibraryScreen lists data/videos.json, filters by topic/level, hides null youtubeId, and handles empty/offline states', async () => {
+    saveCustomVideo({
+      id: 'v_custom_null_id',
+      youtubeId: null,
+      channel: 'Hidden Channel',
+      title: 'Hidden Null YouTube ID Video',
+      topic: 't01',
+      level: 1,
+      embeddable: false,
+      checkedAt: null,
+      segments: [{ id: 's1', start: 0, end: 2, text: 'Hello.', role: null }],
+      dubRole: null,
+      keywords: ['hello'],
+    });
+
     const router = createMemoryRouter(routes, { initialEntries: ['/videos'] });
-    render(<RouterProvider router={router} />);
+    const { unmount } = render(<RouterProvider router={router} />);
 
     expect(await screen.findByRole('heading', { name: 'Thư viện video' })).toBeInTheDocument();
-    expect(screen.getByText('Hello! How Are You Today?')).toBeInTheDocument();
+    expect(screen.getByText('Hello! (Greeting & Feelings Song)')).toBeInTheDocument();
+    expect(screen.queryByText('Hidden Null YouTube ID Video')).not.toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: 'Đồ dùng học tập' }));
-    expect(screen.getByText('What Is in My School Bag?')).toBeInTheDocument();
-    expect(screen.queryByText('Hello! How Are You Today?')).not.toBeInTheDocument();
+    expect(screen.getByText("What's in My Bag? (School Supplies)")).toBeInTheDocument();
+    expect(screen.queryByText('Hello! (Greeting & Feelings Song)')).not.toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Tất cả' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Cấp 3' }));
+    expect(screen.getByText('Robot Songs: Hello, hello, hello')).toBeInTheDocument();
+    expect(screen.queryByText('Hello! (Greeting & Feelings Song)')).not.toBeInTheDocument();
+    unmount();
+
+    const offlineRouter = createMemoryRouter(routes, { initialEntries: ['/videos?state=offline'] });
+    const { unmount: unmountOffline } = render(<RouterProvider router={offlineRouter} />);
+    expect(await screen.findByRole('heading', { name: 'Cần mạng để xem video' })).toBeInTheDocument();
+    unmountOffline();
+
+    const emptyRouter = createMemoryRouter(routes, { initialEntries: ['/videos?state=empty'] });
+    render(<RouterProvider router={emptyRouter} />);
+    expect(
+      await screen.findByRole('heading', { name: 'Chưa có video cho chủ đề này' }),
+    ).toBeInTheDocument();
   });
 
   it('redirects /parent/videos/new through S09 Parent Gate and S31 starts with empty URL input', async () => {

@@ -190,11 +190,15 @@ export interface IoeExamLevelConfig {
 
 export type IoeExamConfig = Record<string, IoeExamLevelConfig>;
 
+export type VideoViSource = 'caption' | 'machine';
+
 export interface VideoSegment {
   id: string;
   start: number;
   end: number;
   text: string;
+  vi?: string;
+  viSource?: VideoViSource;
   role: string | null;
 }
 

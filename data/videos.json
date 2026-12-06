@@ -1,0 +1,4641 @@
+[
+  {
+    "id": "v_t01_hello_sss",
+    "youtubeId": "tVlcKp3bWH8",
+    "channel": "Super Simple Songs",
+    "title": "Hello! (Greeting & Feelings Song)",
+    "topic": "t01",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 6.9,
+        "end": 9.9,
+        "text": "Hello, hello, hello!",
+        "vi": "Xin chào, xin chào, xin chào!",
+        "viSource": "caption",
+        "role": "Teacher"
+      },
+      {
+        "id": "s2",
+        "start": 10.0,
+        "end": 11.3,
+        "text": "How are you?",
+        "vi": "Bạn khỏe không?",
+        "viSource": "caption",
+        "role": "Teacher"
+      },
+      {
+        "id": "s3",
+        "start": 16.2,
+        "end": 18.1,
+        "text": "I'm good.",
+        "vi": "Mình ổn.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s4",
+        "start": 18.4,
+        "end": 20.3,
+        "text": "I'm great!",
+        "vi": "Mình rất khỏe!",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s5",
+        "start": 20.8,
+        "end": 22.9,
+        "text": "I'm wonderful!",
+        "vi": "Mình thấy tuyệt vời!",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s6",
+        "start": 32.3,
+        "end": 35.6,
+        "text": "Hello, hello, hello!",
+        "vi": "Xin chào, xin chào, xin chào!",
+        "viSource": "caption",
+        "role": "Teacher"
+      },
+      {
+        "id": "s7",
+        "start": 35.9,
+        "end": 37.0,
+        "text": "How are you?",
+        "vi": "Bạn khỏe không?",
+        "viSource": "caption",
+        "role": "Teacher"
+      },
+      {
+        "id": "s8",
+        "start": 41.8,
+        "end": 43.9,
+        "text": "I'm tired.",
+        "vi": "Mình thấy mệt.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s9",
+        "start": 43.9,
+        "end": 45.9,
+        "text": "I'm hungry.",
+        "vi": "Mình đói.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s10",
+        "start": 46.4,
+        "end": 48.5,
+        "text": "I'm not so good.",
+        "vi": "Mình không khỏe lắm.",
+        "viSource": "caption",
+        "role": "Child"
+      }
+    ],
+    "dubRole": "Child",
+    "keywords": [
+      "hello",
+      "how",
+      "good",
+      "great",
+      "tired",
+      "hungry"
+    ]
+  },
+  {
+    "id": "v_t01_greeting_dialogue",
+    "youtubeId": "xb3za6PAXQE",
+    "channel": "English Singsing",
+    "title": "Good morning. How are you?",
+    "topic": "t01",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 5.1,
+        "end": 7.1,
+        "text": "Good morning.",
+        "vi": "Chào buổi sáng.",
+        "viSource": "machine",
+        "role": "Teacher"
+      },
+      {
+        "id": "s2",
+        "start": 13.5,
+        "end": 15.4,
+        "text": "Good morning.",
+        "vi": "Chào buổi sáng.",
+        "viSource": "machine",
+        "role": "Kate"
+      },
+      {
+        "id": "s3",
+        "start": 16.2,
+        "end": 18.2,
+        "text": "Good morning, everyone.",
+        "vi": "Chào buổi sáng cả lớp.",
+        "viSource": "machine",
+        "role": "Teacher"
+      },
+      {
+        "id": "s4",
+        "start": 18.6,
+        "end": 20.4,
+        "text": "How are you?",
+        "vi": "Các em có khỏe không?",
+        "viSource": "machine",
+        "role": "Teacher"
+      },
+      {
+        "id": "s5",
+        "start": 20.6,
+        "end": 23.9,
+        "text": "Fine, thanks. How are you?",
+        "vi": "Em khỏe, cảm ơn cô. Còn cô ạ?",
+        "viSource": "machine",
+        "role": "Kate"
+      },
+      {
+        "id": "s6",
+        "start": 24.2,
+        "end": 25.6,
+        "text": "Great!",
+        "vi": "Cô rất khỏe!",
+        "viSource": "machine",
+        "role": "Teacher"
+      },
+      {
+        "id": "s7",
+        "start": 25.9,
+        "end": 27.9,
+        "text": "Come in, please.",
+        "vi": "Mời em vào lớp.",
+        "viSource": "machine",
+        "role": "Teacher"
+      },
+      {
+        "id": "s8",
+        "start": 29.9,
+        "end": 32.1,
+        "text": "Nice to meet you.",
+        "vi": "Rất vui được gặp bạn.",
+        "viSource": "machine",
+        "role": "Student"
+      },
+      {
+        "id": "s9",
+        "start": 32.3,
+        "end": 34.3,
+        "text": "My name is Kate.",
+        "vi": "Tên mình là Kate.",
+        "viSource": "machine",
+        "role": "Kate"
+      },
+      {
+        "id": "s10",
+        "start": 35.1,
+        "end": 37.1,
+        "text": "Nice to meet you, too.",
+        "vi": "Mình cũng rất vui được gặp bạn.",
+        "viSource": "machine",
+        "role": "Student"
+      },
+      {
+        "id": "s11",
+        "start": 39.5,
+        "end": 41.7,
+        "text": "Sit down, please.",
+        "vi": "Mời em ngồi xuống.",
+        "viSource": "machine",
+        "role": "Teacher"
+      },
+      {
+        "id": "s12",
+        "start": 41.9,
+        "end": 43.3,
+        "text": "Thank you.",
+        "vi": "Em cảm ơn ạ.",
+        "viSource": "machine",
+        "role": "Kate"
+      }
+    ],
+    "dubRole": "Kate",
+    "keywords": [
+      "good morning",
+      "how are you",
+      "fine",
+      "name",
+      "thank you"
+    ]
+  },
+  {
+    "id": "v_t01_bc_hello",
+    "youtubeId": "nIGrAQZv6mU",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "Robot Songs: Hello, hello, hello",
+    "topic": "t01",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 43.0,
+        "end": 47.7,
+        "text": "Hello, hello, hello, my name is Ali.",
+        "vi": "Xin chào, tên mình là Ali.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s2",
+        "start": 49.7,
+        "end": 53.9,
+        "text": "Hello, hello, hello, I'm nine years old.",
+        "vi": "Xin chào, mình chín tuổi.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s3",
+        "start": 56.0,
+        "end": 61.2,
+        "text": "Hello, hello, hello, I'm pleased to meet you.",
+        "vi": "Xin chào, rất vui được gặp bạn.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s4",
+        "start": 63.0,
+        "end": 64.7,
+        "text": "This is my sister.",
+        "vi": "Đây là em gái mình.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s5",
+        "start": 64.9,
+        "end": 66.8,
+        "text": "This is my brother.",
+        "vi": "Đây là anh trai mình.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s6",
+        "start": 68.9,
+        "end": 73.9,
+        "text": "Hello, hello, hello, my name is Nanu.",
+        "vi": "Xin chào, tên mình là Nanu.",
+        "viSource": "machine",
+        "role": "Nanu"
+      },
+      {
+        "id": "s7",
+        "start": 75.4,
+        "end": 79.5,
+        "text": "Hello, hello, hello, I'm six years old.",
+        "vi": "Xin chào, mình sáu tuổi.",
+        "viSource": "machine",
+        "role": "Nanu"
+      },
+      {
+        "id": "s8",
+        "start": 81.8,
+        "end": 85.9,
+        "text": "Hello, hello, hello, how old are you?",
+        "vi": "Xin chào, bạn bao nhiêu tuổi?",
+        "viSource": "machine",
+        "role": "Nanu"
+      },
+      {
+        "id": "s9",
+        "start": 88.1,
+        "end": 92.3,
+        "text": "Hello, hello, hello, what's your name?",
+        "vi": "Xin chào, tên bạn là gì?",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s10",
+        "start": 94.9,
+        "end": 99.1,
+        "text": "My name is B23A.",
+        "vi": "Tên tôi là B23A.",
+        "viSource": "machine",
+        "role": "Robot"
+      },
+      {
+        "id": "s11",
+        "start": 107.4,
+        "end": 111.8,
+        "text": "Hello, hello, hello, it's good to meet you.",
+        "vi": "Xin chào, rất vui được gặp bạn.",
+        "viSource": "machine",
+        "role": "Robot"
+      },
+      {
+        "id": "s12",
+        "start": 112.1,
+        "end": 114.3,
+        "text": "Good to meet you too.",
+        "vi": "Mình cũng rất vui được gặp bạn.",
+        "viSource": "machine",
+        "role": "Ali"
+      }
+    ],
+    "dubRole": "Ali",
+    "keywords": [
+      "hello",
+      "name",
+      "years old",
+      "meet",
+      "sister",
+      "brother"
+    ]
+  },
+  {
+    "id": "v_t02_count_to_20",
+    "youtubeId": "S84fcGdEULk",
+    "channel": "Super Simple Songs",
+    "title": "Counting Up To 20",
+    "topic": "t02",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 14.1,
+        "end": 17.3,
+        "text": "One, two, three, four.",
+        "vi": "Một, hai, ba, bốn.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 17.3,
+        "end": 21.6,
+        "text": "Five, six, seven, eight.",
+        "vi": "Năm, sáu, bảy, tám.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 21.6,
+        "end": 25.4,
+        "text": "Nine, ten, eleven, twelve.",
+        "vi": "Chín, mười, mười một, mười hai.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 25.4,
+        "end": 29.5,
+        "text": "Thirteen, fourteen, fifteen, sixteen.",
+        "vi": "Mười ba, mười bốn, mười lăm, mười sáu.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 29.5,
+        "end": 34.5,
+        "text": "Seventeen, eighteen, nineteen, twenty.",
+        "vi": "Mười bảy, mười tám, mười chín, hai mươi.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 38.7,
+        "end": 43.6,
+        "text": "Let's try it a little faster.",
+        "vi": "Hãy thử đếm nhanh hơn một chút nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 67.6,
+        "end": 70.4,
+        "text": "Counting up to 20.",
+        "vi": "Đếm từ một đến hai mươi.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 70.4,
+        "end": 74.4,
+        "text": "It's not so hard to do.",
+        "vi": "Đếm số chẳng hề khó đâu.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 74.4,
+        "end": 79.4,
+        "text": "Counting up to 20, I like to count with you.",
+        "vi": "Đếm đến hai mươi, mình thích đếm cùng bạn.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "one",
+      "five",
+      "ten",
+      "fifteen",
+      "twenty",
+      "count"
+    ]
+  },
+  {
+    "id": "v_t02_numberblocks_ten",
+    "youtubeId": "DGXuQqJlf_I",
+    "channel": "Numberblocks",
+    "title": "Count to Ten with The Numberblobs!",
+    "topic": "t02",
+    "level": 2,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 29.3,
+        "end": 31.7,
+        "text": "Two Numberblobs and me.",
+        "vi": "Hai bạn Numberblob và mình.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s2",
+        "start": 31.7,
+        "end": 34.3,
+        "text": "Counting everything we see.",
+        "vi": "Đếm mọi thứ chúng ta nhìn thấy.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s3",
+        "start": 130.9,
+        "end": 136.9,
+        "text": "Eight plus one equals nine.",
+        "vi": "Tám cộng một bằng chín.",
+        "viSource": "machine",
+        "role": "Nine"
+      },
+      {
+        "id": "s4",
+        "start": 136.9,
+        "end": 141.0,
+        "text": "I am nine and I feel fine.",
+        "vi": "Mình là số chín và mình thấy rất vui.",
+        "viSource": "machine",
+        "role": "Nine"
+      },
+      {
+        "id": "s5",
+        "start": 145.5,
+        "end": 147.8,
+        "text": "Hello, I am nine.",
+        "vi": "Xin chào, mình là số chín.",
+        "viSource": "machine",
+        "role": "Nine"
+      },
+      {
+        "id": "s6",
+        "start": 153.0,
+        "end": 157.0,
+        "text": "Nine blocks, thank you.",
+        "vi": "Chín khối nhé, cảm ơn bạn.",
+        "viSource": "machine",
+        "role": "Nine"
+      },
+      {
+        "id": "s7",
+        "start": 157.0,
+        "end": 160.8,
+        "text": "Do you need some help, Nine?",
+        "vi": "Bạn có cần giúp đỡ không, Chín?",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s8",
+        "start": 164.3,
+        "end": 167.3,
+        "text": "Nine minus one equals eight.",
+        "vi": "Chín trừ một bằng tám.",
+        "viSource": "machine",
+        "role": "Nine"
+      },
+      {
+        "id": "s9",
+        "start": 189.5,
+        "end": 192.5,
+        "text": "I am ten.",
+        "vi": "Mình là số mười.",
+        "viSource": "machine",
+        "role": "Ten"
+      },
+      {
+        "id": "s10",
+        "start": 214.2,
+        "end": 218.3,
+        "text": "I am ten ones.",
+        "vi": "Mình gồm mười khối một.",
+        "viSource": "machine",
+        "role": "Ten"
+      }
+    ],
+    "dubRole": "Nine",
+    "keywords": [
+      "one",
+      "two",
+      "three",
+      "nine",
+      "ten",
+      "blocks"
+    ]
+  },
+  {
+    "id": "v_t03_something_blue",
+    "youtubeId": "jYAWf8Y91hA",
+    "channel": "Super Simple Songs",
+    "title": "I See Something Blue",
+    "topic": "t03",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 13.2,
+        "end": 15.3,
+        "text": "I see something blue.",
+        "vi": "Em thấy gì đó màu xanh.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 24.7,
+        "end": 26.4,
+        "text": "Find something blue!",
+        "vi": "Hãy tìm vật màu xanh!",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 48.8,
+        "end": 50.8,
+        "text": "I see something yellow.",
+        "vi": "Em thấy gì đó màu vàng.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 60.2,
+        "end": 61.8,
+        "text": "Find something yellow!",
+        "vi": "Hãy tìm vật màu vàng!",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 84.4,
+        "end": 86.4,
+        "text": "I see something red.",
+        "vi": "Em thấy gì đó màu đỏ.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 95.9,
+        "end": 97.6,
+        "text": "Find something red!",
+        "vi": "Hãy tìm vật màu đỏ!",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 119.8,
+        "end": 121.9,
+        "text": "I see something purple.",
+        "vi": "Em thấy gì đó màu tím.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 131.5,
+        "end": 133.0,
+        "text": "Find something purple!",
+        "vi": "Hãy tìm vật màu tím!",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 162.1,
+        "end": 166.6,
+        "text": "I see colors everywhere.",
+        "vi": "Em thấy màu sắc ở khắp mọi nơi.",
+        "viSource": "caption",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "blue",
+      "yellow",
+      "red",
+      "purple",
+      "colors",
+      "see"
+    ]
+  },
+  {
+    "id": "v_t03_color_dialogue",
+    "youtubeId": "3Sq8ibmgmS8",
+    "channel": "English Singsing",
+    "title": "What color is it?",
+    "topic": "t03",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 5.6,
+        "end": 7.4,
+        "text": "What color is it?",
+        "vi": "Nó có màu gì vậy?",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s2",
+        "start": 14.3,
+        "end": 16.0,
+        "text": "Oh, no!",
+        "vi": "Ôi, không!",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s3",
+        "start": 16.3,
+        "end": 17.6,
+        "text": "What color is it?",
+        "vi": "Nó màu gì thế?",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s4",
+        "start": 21.0,
+        "end": 22.6,
+        "text": "It's red.",
+        "vi": "Nó màu đỏ.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s5",
+        "start": 24.0,
+        "end": 28.2,
+        "text": "Red, stop! Green, go!",
+        "vi": "Đèn đỏ, dừng lại! Đèn xanh, đi thôi!",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s6",
+        "start": 34.5,
+        "end": 37.2,
+        "text": "Oh, it's green.",
+        "vi": "Ồ, đèn xanh rồi.",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s7",
+        "start": 39.0,
+        "end": 41.3,
+        "text": "OK. Let's go.",
+        "vi": "Được rồi. Đi thôi nào.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s8",
+        "start": 42.5,
+        "end": 44.7,
+        "text": "I like green.",
+        "vi": "Mình thích màu xanh lá.",
+        "viSource": "machine",
+        "role": "Kid"
+      }
+    ],
+    "dubRole": "Kid",
+    "keywords": [
+      "color",
+      "red",
+      "green",
+      "stop",
+      "go",
+      "like"
+    ]
+  },
+  {
+    "id": "v_t04_shape_song",
+    "youtubeId": "TJhfl5vdxp4",
+    "channel": "Super Simple Songs",
+    "title": "The Shape Song #1",
+    "topic": "t04",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 24.7,
+        "end": 28.4,
+        "text": "A circle. Can you make a circle?",
+        "vi": "Hình tròn. Bé có vẽ được hình tròn không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 34.3,
+        "end": 37.7,
+        "text": "A circle. Can you find a circle?",
+        "vi": "Hình tròn. Bé có tìm thấy hình tròn không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 62.5,
+        "end": 66.6,
+        "text": "I know, let's make a diamond.",
+        "vi": "Mình biết rồi, hãy tạo hình thoi nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 76.7,
+        "end": 80.3,
+        "text": "A diamond. Can you make a diamond?",
+        "vi": "Hình thoi. Bé có làm được hình thoi không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 86.3,
+        "end": 89.8,
+        "text": "A diamond. Can you find a diamond?",
+        "vi": "Hình thoi. Bé có tìm thấy hình thoi không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 121.1,
+        "end": 123.4,
+        "text": "How about a square?",
+        "vi": "Còn hình vuông thì sao?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 128.4,
+        "end": 132.0,
+        "text": "A square. Can you make a square?",
+        "vi": "Hình vuông. Bé có làm được hình vuông không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 138.1,
+        "end": 141.4,
+        "text": "A square. Can you find a square?",
+        "vi": "Hình vuông. Bé có tìm thấy hình vuông không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 172.7,
+        "end": 174.9,
+        "text": "Let's try a heart.",
+        "vi": "Hãy thử làm hình trái tim nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 179.8,
+        "end": 183.5,
+        "text": "A heart. Can you make a heart?",
+        "vi": "Hình trái tim. Bé có làm được không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 223.9,
+        "end": 227.2,
+        "text": "A circle, a diamond, a square, and a heart.",
+        "vi": "Hình tròn, hình thoi, hình vuông và hình trái tim.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "circle",
+      "diamond",
+      "square",
+      "heart",
+      "find",
+      "make"
+    ]
+  },
+  {
+    "id": "v_t04_numberblocks_shapes",
+    "youtubeId": "JMbRCt8MAgQ",
+    "channel": "Numberblocks",
+    "title": "What Makes A Shape, A Shape?",
+    "topic": "t04",
+    "level": 2,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 15.1,
+        "end": 18.4,
+        "text": "What makes a shape a shape?",
+        "vi": "Điều gì tạo nên một hình dạng?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 37.0,
+        "end": 40.2,
+        "text": "A circle is made with one curved edge.",
+        "vi": "Hình tròn có một đường cong khép kín.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 44.8,
+        "end": 48.4,
+        "text": "This shape has three sides. One, two, three.",
+        "vi": "Hình này có ba cạnh. Một, hai, ba.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 48.4,
+        "end": 51.6,
+        "text": "It's a triangle.",
+        "vi": "Đó là hình tam giác.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 75.4,
+        "end": 80.9,
+        "text": "A square has four sides of equal length.",
+        "vi": "Hình vuông có bốn cạnh bằng nhau.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 89.9,
+        "end": 96.8,
+        "text": "A rectangle has two long sides and two short.",
+        "vi": "Hình chữ nhật có hai cạnh dài và hai cạnh ngắn.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 124.3,
+        "end": 129.6,
+        "text": "A pointy triangle, it's a pizza slice.",
+        "vi": "Hình tam giác nhọn giống miếng bánh pizza.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 140.0,
+        "end": 143.3,
+        "text": "It's a rectangle.",
+        "vi": "Đó là hình chữ nhật.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "shape",
+      "circle",
+      "triangle",
+      "square",
+      "rectangle",
+      "sides"
+    ]
+  },
+  {
+    "id": "v_t05_school_bag",
+    "youtubeId": "AS5nhKzaOqo",
+    "channel": "English Singsing",
+    "title": "What's in My Bag? (School Supplies)",
+    "topic": "t05",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 11.3,
+        "end": 13.4,
+        "text": "What's in your backpack?",
+        "vi": "Trong ba lô của bạn có gì?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 14.3,
+        "end": 17.4,
+        "text": "It's my book. I can read.",
+        "vi": "Đây là quyển sách của mình. Mình có thể đọc.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 23.8,
+        "end": 27.6,
+        "text": "It's my notebook. I can write on it.",
+        "vi": "Đây là quyển vở của mình. Mình có thể viết vào đó.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 36.1,
+        "end": 40.6,
+        "text": "These are my scissors. I can cut the paper.",
+        "vi": "Đây là cái kéo của mình. Mình có thể cắt giấy.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 48.8,
+        "end": 52.7,
+        "text": "It's my glue. I can stick them with it.",
+        "vi": "Đây là hồ dán của mình. Mình dùng để dán giấy.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 71.5,
+        "end": 74.0,
+        "text": "Is this your pencil case?",
+        "vi": "Đây có phải hộp bút của bạn không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 75.1,
+        "end": 77.1,
+        "text": "Yes, it is.",
+        "vi": "Đúng rồi.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 82.6,
+        "end": 84.9,
+        "text": "What's in your pencil case?",
+        "vi": "Trong hộp bút của bạn có gì?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 86.0,
+        "end": 90.7,
+        "text": "These are my pencils and pens. I like to write.",
+        "vi": "Đây là bút chì và bút mực. Mình thích viết.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 100.5,
+        "end": 106.4,
+        "text": "It's my eraser. I can erase and write again.",
+        "vi": "Đây là cục tẩy. Mình có thể tẩy và viết lại.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 125.8,
+        "end": 130.3,
+        "text": "It is my ruler. I like to measure.",
+        "vi": "Đây là cây thước kẻ. Mình thích đo độ dài.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s12",
+        "start": 137.7,
+        "end": 143.7,
+        "text": "These are my color pencils. I can draw a rainbow.",
+        "vi": "Đây là bút chì màu. Mình có thể vẽ cầu vồng.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "book",
+      "notebook",
+      "pencil",
+      "pen",
+      "eraser",
+      "ruler"
+    ]
+  },
+  {
+    "id": "v_t05_bc_organise_bag",
+    "youtubeId": "jFzxr9MrRXA",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "How to organise your school bag",
+    "topic": "t05",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 4.8,
+        "end": 7.4,
+        "text": "Can I borrow a pencil, please?",
+        "vi": "Cho mình mượn một cây bút chì được không?",
+        "viSource": "machine",
+        "role": "Melisa"
+      },
+      {
+        "id": "s2",
+        "start": 7.4,
+        "end": 9.6,
+        "text": "Yes, of course.",
+        "vi": "Được chứ, tất nhiên rồi.",
+        "viSource": "machine",
+        "role": "Luca"
+      },
+      {
+        "id": "s3",
+        "start": 15.8,
+        "end": 18.0,
+        "text": "Where is it?",
+        "vi": "Nó ở đâu rồi nhỉ?",
+        "viSource": "machine",
+        "role": "Luca"
+      },
+      {
+        "id": "s4",
+        "start": 21.6,
+        "end": 24.3,
+        "text": "I think my school bag's a little bit messy!",
+        "vi": "Mình nghĩ cặp sách của mình hơi bừa bộn rồi!",
+        "viSource": "machine",
+        "role": "Luca"
+      },
+      {
+        "id": "s5",
+        "start": 43.4,
+        "end": 47.8,
+        "text": "Step one: take everything out of the bag.",
+        "vi": "Bước một: lấy hết mọi thứ ra khỏi cặp.",
+        "viSource": "machine",
+        "role": "Melisa"
+      },
+      {
+        "id": "s6",
+        "start": 65.5,
+        "end": 69.5,
+        "text": "Step two: throw away the rubbish.",
+        "vi": "Bước hai: bỏ rác đi nhé.",
+        "viSource": "machine",
+        "role": "Melisa"
+      },
+      {
+        "id": "s7",
+        "start": 80.0,
+        "end": 84.8,
+        "text": "Step three: put all your school books in a pile.",
+        "vi": "Bước ba: xếp tất cả sách vở thành một chồng.",
+        "viSource": "machine",
+        "role": "Melisa"
+      },
+      {
+        "id": "s8",
+        "start": 90.8,
+        "end": 95.9,
+        "text": "Now step four: organise your pencil case.",
+        "vi": "Bây giờ bước bốn: sắp xếp lại hộp bút.",
+        "viSource": "machine",
+        "role": "Melisa"
+      },
+      {
+        "id": "s9",
+        "start": 124.8,
+        "end": 129.0,
+        "text": "Cool! Now you can put everything inside the school bag.",
+        "vi": "Tuyệt! Giờ bạn có thể cất mọi thứ vào cặp rồi.",
+        "viSource": "machine",
+        "role": "Melisa"
+      },
+      {
+        "id": "s10",
+        "start": 129.0,
+        "end": 130.2,
+        "text": "Great!",
+        "vi": "Tuyệt quá!",
+        "viSource": "machine",
+        "role": "Luca"
+      },
+      {
+        "id": "s11",
+        "start": 155.1,
+        "end": 158.0,
+        "text": "Here's your bottle; put it at the side.",
+        "vi": "Bình nước của bạn đây; đặt ở ngăn bên cạnh nhé.",
+        "viSource": "machine",
+        "role": "Melisa"
+      },
+      {
+        "id": "s12",
+        "start": 158.0,
+        "end": 160.4,
+        "text": "Oh! Thank you!",
+        "vi": "Ồ! Cảm ơn bạn!",
+        "viSource": "machine",
+        "role": "Luca"
+      }
+    ],
+    "dubRole": "Luca",
+    "keywords": [
+      "pencil",
+      "school bag",
+      "books",
+      "notebook",
+      "pencil case"
+    ]
+  },
+  {
+    "id": "v_t06_shake_hands",
+    "youtubeId": "pHmsE1mnhgg",
+    "channel": "Maple Leaf Learning",
+    "title": "Let's Shake Hands (Classroom Actions)",
+    "topic": "t06",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 13.4,
+        "end": 15.5,
+        "text": "Hello, hello, let's shake hands.",
+        "vi": "Xin chào, hãy cùng bắt tay nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 21.4,
+        "end": 23.8,
+        "text": "It's English time again.",
+        "vi": "Lại đến giờ học tiếng Anh rồi.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 26.0,
+        "end": 28.6,
+        "text": "Everyone jump three times.",
+        "vi": "Mọi người nhảy ba cái nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 28.6,
+        "end": 30.8,
+        "text": "One, two, three.",
+        "vi": "Một, hai, ba.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 30.8,
+        "end": 34.0,
+        "text": "Everyone clap three times.",
+        "vi": "Mọi người vỗ tay ba cái nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 36.5,
+        "end": 39.6,
+        "text": "Everyone stomp three times.",
+        "vi": "Mọi người dậm chân ba cái nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 60.3,
+        "end": 62.8,
+        "text": "Everyone spin three times.",
+        "vi": "Mọi người xoay một vòng ba lần nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 65.7,
+        "end": 68.3,
+        "text": "Everyone blink three times.",
+        "vi": "Mọi người chớp mắt ba cái nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 71.2,
+        "end": 73.9,
+        "text": "Everyone nod three times.",
+        "vi": "Mọi người gật đầu ba cái nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 93.7,
+        "end": 96.3,
+        "text": "Now let's sit down.",
+        "vi": "Bây giờ hãy cùng ngồi xuống nhé.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "hello",
+      "jump",
+      "clap",
+      "spin",
+      "sit down"
+    ]
+  },
+  {
+    "id": "v_t06_bc_robot_says",
+    "youtubeId": "VwJ59Dv7_Bs",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "Robot Songs: Robot says",
+    "topic": "t06",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 13.8,
+        "end": 15.7,
+        "text": "Robot says: Put your hands in the air.",
+        "vi": "Robot nói: Giơ hai tay lên cao.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 15.8,
+        "end": 17.7,
+        "text": "Robot says: Stand up.",
+        "vi": "Robot nói: Đứng dậy.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 21.2,
+        "end": 22.4,
+        "text": "Sit down!",
+        "vi": "Ngồi xuống!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 26.3,
+        "end": 28.1,
+        "text": "Robot says: Point to the door.",
+        "vi": "Robot nói: Chỉ về phía cửa ra vào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 30.7,
+        "end": 32.4,
+        "text": "Robot says: Touch the floor.",
+        "vi": "Robot nói: Chạm tay xuống sàn.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 32.9,
+        "end": 34.9,
+        "text": "Robot says: Point to your head.",
+        "vi": "Robot nói: Chỉ lên đầu của bạn.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 34.9,
+        "end": 36.7,
+        "text": "Robot says: Touch your clothes.",
+        "vi": "Robot nói: Chạm vào quần áo của bạn.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 39.8,
+        "end": 41.7,
+        "text": "Touch your nose!",
+        "vi": "Chạm vào mũi của bạn!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 43.7,
+        "end": 46.4,
+        "text": "Robot says: Now dance!",
+        "vi": "Robot nói: Bây giờ hãy nhảy múa nào!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 104.7,
+        "end": 106.9,
+        "text": "Robot says: Jump up.",
+        "vi": "Robot nói: Nhảy lên nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 106.9,
+        "end": 109.1,
+        "text": "Robot says: Turn around.",
+        "vi": "Robot nói: Xoay một vòng nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s12",
+        "start": 111.4,
+        "end": 113.5,
+        "text": "Robot says: Sit down.",
+        "vi": "Robot nói: Ngồi xuống nào.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "stand up",
+      "sit down",
+      "point",
+      "touch",
+      "jump"
+    ]
+  },
+  {
+    "id": "v_t07_head_shoulders",
+    "youtubeId": "WX8HmogNyCY",
+    "channel": "Super Simple Songs",
+    "title": "Head Shoulders Knees & Toes",
+    "topic": "t07",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 9.8,
+        "end": 13.3,
+        "text": "Head, shoulders, knees and toes, knees and toes.",
+        "vi": "Đầu, vai, đầu gối và ngón chân, đầu gối và ngón chân.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 18.8,
+        "end": 23.1,
+        "text": "Eyes, and ears, and mouth, and nose.",
+        "vi": "Mắt, và tai, và miệng, và mũi.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 28.9,
+        "end": 31.2,
+        "text": "Let's try a little faster.",
+        "vi": "Hãy thử làm nhanh hơn tí nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 32.2,
+        "end": 36.8,
+        "text": "Head, shoulders, knees and toes, knees and toes.",
+        "vi": "Đầu, vai, đầu gối và ngón chân, đầu gối và ngón chân.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 41.9,
+        "end": 46.0,
+        "text": "Eyes, and ears, and mouth, and nose.",
+        "vi": "Mắt, và tai, và miệng, và mũi.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 50.4,
+        "end": 52.4,
+        "text": "Faster!",
+        "vi": "Nhanh lên nữa!",
+        "viSource": "caption",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "head",
+      "shoulders",
+      "knees",
+      "toes",
+      "eyes",
+      "ears",
+      "mouth",
+      "nose"
+    ]
+  },
+  {
+    "id": "v_t07_eyes_nose",
+    "youtubeId": "B2pmcJPQW3Q",
+    "channel": "Maple Leaf Learning",
+    "title": "Eyes Nose Mouth Ears Song",
+    "topic": "t07",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 0.1,
+        "end": 4.9,
+        "text": "Let's sing the eyes, nose, mouth and ears song.",
+        "vi": "Hãy hát bài mắt, mũi, miệng và tai nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 8.5,
+        "end": 11.3,
+        "text": "Eyes, nose, mouth, ears.",
+        "vi": "Mắt, mũi, miệng, tai.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 16.9,
+        "end": 19.3,
+        "text": "Eyes, nose, mouth and ears.",
+        "vi": "Mắt, mũi, miệng và tai.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 20.1,
+        "end": 22.5,
+        "text": "Eyes, nose, mouth, ears.",
+        "vi": "Mắt, mũi, miệng, tai.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 27.8,
+        "end": 29.9,
+        "text": "Eyes, nose, mouth and ears.",
+        "vi": "Mắt, mũi, miệng và tai.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 48.6,
+        "end": 51.0,
+        "text": "Whew, I'm tired!",
+        "vi": "Phù, mình mệt rồi!",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "eyes",
+      "nose",
+      "mouth",
+      "ears",
+      "tired"
+    ]
+  },
+  {
+    "id": "v_t08_my_family",
+    "youtubeId": "yDua9ms9_eg",
+    "channel": "Super Simple Songs",
+    "title": "The People In My Family",
+    "topic": "t08",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 15.4,
+        "end": 17.5,
+        "text": "This is my father.",
+        "vi": "Đây là bố của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 17.5,
+        "end": 20.0,
+        "text": "He likes to read.",
+        "vi": "Bố thích đọc sách.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 20.0,
+        "end": 22.3,
+        "text": "This is my mother.",
+        "vi": "Đây là mẹ của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 22.3,
+        "end": 24.9,
+        "text": "She likes to sing.",
+        "vi": "Mẹ thích hát.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 24.9,
+        "end": 26.9,
+        "text": "This is my sister.",
+        "vi": "Đây là chị gái của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 26.9,
+        "end": 29.6,
+        "text": "She likes to paint.",
+        "vi": "Chị thích vẽ tranh.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 29.6,
+        "end": 32.0,
+        "text": "This is my brother.",
+        "vi": "Đây là anh trai của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 32.0,
+        "end": 34.5,
+        "text": "He likes to swing.",
+        "vi": "Anh thích chơi xích đu.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 34.5,
+        "end": 39.4,
+        "text": "Say hello to the people in my family.",
+        "vi": "Hãy chào mọi người trong gia đình mình nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 67.9,
+        "end": 70.2,
+        "text": "This is my grandmother.",
+        "vi": "Đây là bà của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 70.2,
+        "end": 72.8,
+        "text": "She likes to laugh.",
+        "vi": "Bà thích cười vui.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s12",
+        "start": 72.8,
+        "end": 75.2,
+        "text": "This is my grandfather.",
+        "vi": "Đây là ông của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s13",
+        "start": 75.2,
+        "end": 77.8,
+        "text": "He likes to talk.",
+        "vi": "Ông thích trò chuyện.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s14",
+        "start": 96.9,
+        "end": 99.5,
+        "text": "These are my cousins.",
+        "vi": "Đây là các anh chị em họ của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s15",
+        "start": 106.7,
+        "end": 109.7,
+        "text": "And they like to play.",
+        "vi": "Và các bạn ấy rất thích chơi đùa.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "father",
+      "mother",
+      "sister",
+      "brother",
+      "grandmother",
+      "grandfather"
+    ]
+  },
+  {
+    "id": "v_t08_bc_family",
+    "youtubeId": "tR3YC6XadKY",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "Robot Songs: What is a family?",
+    "topic": "t08",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 18.7,
+        "end": 22.6,
+        "text": "What is a family?",
+        "vi": "Gia đình là gì nhỉ?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 22.6,
+        "end": 27.6,
+        "text": "It means different things to different people.",
+        "vi": "Với mỗi người, gia đình mang một ý nghĩa riêng.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 35.9,
+        "end": 38.2,
+        "text": "You can have one mum.",
+        "vi": "Bạn có thể có một mẹ.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 38.2,
+        "end": 39.8,
+        "text": "You can have one dad.",
+        "vi": "Bạn có thể có một bố.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 44.6,
+        "end": 48.4,
+        "text": "I've got Nanu, my little sister.",
+        "vi": "Mình có Nanu, em gái nhỏ của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 48.9,
+        "end": 53.1,
+        "text": "I've got Ali, my big brother.",
+        "vi": "Mình có Ali, anh trai lớn của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 53.1,
+        "end": 58.0,
+        "text": "Then there's our cousins, aunties and uncles.",
+        "vi": "Còn có anh chị em họ, các cô dì và chú bác nữa.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 83.7,
+        "end": 85.6,
+        "text": "Be raised by your grandma.",
+        "vi": "Được bà nuôi dưỡng yêu thương.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 85.6,
+        "end": 88.1,
+        "text": "Or by your grandad.",
+        "vi": "Hoặc được ông chăm sóc.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 114.0,
+        "end": 118.4,
+        "text": "Then there's our mother and we both love her.",
+        "vi": "Và có mẹ mà cả hai anh em đều yêu thương.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 118.4,
+        "end": 123.3,
+        "text": "We take care of one another.",
+        "vi": "Chúng mình luôn quan tâm chăm sóc lẫn nhau.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "family",
+      "mum",
+      "dad",
+      "sister",
+      "brother",
+      "grandma"
+    ]
+  },
+  {
+    "id": "v_t09_my_toys",
+    "youtubeId": "RjRbX4UTOG8",
+    "channel": "English Singsing",
+    "title": "My Favorite Toys",
+    "topic": "t09",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 13.7,
+        "end": 16.8,
+        "text": "What should I play with today?",
+        "vi": "Hôm nay mình nên chơi đồ chơi gì nhỉ?",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s2",
+        "start": 24.8,
+        "end": 26.2,
+        "text": "Ball.",
+        "vi": "Quả bóng.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s3",
+        "start": 33.9,
+        "end": 35.3,
+        "text": "Blocks.",
+        "vi": "Các khối xếp hình.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s4",
+        "start": 59.4,
+        "end": 61.1,
+        "text": "Doll.",
+        "vi": "Búp bê.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s5",
+        "start": 89.6,
+        "end": 91.1,
+        "text": "Puzzles.",
+        "vi": "Tranh ghép hình.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s6",
+        "start": 98.4,
+        "end": 99.9,
+        "text": "Robot.",
+        "vi": "Người máy.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s7",
+        "start": 133.2,
+        "end": 134.7,
+        "text": "Teddy bear.",
+        "vi": "Gấu bông.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s8",
+        "start": 142.6,
+        "end": 143.9,
+        "text": "Yo-yo.",
+        "vi": "Con quay yo-yo.",
+        "viSource": "machine",
+        "role": "Kid"
+      },
+      {
+        "id": "s9",
+        "start": 152.9,
+        "end": 155.4,
+        "text": "Honey, it's time for dinner!",
+        "vi": "Con yêu ơi, đến giờ ăn tối rồi!",
+        "viSource": "machine",
+        "role": "Mom"
+      },
+      {
+        "id": "s10",
+        "start": 155.4,
+        "end": 158.2,
+        "text": "Yes, Mom. I'm coming!",
+        "vi": "Vâng ạ, mẹ ơi. Con ra ngay đây!",
+        "viSource": "machine",
+        "role": "Kid"
+      }
+    ],
+    "dubRole": "Kid",
+    "keywords": [
+      "toy",
+      "ball",
+      "blocks",
+      "doll",
+      "robot",
+      "teddy bear",
+      "yo-yo"
+    ]
+  },
+  {
+    "id": "v_t10_have_a_pet",
+    "youtubeId": "pWepfJ-8XU0",
+    "channel": "Super Simple Songs",
+    "title": "I Have A Pet",
+    "topic": "t10",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 5.5,
+        "end": 7.3,
+        "text": "Do you have a pet?",
+        "vi": "Bạn có thú cưng không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s2",
+        "start": 7.4,
+        "end": 9.7,
+        "text": "Yes, I have a dog.",
+        "vi": "Có, mình có một chú chó.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s3",
+        "start": 11.9,
+        "end": 13.4,
+        "text": "I have a pet.",
+        "vi": "Mình có một thú cưng.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s4",
+        "start": 14.2,
+        "end": 16.0,
+        "text": "He is a dog.",
+        "vi": "Nó là một chú chó.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s5",
+        "start": 23.4,
+        "end": 25.2,
+        "text": "I have a cat.",
+        "vi": "Mình có một con mèo.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s6",
+        "start": 28.7,
+        "end": 30.6,
+        "text": "She is a cat.",
+        "vi": "Nó là một cô mèo.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s7",
+        "start": 38.2,
+        "end": 40.1,
+        "text": "I have a mouse.",
+        "vi": "Mình có một con chuột.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s8",
+        "start": 69.9,
+        "end": 71.8,
+        "text": "He is a bird.",
+        "vi": "Nó là một chú chim.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s9",
+        "start": 79.7,
+        "end": 81.2,
+        "text": "I have a fish.",
+        "vi": "Mình có một con cá.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s10",
+        "start": 93.8,
+        "end": 95.2,
+        "text": "I have a lion.",
+        "vi": "Mình có một con sư tử.",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s11",
+        "start": 95.2,
+        "end": 96.4,
+        "text": "A lion?!",
+        "vi": "Một con sư tử á?!",
+        "viSource": "caption",
+        "role": "Friend"
+      }
+    ],
+    "dubRole": "Child",
+    "keywords": [
+      "pet",
+      "dog",
+      "cat",
+      "mouse",
+      "bird",
+      "fish"
+    ]
+  },
+  {
+    "id": "v_t10_peppa_vets",
+    "youtubeId": "fHNQPrsMfQA",
+    "channel": "Peppa Pig",
+    "title": "Peppa Pig Learns About Animals at The Vets",
+    "topic": "t10",
+    "level": 2,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 1.6,
+        "end": 5.8,
+        "text": "We are going to the vets with all our pets.",
+        "vi": "Chúng ta đang đưa tất cả thú cưng đi khám bác sĩ thú y.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 9.8,
+        "end": 16.0,
+        "text": "We like to go together to help to make them better.",
+        "vi": "Chúng ta cùng đi để giúp các bạn thú cưng khỏe lại.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 25.8,
+        "end": 29.9,
+        "text": "When you have a pet, you must feed them well.",
+        "vi": "Khi nuôi thú cưng, bạn nhớ cho chúng ăn đầy đủ.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 33.9,
+        "end": 39.3,
+        "text": "Make it fresh and super yummy to give them a full tummy.",
+        "vi": "Cho ăn đồ tươi ngon để các bạn ấy no bụng nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 50.2,
+        "end": 54.2,
+        "text": "Make sure your pet has water for a drink.",
+        "vi": "Nhớ chuẩn bị nước sạch cho thú cưng uống nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 58.1,
+        "end": 63.4,
+        "text": "When they're hot or need a rest, then water is the best.",
+        "vi": "Khi trời nóng hay cần nghỉ, nước là tốt nhất.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 74.2,
+        "end": 78.3,
+        "text": "If they're poorly, you should take them to the vet.",
+        "vi": "Nếu thú cưng bị ốm, bạn hãy đưa đến bác sĩ thú y.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 98.6,
+        "end": 104.0,
+        "text": "If you have a pet, care and show them love.",
+        "vi": "Nếu bạn nuôi thú cưng, hãy chăm sóc và yêu thương chúng.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "pets",
+      "vet",
+      "feed",
+      "water",
+      "drink",
+      "love"
+    ]
+  },
+  {
+    "id": "v_t11_walking_jungle",
+    "youtubeId": "GoSq-yZcJ-4",
+    "channel": "Super Simple Songs",
+    "title": "Walking In The Jungle",
+    "topic": "t11",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 4.2,
+        "end": 7.3,
+        "text": "Let's take a walk in the jungle.",
+        "vi": "Hãy cùng đi dạo trong rừng nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 9.6,
+        "end": 13.6,
+        "text": "Walking in the jungle, walking in the jungle.",
+        "vi": "Đi dạo trong rừng, đi dạo trong rừng.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 13.7,
+        "end": 17.7,
+        "text": "We're not afraid, we're not afraid.",
+        "vi": "Chúng ta không sợ đâu, không sợ đâu.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 25.7,
+        "end": 29.6,
+        "text": "One step, two steps, three steps forward.",
+        "vi": "Một bước, hai bước, ba bước tiến lên.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 29.6,
+        "end": 33.4,
+        "text": "One step, two steps, three steps back.",
+        "vi": "Một bước, hai bước, ba bước lùi lại.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 33.9,
+        "end": 37.1,
+        "text": "Stop. Listen.",
+        "vi": "Dừng lại. Lắng nghe nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 39.8,
+        "end": 41.2,
+        "text": "What's that?",
+        "vi": "Cái gì thế?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 45.6,
+        "end": 47.2,
+        "text": "It's a frog!",
+        "vi": "Đó là một chú ếch!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 92.0,
+        "end": 94.2,
+        "text": "It's a monkey!",
+        "vi": "Đó là một chú khỉ!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 138.7,
+        "end": 141.1,
+        "text": "It's a toucan!",
+        "vi": "Đó là một chú chim tu-căng!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 184.3,
+        "end": 187.5,
+        "text": "It's a tiger!",
+        "vi": "Đó là một con hổ!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s12",
+        "start": 187.5,
+        "end": 189.5,
+        "text": "Run!",
+        "vi": "Chạy mau!",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "walking",
+      "frog",
+      "monkey",
+      "tiger",
+      "stop",
+      "listen"
+    ]
+  },
+  {
+    "id": "v_t11_duggee_animals",
+    "youtubeId": "GbiaxMDR6I8",
+    "channel": "Hey Duggee",
+    "title": "The We Love Animals Badge",
+    "topic": "t11",
+    "level": 2,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 7.0,
+        "end": 9.8,
+        "text": "Has anyone found an animal to stroke yet?",
+        "vi": "Có bạn nào tìm thấy con vật để vuốt ve chưa?",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s2",
+        "start": 10.9,
+        "end": 12.6,
+        "text": "I found one.",
+        "vi": "Tớ tìm thấy một bạn rồi.",
+        "viSource": "machine",
+        "role": "Betty"
+      },
+      {
+        "id": "s3",
+        "start": 12.6,
+        "end": 14.4,
+        "text": "Oh, that's good, Betty.",
+        "vi": "Ồ, giỏi lắm Betty.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s4",
+        "start": 18.4,
+        "end": 20.9,
+        "text": "Ah, you're stroking a tortoise.",
+        "vi": "À, bạn đang vuốt ve một chú rùa cạn.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s5",
+        "start": 32.8,
+        "end": 38.5,
+        "text": "A goldfish might be a bit too wet to stroke, Happy.",
+        "vi": "Cá vàng có vẻ hơi ướt để vuốt ve đấy Happy ạ.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s6",
+        "start": 44.8,
+        "end": 49.0,
+        "text": "Ah, yes, Norrie, hedgehogs are a bit spiky.",
+        "vi": "Đúng rồi Norrie, nhím thì hơi nhọn đấy.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s7",
+        "start": 69.8,
+        "end": 73.2,
+        "text": "Birds might be a bit difficult to stroke.",
+        "vi": "Các bạn chim thì hơi khó vuốt ve một chút.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s8",
+        "start": 83.0,
+        "end": 84.6,
+        "text": "Hello, Tag.",
+        "vi": "Chào Tag.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s9",
+        "start": 84.6,
+        "end": 86.2,
+        "text": "I'm stroking a slug.",
+        "vi": "Tớ đang vuốt ve một bạn sên.",
+        "viSource": "machine",
+        "role": "Tag"
+      },
+      {
+        "id": "s10",
+        "start": 118.4,
+        "end": 120.6,
+        "text": "Too big.",
+        "vi": "To quá.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s11",
+        "start": 131.4,
+        "end": 132.5,
+        "text": "Too small.",
+        "vi": "Nhỏ quá.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s12",
+        "start": 135.0,
+        "end": 141.1,
+        "text": "What's up, Betty? I can't find any animals to stroke.",
+        "vi": "Sao thế Betty? Tớ không tìm thấy con vật nào để vuốt ve cả.",
+        "viSource": "machine",
+        "role": "Betty"
+      }
+    ],
+    "dubRole": "Betty",
+    "keywords": [
+      "animal",
+      "tortoise",
+      "goldfish",
+      "birds",
+      "small",
+      "big"
+    ]
+  },
+  {
+    "id": "v_t12_broccoli",
+    "youtubeId": "frN3nvhIHUk",
+    "channel": "Super Simple Songs",
+    "title": "Do You Like Broccoli Ice Cream?",
+    "topic": "t12",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 11.5,
+        "end": 13.8,
+        "text": "Do you like broccoli?",
+        "vi": "Bé có thích súp lơ không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s2",
+        "start": 15.8,
+        "end": 17.8,
+        "text": "Yes, I do.",
+        "vi": "Bé có!",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s3",
+        "start": 19.8,
+        "end": 22.1,
+        "text": "Do you like ice cream?",
+        "vi": "Bé có thích kem không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s4",
+        "start": 23.8,
+        "end": 25.8,
+        "text": "Yes, I do.",
+        "vi": "Bé có!",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s5",
+        "start": 28.5,
+        "end": 31.5,
+        "text": "Do you like broccoli ice cream?",
+        "vi": "Bé có thích kem súp lơ không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s6",
+        "start": 34.7,
+        "end": 36.7,
+        "text": "No, I don't.",
+        "vi": "Bé không thích đâu!",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s7",
+        "start": 37.0,
+        "end": 38.0,
+        "text": "Yucky!",
+        "vi": "Ghê quá!",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s8",
+        "start": 43.7,
+        "end": 46.4,
+        "text": "Do you like donuts?",
+        "vi": "Bé có thích ăn bánh donut không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s9",
+        "start": 51.8,
+        "end": 54.5,
+        "text": "Do you like juice?",
+        "vi": "Bé có thích nước hoa quả không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s10",
+        "start": 83.8,
+        "end": 85.8,
+        "text": "Do you like pizza?",
+        "vi": "Bé có thích bánh pizza không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s11",
+        "start": 107.7,
+        "end": 110.4,
+        "text": "Do you like bananas?",
+        "vi": "Bé có thích chuối không?",
+        "viSource": "caption",
+        "role": "Friend"
+      },
+      {
+        "id": "s12",
+        "start": 115.9,
+        "end": 117.9,
+        "text": "Do you like soup?",
+        "vi": "Bé có thích súp không?",
+        "viSource": "caption",
+        "role": "Friend"
+      }
+    ],
+    "dubRole": "Child",
+    "keywords": [
+      "like",
+      "broccoli",
+      "ice cream",
+      "juice",
+      "pizza",
+      "soup"
+    ]
+  },
+  {
+    "id": "v_t12_bc_snack_time",
+    "youtubeId": "3hRFGxWxggM",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "Robot Songs: Snack time",
+    "topic": "t12",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 10.4,
+        "end": 13.0,
+        "text": "Everybody in the house.",
+        "vi": "Mọi người trong nhà ơi.",
+        "viSource": "machine",
+        "role": "Robot"
+      },
+      {
+        "id": "s2",
+        "start": 13.1,
+        "end": 15.7,
+        "text": "It's snack time in the kitchen.",
+        "vi": "Đến giờ ăn nhẹ trong bếp rồi.",
+        "viSource": "machine",
+        "role": "Robot"
+      },
+      {
+        "id": "s3",
+        "start": 19.3,
+        "end": 24.2,
+        "text": "I just want to eat chocolate, crisps, biscuits and sweets today.",
+        "vi": "Hôm nay mình chỉ muốn ăn sô-cô-la, khoai tây chiên, bánh quy và kẹo thôi.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s4",
+        "start": 24.7,
+        "end": 30.7,
+        "text": "I know that it's not healthy, but sometimes a treat's OK.",
+        "vi": "Mình biết thế không tốt lắm, nhưng thỉnh thoảng ăn một chút cũng ổn mà.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s5",
+        "start": 31.0,
+        "end": 36.7,
+        "text": "Ali, drink a smoothie, it's healthier for you.",
+        "vi": "Ali ơi, uống sinh tố đi, tốt cho sức khỏe hơn đấy.",
+        "viSource": "machine",
+        "role": "Robot"
+      },
+      {
+        "id": "s6",
+        "start": 36.7,
+        "end": 39.5,
+        "text": "Bananas, berries, apples, pears.",
+        "vi": "Chuối, dâu rừng, táo và lê nè.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s7",
+        "start": 39.5,
+        "end": 42.4,
+        "text": "Yeah! That's what I'm gonna do.",
+        "vi": "Tuyệt! Mình sẽ làm vậy ngay.",
+        "viSource": "machine",
+        "role": "Ali"
+      },
+      {
+        "id": "s8",
+        "start": 66.0,
+        "end": 71.6,
+        "text": "I just want to eat burgers, chips, pizza and ice cream today.",
+        "vi": "Hôm nay mình muốn ăn bánh mì kẹp, khoai tây, pizza và kem.",
+        "viSource": "machine",
+        "role": "Nanu"
+      },
+      {
+        "id": "s9",
+        "start": 77.7,
+        "end": 82.7,
+        "text": "Nanu, make a salad, it's healthier for you.",
+        "vi": "Nanu ơi, làm món rau trộn đi, tốt cho bạn hơn đấy.",
+        "viSource": "machine",
+        "role": "Robot"
+      },
+      {
+        "id": "s10",
+        "start": 83.6,
+        "end": 86.4,
+        "text": "Olives, peppers, carrots, rice.",
+        "vi": "Ô liu, ớt chuông, cà rốt và cơm nữa.",
+        "viSource": "machine",
+        "role": "Nanu"
+      }
+    ],
+    "dubRole": "Ali",
+    "keywords": [
+      "snack",
+      "eat",
+      "bananas",
+      "apples",
+      "pizza",
+      "rice"
+    ]
+  },
+  {
+    "id": "v_t13_fruits_veggies",
+    "youtubeId": "S2hX3N7mHYk",
+    "channel": "English Singsing",
+    "title": "Fruits & Vegetables",
+    "topic": "t13",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 20.4,
+        "end": 22.7,
+        "text": "I like apples.",
+        "vi": "Mình thích táo.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 32.9,
+        "end": 35.6,
+        "text": "I like bananas.",
+        "vi": "Mình thích chuối.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 47.5,
+        "end": 49.7,
+        "text": "I like broccoli.",
+        "vi": "Mình thích bông cải xanh.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 75.4,
+        "end": 77.5,
+        "text": "I like carrots.",
+        "vi": "Mình thích cà rốt.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 100.6,
+        "end": 102.6,
+        "text": "I like grapes.",
+        "vi": "Mình thích nho.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 124.7,
+        "end": 127.1,
+        "text": "I like oranges.",
+        "vi": "Mình thích cam.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 138.1,
+        "end": 140.1,
+        "text": "I like peaches.",
+        "vi": "Mình thích đào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 150.1,
+        "end": 152.1,
+        "text": "I like pears.",
+        "vi": "Mình thích lê.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 162.2,
+        "end": 164.6,
+        "text": "I like pineapples.",
+        "vi": "Mình thích dứa.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 173.5,
+        "end": 175.9,
+        "text": "I like potatoes.",
+        "vi": "Mình thích khoai tây.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 186.5,
+        "end": 189.2,
+        "text": "I like strawberries.",
+        "vi": "Mình thích dâu tây.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s12",
+        "start": 200.0,
+        "end": 202.2,
+        "text": "I like tomatoes.",
+        "vi": "Mình thích cà chua.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "apple",
+      "banana",
+      "carrot",
+      "grapes",
+      "orange",
+      "tomato"
+    ]
+  },
+  {
+    "id": "v_t14_put_on_shoes",
+    "youtubeId": "-jBfb33_KHU",
+    "channel": "Super Simple Songs",
+    "title": "Put On Your Shoes",
+    "topic": "t14",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 30.2,
+        "end": 32.3,
+        "text": "Put on your shoes.",
+        "vi": "Mang giày của bạn vào nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 32.4,
+        "end": 34.3,
+        "text": "Let's go outside.",
+        "vi": "Chúng ta cùng đi ra ngoài nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 34.5,
+        "end": 38.7,
+        "text": "Hurry up! Hurry up!",
+        "vi": "Nhanh lên! Nhanh lên!",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 64.5,
+        "end": 66.5,
+        "text": "Put on your jacket.",
+        "vi": "Mặc áo khoác của bạn nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 66.7,
+        "end": 68.6,
+        "text": "Let's go outside.",
+        "vi": "Chúng ta cùng đi ra ngoài nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 98.8,
+        "end": 100.9,
+        "text": "Put on your scarf.",
+        "vi": "Mang khăn choàng cổ của bạn vào nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 133.1,
+        "end": 135.1,
+        "text": "Put on your hat.",
+        "vi": "Đội mũ của bạn vào nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 150.2,
+        "end": 154.5,
+        "text": "Put on your shoes.",
+        "vi": "Mang giày của bạn vào nào.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 156.4,
+        "end": 157.7,
+        "text": "Your jacket.",
+        "vi": "Áo khoác của bạn.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 162.5,
+        "end": 164.1,
+        "text": "And your hat.",
+        "vi": "Và mũ của bạn.",
+        "viSource": "caption",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "shoes",
+      "jacket",
+      "scarf",
+      "hat",
+      "outside"
+    ]
+  },
+  {
+    "id": "v_t15_rooms_house",
+    "youtubeId": "IjnlkdZvYTE",
+    "channel": "Dream English Kids",
+    "title": "Learn Rooms of the House",
+    "topic": "t15",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 7.5,
+        "end": 9.2,
+        "text": "Kitchen.",
+        "vi": "Nhà bếp.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s2",
+        "start": 9.5,
+        "end": 10.8,
+        "text": "Living room.",
+        "vi": "Phòng khách.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s3",
+        "start": 11.2,
+        "end": 12.2,
+        "text": "Bedroom.",
+        "vi": "Phòng ngủ.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s4",
+        "start": 14.9,
+        "end": 16.1,
+        "text": "Bathroom.",
+        "vi": "Phòng tắm.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s5",
+        "start": 22.0,
+        "end": 25.0,
+        "text": "I'm cooking some food in the kitchen.",
+        "vi": "Mình đang nấu ăn trong bếp.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s6",
+        "start": 29.5,
+        "end": 32.9,
+        "text": "I'm reading a book in the living room.",
+        "vi": "Mình đang đọc sách trong phòng khách.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s7",
+        "start": 37.0,
+        "end": 39.9,
+        "text": "I'm playing my guitar in the bedroom.",
+        "vi": "Mình đang chơi đàn ghi-ta trong phòng ngủ.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s8",
+        "start": 44.5,
+        "end": 47.7,
+        "text": "Please be quiet! I'm trying to sleep.",
+        "vi": "Làm ơn giữ im lặng! Mình đang cố ngủ mà.",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s9",
+        "start": 62.6,
+        "end": 65.9,
+        "text": "I'm eating dinner in the dining room.",
+        "vi": "Mình đang ăn tối trong phòng ăn.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s10",
+        "start": 70.1,
+        "end": 73.0,
+        "text": "I'm brushing my teeth in the bathroom.",
+        "vi": "Mình đang đánh răng trong phòng tắm.",
+        "viSource": "machine",
+        "role": "Matt"
+      },
+      {
+        "id": "s11",
+        "start": 107.7,
+        "end": 110.4,
+        "text": "I can finally get some sleep.",
+        "vi": "Cuối cùng mình cũng có thể ngủ một giấc rồi.",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s12",
+        "start": 110.8,
+        "end": 112.5,
+        "text": "Good night.",
+        "vi": "Chúc ngủ ngon.",
+        "viSource": "machine",
+        "role": "Friend"
+      }
+    ],
+    "dubRole": "Matt",
+    "keywords": [
+      "kitchen",
+      "living room",
+      "bedroom",
+      "bathroom",
+      "sleep"
+    ]
+  },
+  {
+    "id": "v_t16_if_youre_happy",
+    "youtubeId": "l4WNrvVjiTw",
+    "channel": "Super Simple Songs",
+    "title": "If You're Happy",
+    "topic": "t16",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 8.5,
+        "end": 12.2,
+        "text": "If you're happy, clap your hands.",
+        "vi": "Nếu bạn đang vui vẻ, hãy vỗ tay.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 19.1,
+        "end": 21.1,
+        "text": "Clap your hands, clap your hands.",
+        "vi": "Hãy vỗ tay, vỗ tay của bạn.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 29.5,
+        "end": 32.7,
+        "text": "If you're angry, stomp your feet.",
+        "vi": "Nếu bạn đang tức giận, hãy dậm chân thật mạnh.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 39.9,
+        "end": 42.0,
+        "text": "Stomp your feet, stomp your feet.",
+        "vi": "Hãy dậm chân, dậm chân của bạn.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 50.2,
+        "end": 53.5,
+        "text": "If you're scared, say, \"Oh no!\"",
+        "vi": "Nếu bạn đang sợ hãi, hãy nói: \"Ôi không!\"",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 53.5,
+        "end": 54.6,
+        "text": "Oh no!",
+        "vi": "Ôi không!",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 71.2,
+        "end": 74.4,
+        "text": "If you're sleepy, take a nap.",
+        "vi": "Nếu bạn đang buồn ngủ, hãy ngủ một giấc.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 81.7,
+        "end": 83.8,
+        "text": "Take a nap, take a nap.",
+        "vi": "Hãy ngủ đi, chợp mắt một chút.",
+        "viSource": "caption",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "happy",
+      "angry",
+      "scared",
+      "sleepy",
+      "clap"
+    ]
+  },
+  {
+    "id": "v_t16_bc_feelings",
+    "youtubeId": "UuNrP4Q_y9U",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "Robot Songs: Feelings are feelings",
+    "topic": "t16",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 3.3,
+        "end": 6.8,
+        "text": "Sometimes I am happy.",
+        "vi": "Đôi khi mình thấy vui vẻ.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 7.8,
+        "end": 10.8,
+        "text": "Sometimes I am sad.",
+        "vi": "Đôi khi mình thấy buồn.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 12.1,
+        "end": 15.3,
+        "text": "Some days I feel good.",
+        "vi": "Có ngày mình cảm thấy rất ổn.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 16.5,
+        "end": 19.3,
+        "text": "Others I feel bad.",
+        "vi": "Có ngày lại thấy không vui.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 29.4,
+        "end": 33.0,
+        "text": "Sometimes I get excited.",
+        "vi": "Đôi khi mình thấy hào hứng.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 38.1,
+        "end": 41.5,
+        "text": "Some days I want to dance.",
+        "vi": "Có ngày mình chỉ muốn nhảy múa.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 64.4,
+        "end": 67.9,
+        "text": "Sometimes I am hungry.",
+        "vi": "Đôi khi mình thấy đói bụng.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 68.6,
+        "end": 72.4,
+        "text": "Sometimes I am thirsty.",
+        "vi": "Đôi khi mình thấy khát nước.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 73.0,
+        "end": 76.5,
+        "text": "Some days I feel angry.",
+        "vi": "Có ngày mình cảm thấy tức giận.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 77.3,
+        "end": 80.8,
+        "text": "Other days I'm calm.",
+        "vi": "Những ngày khác mình lại bình tĩnh.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "happy",
+      "sad",
+      "excited",
+      "hungry",
+      "thirsty",
+      "angry"
+    ]
+  },
+  {
+    "id": "v_t17_hows_weather",
+    "youtubeId": "rD6FRDd9Hew",
+    "channel": "Super Simple Songs",
+    "title": "How's The Weather?",
+    "topic": "t17",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 14.2,
+        "end": 16.4,
+        "text": "How's the weather?",
+        "vi": "Thời tiết hôm nay thế nào?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 18.5,
+        "end": 21.4,
+        "text": "How's the weather today?",
+        "vi": "Hôm nay trời thế nào nhỉ?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 22.0,
+        "end": 23.5,
+        "text": "Is it sunny?",
+        "vi": "Trời có nắng không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 23.9,
+        "end": 25.9,
+        "text": "Is it rainy?",
+        "vi": "Trời có mưa không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 26.2,
+        "end": 27.8,
+        "text": "Is it cloudy?",
+        "vi": "Trời có nhiều mây không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 28.0,
+        "end": 30.1,
+        "text": "Is it snowy?",
+        "vi": "Trời có tuyết rơi không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 34.2,
+        "end": 36.5,
+        "text": "Let's look outside.",
+        "vi": "Hãy nhìn ra ngoài kia nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 39.3,
+        "end": 41.9,
+        "text": "Is it sunny today?",
+        "vi": "Hôm nay trời nắng phải không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 49.5,
+        "end": 52.1,
+        "text": "Is it rainy today?",
+        "vi": "Hôm nay trời mưa phải không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 59.7,
+        "end": 62.5,
+        "text": "Is it cloudy today?",
+        "vi": "Hôm nay trời nhiều mây phải không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s11",
+        "start": 68.0,
+        "end": 70.8,
+        "text": "Is it snowy today?",
+        "vi": "Hôm nay trời có tuyết phải không?",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "weather",
+      "sunny",
+      "rainy",
+      "cloudy",
+      "snowy",
+      "today"
+    ]
+  },
+  {
+    "id": "v_t17_peppa_snow",
+    "youtubeId": "WrmNm_7P8-s",
+    "channel": "Peppa Pig",
+    "title": "Peppa Pig's Snow Day",
+    "topic": "t17",
+    "level": 2,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 5.7,
+        "end": 12.1,
+        "text": "Peppa is having lots of fun playing in the snow with her friends.",
+        "vi": "Peppa đang chơi đùa rất vui trong tuyết cùng các bạn.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s2",
+        "start": 27.6,
+        "end": 32.3,
+        "text": "Hello, Daddy! Peppa, you're covered in snow.",
+        "vi": "Chào bố! Peppa ơi, người con dính đầy tuyết rồi.",
+        "viSource": "machine",
+        "role": "Daddy Pig"
+      },
+      {
+        "id": "s3",
+        "start": 32.3,
+        "end": 36.5,
+        "text": "I think it's time to come inside and warm up.",
+        "vi": "Bố nghĩ đến lúc vào nhà sưởi ấm rồi đấy.",
+        "viSource": "machine",
+        "role": "Daddy Pig"
+      },
+      {
+        "id": "s4",
+        "start": 41.1,
+        "end": 45.4,
+        "text": "Snow monsters don't exist, Daddy!",
+        "vi": "Quái vật tuyết không có thật đâu bố ơi!",
+        "viSource": "machine",
+        "role": "Peppa"
+      },
+      {
+        "id": "s5",
+        "start": 45.4,
+        "end": 50.2,
+        "text": "Can we play for five more minutes, please?",
+        "vi": "Cho chúng con chơi thêm năm phút nữa nhé bố?",
+        "viSource": "machine",
+        "role": "Peppa"
+      },
+      {
+        "id": "s6",
+        "start": 50.2,
+        "end": 53.7,
+        "text": "Oh, all right then, five more minutes.",
+        "vi": "Ồ, được thôi, thêm năm phút nữa nhé.",
+        "viSource": "machine",
+        "role": "Daddy Pig"
+      },
+      {
+        "id": "s7",
+        "start": 67.7,
+        "end": 72.7,
+        "text": "Let's play snowballs! Yay!",
+        "vi": "Cùng chơi ném bóng tuyết nào! Hoan hô!",
+        "viSource": "machine",
+        "role": "Peppa"
+      },
+      {
+        "id": "s8",
+        "start": 96.5,
+        "end": 101.3,
+        "text": "Has anybody seen my glasses?",
+        "vi": "Có ai nhìn thấy kính của bố ở đâu không?",
+        "viSource": "machine",
+        "role": "Daddy Pig"
+      },
+      {
+        "id": "s9",
+        "start": 109.2,
+        "end": 112.6,
+        "text": "Let's hide here.",
+        "vi": "Hãy trốn ở đây nào.",
+        "viSource": "machine",
+        "role": "Peppa"
+      },
+      {
+        "id": "s10",
+        "start": 124.7,
+        "end": 128.5,
+        "text": "Peppa, it's me!",
+        "vi": "Peppa ơi, là bố đây!",
+        "viSource": "machine",
+        "role": "Daddy Pig"
+      },
+      {
+        "id": "s11",
+        "start": 128.5,
+        "end": 131.6,
+        "text": "Oh, that's not a snow monster!",
+        "vi": "Ồ, đó không phải quái vật tuyết!",
+        "viSource": "machine",
+        "role": "Peppa"
+      },
+      {
+        "id": "s12",
+        "start": 135.3,
+        "end": 139.4,
+        "text": "It's Daddy Pig!",
+        "vi": "Đó là bố Pig mà!",
+        "viSource": "machine",
+        "role": "Peppa"
+      }
+    ],
+    "dubRole": "Peppa",
+    "keywords": [
+      "snow",
+      "cold",
+      "warm",
+      "play",
+      "hide"
+    ]
+  },
+  {
+    "id": "v_t18_what_do_you_do",
+    "youtubeId": "Ts21xUQUF6Y",
+    "channel": "English Singsing",
+    "title": "What do you do? (Jobs Dialogue)",
+    "topic": "t18",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 7.6,
+        "end": 11.4,
+        "text": "What do you do?",
+        "vi": "Bạn làm nghề gì?",
+        "viSource": "machine",
+        "role": "Host"
+      },
+      {
+        "id": "s2",
+        "start": 20.6,
+        "end": 25.0,
+        "text": "Hello, Noah. What do you do?",
+        "vi": "Chào Noah. Bạn làm nghề gì?",
+        "viSource": "machine",
+        "role": "Host"
+      },
+      {
+        "id": "s3",
+        "start": 25.0,
+        "end": 30.9,
+        "text": "I'm a firefighter. I put out fires.",
+        "vi": "Mình là lính cứu hỏa. Mình dập tắt đám cháy.",
+        "viSource": "machine",
+        "role": "Noah"
+      },
+      {
+        "id": "s4",
+        "start": 34.8,
+        "end": 39.0,
+        "text": "Hello, Lily. What do you do?",
+        "vi": "Chào Lily. Bạn làm nghề gì?",
+        "viSource": "machine",
+        "role": "Host"
+      },
+      {
+        "id": "s5",
+        "start": 39.0,
+        "end": 45.3,
+        "text": "I'm a cook. I make delicious foods.",
+        "vi": "Mình là đầu bếp. Mình nấu nhiều món ngon.",
+        "viSource": "machine",
+        "role": "Lily"
+      },
+      {
+        "id": "s6",
+        "start": 47.7,
+        "end": 52.7,
+        "text": "Hello, Chloe. What do you do?",
+        "vi": "Chào Chloe. Bạn làm nghề gì?",
+        "viSource": "machine",
+        "role": "Host"
+      },
+      {
+        "id": "s7",
+        "start": 52.7,
+        "end": 58.5,
+        "text": "I'm a doctor. I help sick people.",
+        "vi": "Mình là bác sĩ. Mình giúp đỡ người bệnh.",
+        "viSource": "machine",
+        "role": "Chloe"
+      },
+      {
+        "id": "s8",
+        "start": 62.7,
+        "end": 66.9,
+        "text": "Hello, Leo. What do you do?",
+        "vi": "Chào Leo. Bạn làm nghề gì?",
+        "viSource": "machine",
+        "role": "Host"
+      },
+      {
+        "id": "s9",
+        "start": 66.9,
+        "end": 70.5,
+        "text": "I'm a farmer. I grow vegetables.",
+        "vi": "Mình là nông dân. Mình trồng rau củ.",
+        "viSource": "machine",
+        "role": "Leo"
+      },
+      {
+        "id": "s10",
+        "start": 70.5,
+        "end": 72.8,
+        "text": "What do you do, Mia?",
+        "vi": "Còn bạn làm nghề gì, Mia?",
+        "viSource": "machine",
+        "role": "Host"
+      },
+      {
+        "id": "s11",
+        "start": 72.8,
+        "end": 76.4,
+        "text": "I'm a reporter.",
+        "vi": "Mình là phóng viên.",
+        "viSource": "machine",
+        "role": "Mia"
+      }
+    ],
+    "dubRole": "Noah",
+    "keywords": [
+      "firefighter",
+      "cook",
+      "doctor",
+      "farmer",
+      "reporter"
+    ]
+  },
+  {
+    "id": "v_t18_peppa_doctors",
+    "youtubeId": "vyALYdw_Wqc",
+    "channel": "Peppa Pig",
+    "title": "Peppa Pig Tales: Doctors and Patients",
+    "topic": "t18",
+    "level": 2,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 10.1,
+        "end": 15.5,
+        "text": "Today, Peppa and her friends are playing doctors and patients.",
+        "vi": "Hôm nay Peppa và các bạn đang chơi trò bác sĩ và bệnh nhân.",
+        "viSource": "machine",
+        "role": "Narrator"
+      },
+      {
+        "id": "s2",
+        "start": 18.3,
+        "end": 23.3,
+        "text": "You have a very sore throat. I know what will help.",
+        "vi": "Bạn bị đau họng rồi. Tớ biết cách giúp bạn đấy.",
+        "viSource": "machine",
+        "role": "Rebecca"
+      },
+      {
+        "id": "s3",
+        "start": 27.4,
+        "end": 30.5,
+        "text": "Thank you, Dr. Rebecca. I feel better already.",
+        "vi": "Cảm ơn bác sĩ Rebecca. Tớ thấy đỡ hơn nhiều rồi.",
+        "viSource": "machine",
+        "role": "Patient"
+      },
+      {
+        "id": "s4",
+        "start": 30.5,
+        "end": 32.4,
+        "text": "You're welcome. Next, please.",
+        "vi": "Không có gì đâu. Mời bạn tiếp theo ạ.",
+        "viSource": "machine",
+        "role": "Rebecca"
+      },
+      {
+        "id": "s5",
+        "start": 39.4,
+        "end": 45.4,
+        "text": "Aha, you're hungry. Take two carrots twice a day.",
+        "vi": "A ha, bạn bị đói bụng đấy. Hãy ăn hai củ cà rốt mỗi ngày nhé.",
+        "viSource": "machine",
+        "role": "Rebecca"
+      },
+      {
+        "id": "s6",
+        "start": 53.1,
+        "end": 58.7,
+        "text": "Can you help me? I've got a horrible cough.",
+        "vi": "Bạn giúp tớ với? Tớ bị ho nhiều quá.",
+        "viSource": "machine",
+        "role": "Patient"
+      },
+      {
+        "id": "s7",
+        "start": 70.2,
+        "end": 74.3,
+        "text": "You can do it, Rebecca. Just use your imagination.",
+        "vi": "Bạn làm được mà, Rebecca. Hãy dùng trí tưởng tượng nhé.",
+        "viSource": "machine",
+        "role": "Peppa"
+      },
+      {
+        "id": "s8",
+        "start": 110.5,
+        "end": 114.7,
+        "text": "Thank you, Dr. Rebecca.",
+        "vi": "Cảm ơn bác sĩ Rebecca.",
+        "viSource": "machine",
+        "role": "Patient"
+      },
+      {
+        "id": "s9",
+        "start": 131.8,
+        "end": 136.5,
+        "text": "Can you read these letters?",
+        "vi": "Bạn đọc được những chữ cái này không?",
+        "viSource": "machine",
+        "role": "Rebecca"
+      },
+      {
+        "id": "s10",
+        "start": 141.0,
+        "end": 143.2,
+        "text": "Aha! You need glasses.",
+        "vi": "A ha! Bạn cần đeo kính rồi.",
+        "viSource": "machine",
+        "role": "Rebecca"
+      }
+    ],
+    "dubRole": "Rebecca",
+    "keywords": [
+      "doctor",
+      "help",
+      "better",
+      "glasses",
+      "carrots"
+    ]
+  },
+  {
+    "id": "v_t19_wheels_bus",
+    "youtubeId": "GzrjwOQpAl0",
+    "channel": "Super Simple Songs",
+    "title": "The Wheels On The Bus",
+    "topic": "t19",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 22.5,
+        "end": 25.6,
+        "text": "The wheels on the bus go round and round.",
+        "vi": "Bánh xe trên xe buýt đang xoay vòng.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 39.5,
+        "end": 42.6,
+        "text": "The door on the bus goes open and shut.",
+        "vi": "Cửa ra vào trên xe buýt mở và đóng.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 42.6,
+        "end": 44.0,
+        "text": "Open and shut.",
+        "vi": "Mở và đóng.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 56.4,
+        "end": 59.4,
+        "text": "The wipers on the bus go swish, swish, swish.",
+        "vi": "Cần gạt nước trên xe buýt kêu soạt soạt.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 73.3,
+        "end": 76.5,
+        "text": "The horn on the bus goes beep, beep, beep.",
+        "vi": "Cái kèn trên xe buýt kêu bíp bíp bíp.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 90.3,
+        "end": 93.4,
+        "text": "The people on the bus go up and down.",
+        "vi": "Những người trên xe buýt nhún lên và xuống.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 107.3,
+        "end": 110.3,
+        "text": "The babies on the bus go wah, wah, wah.",
+        "vi": "Em bé trên xe buýt khóc oe oe oe.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 125.3,
+        "end": 129.3,
+        "text": "The mommies on the bus go, \"Shh, shh, shh.\"",
+        "vi": "Người mẹ trên xe buýt dỗ: \"Suỵt, suỵt, suỵt.\"",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 132.9,
+        "end": 137.0,
+        "text": "The daddies on the bus go, \"Shh, shh, shh.\"",
+        "vi": "Người bố trên xe buýt dỗ: \"Suỵt, suỵt, suỵt.\"",
+        "viSource": "caption",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "bus",
+      "wheels",
+      "door",
+      "open",
+      "shut",
+      "up",
+      "down"
+    ]
+  },
+  {
+    "id": "v_t20_around_town",
+    "youtubeId": "EfD2k9beP-4",
+    "channel": "English Singsing",
+    "title": "Around My Town (Places)",
+    "topic": "t20",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 13.1,
+        "end": 15.1,
+        "text": "This is my town.",
+        "vi": "Đây là thị trấn của mình.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 15.4,
+        "end": 17.4,
+        "text": "Let's look around.",
+        "vi": "Hãy cùng ngắm nhìn xung quanh nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 20.6,
+        "end": 24.1,
+        "text": "Here are a hospital and a bank.",
+        "vi": "Ở đây có một bệnh viện và một ngân hàng.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 33.0,
+        "end": 37.3,
+        "text": "Here are a post office and a fire station.",
+        "vi": "Ở đây có một bưu điện và một trạm cứu hỏa.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 46.6,
+        "end": 52.5,
+        "text": "Here are a school, a library, a museum and a park.",
+        "vi": "Ở đây có trường học, thư viện, bảo tàng và công viên.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 65.9,
+        "end": 70.1,
+        "text": "Here are a police office and a supermarket.",
+        "vi": "Ở đây có đồn cảnh sát và siêu thị.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 80.0,
+        "end": 85.8,
+        "text": "Here are a bus stop, a theater, a bakery and a restaurant.",
+        "vi": "Ở đây có trạm xe buýt, rạp hát, tiệm bánh và nhà hàng.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 95.3,
+        "end": 97.0,
+        "text": "Isn't it wonderful?",
+        "vi": "Thật tuyệt vời phải không?",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 97.1,
+        "end": 99.4,
+        "text": "Come and see me!",
+        "vi": "Hãy đến thăm mình nhé!",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "town",
+      "hospital",
+      "school",
+      "library",
+      "park",
+      "supermarket",
+      "bakery"
+    ]
+  },
+  {
+    "id": "v_t20_bc_go_outside",
+    "youtubeId": "AdyY3VuzYHE",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "Robot Songs: Let's go outside",
+    "topic": "t20",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 13.5,
+        "end": 16.3,
+        "text": "Come on, Ali, let's go outside.",
+        "vi": "Nào Ali, chúng ta cùng ra ngoài chơi nhé.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 17.2,
+        "end": 20.8,
+        "text": "Come on, Ali, let's exercise.",
+        "vi": "Nào Ali, hãy cùng tập thể dục thôi.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 20.8,
+        "end": 24.6,
+        "text": "Let's not spend all day inside.",
+        "vi": "Đừng ở trong nhà cả ngày như thế.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 28.5,
+        "end": 32.7,
+        "text": "We play football, we play tennis.",
+        "vi": "Chúng mình chơi bóng đá, chúng mình chơi quần vợt.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 32.7,
+        "end": 36.3,
+        "text": "And we run, as fast as we can.",
+        "vi": "Và chúng mình chạy thật nhanh hết sức.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 44.5,
+        "end": 48.4,
+        "text": "We go swimming, we love diving!",
+        "vi": "Chúng mình đi bơi, chúng mình thích lặn nước!",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 48.4,
+        "end": 51.9,
+        "text": "And we jump, as high as we can.",
+        "vi": "Và chúng mình nhảy thật cao hết sức.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 52.1,
+        "end": 56.2,
+        "text": "We go skating, we go cycling.",
+        "vi": "Chúng mình đi trượt patin, chúng mình đi đạp xe.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "outside",
+      "football",
+      "tennis",
+      "run",
+      "swimming",
+      "jump"
+    ]
+  },
+  {
+    "id": "v_t21_this_is_the_way",
+    "youtubeId": "4XLQpRI_wOQ",
+    "channel": "Super Simple Songs",
+    "title": "This Is The Way (Daily Routines)",
+    "topic": "t21",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 13.7,
+        "end": 16.0,
+        "text": "This is the way we wash our face.",
+        "vi": "Đây là cách chúng mình rửa mặt.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 20.7,
+        "end": 22.7,
+        "text": "Early in the morning.",
+        "vi": "Vào buổi sáng sớm.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 37.9,
+        "end": 40.2,
+        "text": "This is the way we comb our hair.",
+        "vi": "Đây là cách chúng mình chải tóc.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 45.2,
+        "end": 47.6,
+        "text": "Early in the morning.",
+        "vi": "Vào buổi sáng sớm.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 62.2,
+        "end": 64.2,
+        "text": "This is the way we brush our teeth.",
+        "vi": "Đây là cách chúng mình chải răng.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 69.5,
+        "end": 71.9,
+        "text": "Early in the morning.",
+        "vi": "Vào buổi sáng sớm.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 86.4,
+        "end": 88.8,
+        "text": "This is the way we get dressed.",
+        "vi": "Đây là cách chúng mình mặc quần áo.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 110.6,
+        "end": 113.0,
+        "text": "This is the way we go to school.",
+        "vi": "Đây là cách chúng mình đến trường.",
+        "viSource": "caption",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 117.9,
+        "end": 120.3,
+        "text": "Early in the morning.",
+        "vi": "Vào buổi sáng sớm.",
+        "viSource": "caption",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "wash",
+      "face",
+      "hair",
+      "brush",
+      "teeth",
+      "school"
+    ]
+  },
+  {
+    "id": "v_t21_bc_brush_teeth",
+    "youtubeId": "synTxcnHyrA",
+    "channel": "British Council LearnEnglish Kids",
+    "title": "How to brush your teeth",
+    "topic": "t21",
+    "level": 3,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 3.2,
+        "end": 6.6,
+        "text": "I love the fair! Can I eat the lollipop now?",
+        "vi": "Em thích hội chợ lắm! Em ăn kẹo mút bây giờ được không?",
+        "viSource": "machine",
+        "role": "Luca"
+      },
+      {
+        "id": "s2",
+        "start": 6.6,
+        "end": 11.1,
+        "text": "Of course! But brush your teeth really well afterwards.",
+        "vi": "Được chứ! Nhưng sau đó nhớ đánh răng thật sạch nhé.",
+        "viSource": "machine",
+        "role": "Luisa"
+      },
+      {
+        "id": "s3",
+        "start": 13.1,
+        "end": 16.1,
+        "text": "Taking care of your teeth is really important.",
+        "vi": "Chăm sóc răng miệng rất quan trọng đấy.",
+        "viSource": "machine",
+        "role": "Luisa"
+      },
+      {
+        "id": "s4",
+        "start": 16.1,
+        "end": 19.6,
+        "text": "We need them to eat, talk and smile!",
+        "vi": "Chúng ta cần răng để ăn, nói và mỉm cười mà!",
+        "viSource": "machine",
+        "role": "Luisa"
+      },
+      {
+        "id": "s5",
+        "start": 34.0,
+        "end": 36.4,
+        "text": "So, what do we need?",
+        "vi": "Vậy chúng ta cần chuẩn bị gì?",
+        "viSource": "machine",
+        "role": "Luca"
+      },
+      {
+        "id": "s6",
+        "start": 36.4,
+        "end": 40.8,
+        "text": "We need a toothbrush and toothpaste.",
+        "vi": "Chúng ta cần bàn chải và kem đánh răng.",
+        "viSource": "machine",
+        "role": "Luisa"
+      },
+      {
+        "id": "s7",
+        "start": 65.1,
+        "end": 71.0,
+        "text": "The first thing to do is to put toothpaste on your toothbrush.",
+        "vi": "Việc đầu tiên là lấy kem đánh răng lên bàn chải.",
+        "viSource": "machine",
+        "role": "Luisa"
+      },
+      {
+        "id": "s8",
+        "start": 76.4,
+        "end": 81.8,
+        "text": "Then open your mouth wide, like this, and start brushing!",
+        "vi": "Sau đó há miệng rộng thế này và bắt đầu chải răng!",
+        "viSource": "machine",
+        "role": "Luisa"
+      },
+      {
+        "id": "s9",
+        "start": 106.8,
+        "end": 108.1,
+        "text": "Finished!",
+        "vi": "Xong rồi ạ!",
+        "viSource": "machine",
+        "role": "Luca"
+      },
+      {
+        "id": "s10",
+        "start": 108.1,
+        "end": 111.6,
+        "text": "Well done! That was one minute for your bottom teeth.",
+        "vi": "Giỏi lắm! Vậy là xong một phút cho hàm răng dưới.",
+        "viSource": "machine",
+        "role": "Luisa"
+      },
+      {
+        "id": "s11",
+        "start": 167.3,
+        "end": 170.0,
+        "text": "Brush your teeth like this twice a day.",
+        "vi": "Hãy đánh răng như thế này hai lần mỗi ngày nhé.",
+        "viSource": "machine",
+        "role": "Luisa"
+      }
+    ],
+    "dubRole": "Luca",
+    "keywords": [
+      "brush",
+      "teeth",
+      "toothbrush",
+      "toothpaste",
+      "mouth"
+    ]
+  },
+  {
+    "id": "v_t22_yes_i_can",
+    "youtubeId": "_Ir0Mc6Qilo",
+    "channel": "Super Simple Songs",
+    "title": "Yes, I Can!",
+    "topic": "t22",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 3.2,
+        "end": 8.7,
+        "text": "Little bird, little bird, can you clap?",
+        "vi": "Chú chim nhỏ ơi, bạn có thể vỗ tay được không?",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s2",
+        "start": 12.6,
+        "end": 15.0,
+        "text": "I can't clap.",
+        "vi": "Mình không thể vỗ tay.",
+        "viSource": "caption",
+        "role": "Animal"
+      },
+      {
+        "id": "s3",
+        "start": 18.8,
+        "end": 21.1,
+        "text": "Can you fly?",
+        "vi": "Bạn có thể bay được không?",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s4",
+        "start": 25.3,
+        "end": 27.1,
+        "text": "I can fly.",
+        "vi": "Mình có thể bay.",
+        "viSource": "caption",
+        "role": "Animal"
+      },
+      {
+        "id": "s5",
+        "start": 46.7,
+        "end": 49.0,
+        "text": "Can you stomp?",
+        "vi": "Bạn có thể dậm chân không?",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s6",
+        "start": 53.2,
+        "end": 54.9,
+        "text": "I can stomp.",
+        "vi": "Mình có thể dậm chân.",
+        "viSource": "caption",
+        "role": "Animal"
+      },
+      {
+        "id": "s7",
+        "start": 74.5,
+        "end": 76.9,
+        "text": "Can you swim?",
+        "vi": "Bạn có thể bơi được không?",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s8",
+        "start": 81.1,
+        "end": 82.9,
+        "text": "I can swim.",
+        "vi": "Mình có thể bơi.",
+        "viSource": "caption",
+        "role": "Animal"
+      },
+      {
+        "id": "s9",
+        "start": 102.4,
+        "end": 104.7,
+        "text": "Can you climb?",
+        "vi": "Bạn có thể leo được không?",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s10",
+        "start": 108.9,
+        "end": 110.6,
+        "text": "I can climb.",
+        "vi": "Mình có thể leo.",
+        "viSource": "caption",
+        "role": "Animal"
+      },
+      {
+        "id": "s11",
+        "start": 130.3,
+        "end": 132.6,
+        "text": "Can you run?",
+        "vi": "Bạn có thể chạy được không?",
+        "viSource": "caption",
+        "role": "Child"
+      },
+      {
+        "id": "s12",
+        "start": 136.8,
+        "end": 138.5,
+        "text": "I can run.",
+        "vi": "Mình có thể chạy.",
+        "viSource": "caption",
+        "role": "Animal"
+      },
+      {
+        "id": "s13",
+        "start": 166.5,
+        "end": 170.1,
+        "text": "We can sing, we can dance.",
+        "vi": "Chúng mình có thể hát, chúng mình có thể nhảy.",
+        "viSource": "caption",
+        "role": "Child"
+      }
+    ],
+    "dubRole": "Animal",
+    "keywords": [
+      "clap",
+      "fly",
+      "stomp",
+      "swim",
+      "climb",
+      "run",
+      "sing",
+      "dance"
+    ]
+  },
+  {
+    "id": "v_t23_open_shut_them",
+    "youtubeId": "RNUZBHlRH4Y",
+    "channel": "Super Simple Songs",
+    "title": "Open Shut Them (Opposites)",
+    "topic": "t23",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 4.3,
+        "end": 8.7,
+        "text": "Open, shut them. Open, shut them.",
+        "vi": "Mở ra, khép lại. Mở ra, khép lại.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s2",
+        "start": 8.8,
+        "end": 12.3,
+        "text": "Give a little clap, clap, clap.",
+        "vi": "Cùng vỗ tay nhẹ nào, bốp, bốp, bốp.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s3",
+        "start": 17.5,
+        "end": 21.2,
+        "text": "Put them in your lap, lap, lap.",
+        "vi": "Đặt tay lên đùi ngay ngắn nào.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s4",
+        "start": 22.9,
+        "end": 25.1,
+        "text": "Big and small.",
+        "vi": "To và nhỏ.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s5",
+        "start": 30.6,
+        "end": 34.4,
+        "text": "Big, big, big, big. Small, small, small.",
+        "vi": "To, to, to, to. Nhỏ, nhỏ, nhỏ.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s6",
+        "start": 44.7,
+        "end": 47.5,
+        "text": "Please. No, thank you.",
+        "vi": "Làm ơn nhé. Không, cảm ơn ạ.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s7",
+        "start": 66.7,
+        "end": 69.8,
+        "text": "Fast and slow.",
+        "vi": "Nhanh và chậm.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s8",
+        "start": 74.9,
+        "end": 78.8,
+        "text": "Fast, fast, fast, fast. Slow, slow, slow.",
+        "vi": "Nhanh, nhanh, nhanh. Chậm, chậm, chậm.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s9",
+        "start": 89.8,
+        "end": 92.8,
+        "text": "Loud and quiet.",
+        "vi": "Ồn ào và yên lặng.",
+        "viSource": "machine",
+        "role": null
+      },
+      {
+        "id": "s10",
+        "start": 98.2,
+        "end": 102.4,
+        "text": "Loud, loud, loud, loud. Shh... Quiet.",
+        "vi": "To lên nào. Suỵt... Yên lặng nhé.",
+        "viSource": "machine",
+        "role": null
+      }
+    ],
+    "dubRole": null,
+    "keywords": [
+      "open",
+      "big",
+      "small",
+      "please",
+      "thank you",
+      "fast",
+      "slow",
+      "quiet"
+    ]
+  },
+  {
+    "id": "v_t24_in_on_under_dialogue",
+    "youtubeId": "4RVWqBdD_Oo",
+    "channel": "English Singsing",
+    "title": "Where's my pencil? (In, On, Under)",
+    "topic": "t24",
+    "level": 1,
+    "embeddable": true,
+    "checkedAt": "2026-12-06",
+    "segments": [
+      {
+        "id": "s1",
+        "start": 5.9,
+        "end": 7.5,
+        "text": "Where is my pencil?",
+        "vi": "Cây bút chì của mình ở đâu nhỉ?",
+        "viSource": "machine",
+        "role": "Student"
+      },
+      {
+        "id": "s2",
+        "start": 14.2,
+        "end": 18.0,
+        "text": "Three o'clock! Now, let's play outside!",
+        "vi": "Ba giờ rồi! Giờ mình ra ngoài chơi thôi!",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s3",
+        "start": 18.5,
+        "end": 19.6,
+        "text": "Okay.",
+        "vi": "Được thôi.",
+        "viSource": "machine",
+        "role": "Student"
+      },
+      {
+        "id": "s4",
+        "start": 24.1,
+        "end": 26.0,
+        "text": "Where is my music book?",
+        "vi": "Quyển sách âm nhạc của mình ở đâu nhỉ?",
+        "viSource": "machine",
+        "role": "Student"
+      },
+      {
+        "id": "s5",
+        "start": 27.8,
+        "end": 30.1,
+        "text": "It's on the chair.",
+        "vi": "Nó ở trên cái ghế kia kìa.",
+        "viSource": "machine",
+        "role": "Friend"
+      },
+      {
+        "id": "s6",
+        "start": 30.1,
+        "end": 31.8,
+        "text": "Where is my pencil?",
+        "vi": "Thế cây bút chì của mình ở đâu?",
+        "viSource": "machine",
+        "role": "Student"
+      },
+      {
+        "id": "s7",
+        "start": 39.9,
+        "end": 42.7,
+        "text": "Oh, he is under the table.",
+        "vi": "Ồ, bạn ấy ở dưới gầm bàn kìa.",
+        "viSource": "machine",
+        "role": "Friend"
+      }
+    ],
+    "dubRole": "Student",
+    "keywords": [
+      "where",
+      "pencil",
+      "book",
+      "on",
+      "under",
+      "chair",
+      "table"
+    ]
+  }
+]

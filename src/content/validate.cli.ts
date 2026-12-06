@@ -27,6 +27,7 @@ export function runDataValidation(rootDir = process.cwd()): number {
   const topics = readJsonFile(resolve(dataDir, 'topics.json'), true, readErrors);
   const words = readJsonFile(resolve(dataDir, 'words.json'), true, readErrors);
   const sentences = readJsonFile(resolve(dataDir, 'sentences.json'), false, readErrors);
+  const videos = readJsonFile(resolve(dataDir, 'videos.json'), false, readErrors);
 
   if (readErrors.length > 0) {
     for (const err of readErrors) {
@@ -35,7 +36,7 @@ export function runDataValidation(rootDir = process.cwd()): number {
     return 1;
   }
 
-  const result = validateContentBundle({ topics, words, sentences });
+  const result = validateContentBundle({ topics, words, sentences, videos });
 
   for (const warn of result.warnings) {
     console.warn(`WARN: ${warn}`);
@@ -49,9 +50,9 @@ export function runDataValidation(rootDir = process.cwd()): number {
     return 1;
   }
 
-  const { topicsCount, wordsCount, coreWordsCount, sentencesCount } = result.summary;
+  const { topicsCount, wordsCount, coreWordsCount, sentencesCount, videosCount } = result.summary;
   console.log(
-    `PASS: ${topicsCount} topics, ${wordsCount} words (${coreWordsCount} core), ${sentencesCount} sentence patterns`,
+    `PASS: ${topicsCount} topics, ${wordsCount} words (${coreWordsCount} core), ${sentencesCount} sentence patterns, ${videosCount} videos`,
   );
   return 0;
 }
