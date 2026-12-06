@@ -455,9 +455,6 @@ export function ParentOverviewScreen() {
                 <Button variant="primary" onClick={() => navigate('/map')}>
                   Vào học cùng bé
                 </Button>
-                <Button variant="secondary" onClick={() => navigate('/parent/settings')}>
-                  Mở cài đặt
-                </Button>
               </div>
             </div>
           </section>

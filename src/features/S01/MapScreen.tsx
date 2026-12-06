@@ -3,7 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { assetUrl } from '../../app/assets';
 import { computeMapProgress, getAvailableIslandArtSrc } from '../../app/learningProgress';
 import { useProfileStore } from '../../app/profileStore';
-import { AppMenuIconSvg, ParentShieldSvg, type AppMenuIconId } from '../../assets/placeholder';
+import { AppMenuIconSvg, type AppMenuIconId } from '../../assets/placeholder';
 import { player } from '../../audio';
 import { Button, IslandNode, Mascot, TopBarKid, type AudioButtonState } from '../../components';
 import { loadTopics, loadWords } from '../../content';
@@ -145,9 +145,9 @@ const APP_MENU_ENTRIES: readonly AppMenuEntry[] = [
   },
   {
     id: 'parent',
-    label: 'Phụ huynh',
-    shortLabel: 'Phụ huynh',
-    sublabel: 'Tổng quan & cài đặt',
+    label: 'Cài đặt',
+    shortLabel: 'Cài đặt',
+    sublabel: 'Đồng bộ, tuỳ chỉnh & tiến độ',
     to: '/parent/gate',
     icon: 'parent',
     accent: '#E2E8F0',
@@ -200,7 +200,14 @@ function renderMenuIcon(icon: AppMenuEntry['icon'], className?: string) {
     );
   }
   if (icon === 'parent') {
-    return <ParentShieldSvg className={className} />;
+    return (
+      <img
+        src={assetUrl('/img/ui/parent_gear.png')}
+        alt=""
+        className={className}
+        aria-hidden="true"
+      />
+    );
   }
   if (icon === 'add_video') {
     return <AppMenuIconSvg kind="videos" className={className} />;
@@ -457,7 +464,7 @@ export function MapScreen() {
                     Khám phá mọi khu học tập
                   </h2>
                   <p className={styles.menuSubtitle}>
-                    Chọn khu bé muốn vào học, nghe nói, chơi game hoặc dành cho ba mẹ
+                    Chọn khu bé muốn vào học, nghe nói, chơi game hoặc vào cài đặt
                   </p>
                 </div>
                 <Button

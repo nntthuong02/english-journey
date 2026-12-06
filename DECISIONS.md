@@ -25,6 +25,7 @@ Trạng thái: `ACCEPTED` (Owner đã chốt) · `PROPOSED` (Claude đề xuất
 | D-019 | **Antigravity làm nốt app**: dựng giao diện trực tiếp bằng code (không chờ Figma), hình thiếu vẽ tạm bằng SVG path, tái dùng icon đã có; xong toàn bộ UI rồi mới nối logic. Dừng DS04–DS08 của Codex. Thay D-010, D-016 phần giao diện còn lại. | ACCEPTED |
 | D-020 | **Phụ huynh đăng nhập Google (Firebase)** để lưu và đồng bộ dữ liệu học; không bắt buộc, vẫn học offline; không tải ghi âm, ảnh lên (docs/12). Thay phần "không backend" của D-003. | ACCEPTED |
 | D-021 | **Không khoá bài học:** mọi đảo, trạm, dạng bài và mục IOE mở sẵn; chỉ gợi ý thứ tự. Cổng phụ huynh giữ nguyên. | ACCEPTED |
+| D-022 | **Video thư viện: lấy phụ đề Anh (và Việt nếu có, nếu thiếu thì dịch máy đánh dấu `viSource:"machine"`)** từ video YouTube kênh chính thức để làm mốc câu `segments`. Owner quyết định không lo bản quyền (dùng cá nhân). Chỉ nhúng video (D-009), không tải video. | ACCEPTED |
 
 ## Đang chờ Owner
 

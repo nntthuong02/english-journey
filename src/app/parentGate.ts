@@ -34,18 +34,18 @@ export function lockParentGate(): void {
 }
 
 export function resolveSafeParentNext(rawNext: string | null | undefined): string {
-  if (!rawNext) return '/parent';
+  if (!rawNext) return '/parent/settings';
   const trimmed = rawNext.trim();
   if (!trimmed.startsWith('/parent') || trimmed.startsWith('/parent/gate')) {
-    return '/parent';
+    return '/parent/settings';
   }
   return trimmed;
 }
 
 export function buildParentGateUrl(targetPath?: string): string {
-  const safeTarget = resolveSafeParentNext(targetPath);
-  if (safeTarget === '/parent') {
+  if (!targetPath) {
     return '/parent/gate';
   }
+  const safeTarget = resolveSafeParentNext(targetPath);
   return `/parent/gate?next=${encodeURIComponent(safeTarget)}`;
 }

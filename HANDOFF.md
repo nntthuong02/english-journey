@@ -8,6 +8,8 @@ REPO WRITER: NONE
 
 ## Nhật ký (mới nhất ở trên)
 
+- 2026-12-06 14:35 | ANTIGRAVITY | FIXPARENT | DONE | Đổi nhãn "Phụ huynh" -> "Cài đặt" ở TopBarKid/MapScreen/ParentHeader/S09 (tab "Tuỳ chỉnh" & "Tiến độ", giữ route cũ); đưa S11 làm trang mặc định sau S09 với thẻ "Đồng bộ đám mây" lên trên cùng, bỏ nút "Mở cài đặt" thừa ở S10; lint/30 files 173 tests/build/36-36 e2e pass + ảnh S10/S11 1280 & 390; reviews/FIXPARENT-report.md
+
 - 2026-12-06 14:02 | ANTIGRAVITY | FB01 | DONE | Cài firebase ^13.4.0 (dynamic import), src/cloud/{firebase,auth,merge,sync}, Dexie v2 migration (updatedAt/deletedAt/pet), UI đồng bộ Google ở S11, firestore.rules, .env.example, cấu hình subpath /english-journey/ (assetUrl, 404.html, Router basename) + .github/workflows/deploy.yml; lint/30 files 173 tests/build & preview /english-journey/ (0 404)/35-35 e2e pass; Emulator & live 2-máy OAuth chưa thử; reviews/FB01-report.md
 
 - 2026-12-06 06:11 | ANTIGRAVITY | UXFLASH | DONE | Thêm công tắc "Gợi ý tiếng Việt" (mặc định bật, nhớ qua localStorage, role="switch"), hiện word.vi trên "Tap the card to flip" và hiện từ tiếng Anh bên dưới khi đã lật (chừa chỗ chống nhảy bố cục) ở 1280x800 & 390px; lint/29 files 165 tests/build/35-35 e2e + 2 ảnh pass; reviews/UXFLASH-report.md

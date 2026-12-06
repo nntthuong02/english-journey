@@ -263,9 +263,9 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
   await page.goto('/review');
   await expect(page.getByRole('heading', { name: 'All caught up!' })).toBeVisible();
 
-  // 8. S09 Parent Gate -> S10 Overview -> S11 Settings (save, export, wipe, import)
+  // 8. S09 Gate -> S11 Settings (default) -> S10 Progress -> S11 Settings (save, export, wipe, import)
   await page.goto('/parent/gate');
-  const eqText = await page.getByLabel('Câu hỏi xác nhận phụ huynh').innerText();
+  const eqText = await page.getByLabel('Câu hỏi xác nhận mở Cài đặt').innerText();
   const eqMatch = eqText.match(/(\d+)\s*×\s*(\d+)/);
   expect(eqMatch).not.toBeNull();
   const gateAnswer = Number(eqMatch![1]) * Number(eqMatch![2]);
@@ -273,15 +273,18 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
     await page.getByRole('button', { name: digit, exact: true }).click();
   }
   await page.getByRole('button', { name: 'Mở khoá' }).click();
-  await expect(page).toHaveURL(/\/parent$/);
+  await expect(page).toHaveURL(/\/parent\/settings$/);
+  await expect(page.getByRole('heading', { name: 'Đồng bộ đám mây' })).toBeVisible();
 
-  // S10 displays real saved recording + metrics
+  // S10 Tiến độ displays real saved recording + metrics
+  await page.getByRole('link', { name: 'Tiến độ' }).click();
+  await expect(page).toHaveURL(/\/parent$/);
   await expect(page.getByText('Bé Minh')).toBeVisible();
   await expect(page.getByText('1/24 sticker đảo')).toBeVisible();
   await expect(page.getByText(/Flashcard ·/i)).toBeVisible();
 
-  // S11 Settings: update daily limit to 10 phút + slow voice + export/wipe/import
-  await page.getByRole('link', { name: 'Cài đặt' }).click();
+  // S11 Tuỳ chỉnh: update daily limit to 10 phút + slow voice + export/wipe/import
+  await page.getByRole('link', { name: 'Tuỳ chỉnh' }).click();
   await expect(page).toHaveURL(/\/parent\/settings$/);
   await page.getByRole('button', { name: '10 phút' }).click();
   await page.getByRole('button', { name: 'Chậm rãi (0.6x)' }).click();

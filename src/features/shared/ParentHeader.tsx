@@ -33,7 +33,7 @@ export function ParentHeader({
             ← Bản đồ bé
           </Button>
           <div className={styles.titleWrap}>
-            <h1 className={styles.title}>Khu vực phụ huynh</h1>
+            <h1 className={styles.title}>Cài đặt</h1>
             <div className={styles.childChip}>
               {childName ? (
                 <img src={assetUrl(avatarSrc)} alt={childName} className={styles.avatar} />
@@ -43,20 +43,20 @@ export function ParentHeader({
           </div>
         </div>
 
-        <nav className={styles.nav} aria-label="Điều hướng phụ huynh">
-          <Link
-            to="/parent"
-            className={`${styles.navTab} ${activeTab === 'overview' ? styles.navTabActive : ''}`}
-            aria-current={activeTab === 'overview' ? 'page' : undefined}
-          >
-            Tổng quan
-          </Link>
+        <nav className={styles.nav} aria-label="Điều hướng cài đặt">
           <Link
             to="/parent/settings"
             className={`${styles.navTab} ${activeTab === 'settings' ? styles.navTabActive : ''}`}
             aria-current={activeTab === 'settings' ? 'page' : undefined}
           >
-            Cài đặt
+            Tuỳ chỉnh
+          </Link>
+          <Link
+            to="/parent"
+            className={`${styles.navTab} ${activeTab === 'overview' ? styles.navTabActive : ''}`}
+            aria-current={activeTab === 'overview' ? 'page' : undefined}
+          >
+            Tiến độ
           </Link>
           <Link to={`${pathname}?overlay=s12`} className={styles.breakLink}>
             <ClockBadgeSvg className={styles.clockIcon} />

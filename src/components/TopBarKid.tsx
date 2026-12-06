@@ -99,7 +99,7 @@ export function TopBarKid({
               type="button"
               className={styles.navIconBtn}
               onClick={onParent}
-              aria-label="Khu phụ huynh"
+              aria-label="Cài đặt"
             >
               <img
                 src={assetUrl('/img/ui/parent_gear.png')}
@@ -108,7 +108,7 @@ export function TopBarKid({
                 aria-hidden="true"
               />
               <span className={styles.navIconLabel} aria-hidden="true">
-                Phụ huynh
+                Cài đặt
               </span>
             </button>
           </>

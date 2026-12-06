@@ -78,7 +78,7 @@ const CAPTURES: Array<{ file: string; url: string; fitInViewDesktop?: boolean }>
 
 async function passParentGate(page: Page) {
   await page.goto('/parent/gate');
-  const eqText = await page.getByLabel('Câu hỏi xác nhận phụ huynh').innerText();
+  const eqText = await page.getByLabel('Câu hỏi xác nhận mở Cài đặt').innerText();
   const eqMatch = eqText.match(/(\d+)\s*×\s*(\d+)/);
   expect(eqMatch).not.toBeNull();
   const expected = Number(eqMatch![1]) * Number(eqMatch![2]);
@@ -86,7 +86,7 @@ async function passParentGate(page: Page) {
     await page.getByRole('button', { name: digit, exact: true }).click();
   }
   await page.getByRole('button', { name: 'Mở khoá' }).click();
-  await expect(page).toHaveURL(/\/parent$/);
+  await expect(page).toHaveURL(/\/parent\/settings$/);
 }
 
 for (const vp of VIEWPORTS) {
@@ -161,10 +161,10 @@ test('UI08 interactive flow: S09 gate -> S10 -> S11 settings & 2-step wipe -> S1
   await page.getByRole('button', { name: /Quay lại từ Sticker Album/i }).click();
   await expect(page).toHaveURL(/\/map$/);
 
-  // Open S09 Parent Gate from TopBarKid
-  await page.getByRole('button', { name: 'Khu phụ huynh' }).click();
+  // Open S09 Parent Gate from TopBarKid -> lands directly on S11 Settings
+  await page.getByRole('button', { name: 'Cài đặt' }).click();
   await expect(page).toHaveURL(/\/parent\/gate$/);
-  const eqText = await page.getByLabel('Câu hỏi xác nhận phụ huynh').innerText();
+  const eqText = await page.getByLabel('Câu hỏi xác nhận mở Cài đặt').innerText();
   const eqMatch = eqText.match(/(\d+)\s*×\s*(\d+)/);
   expect(eqMatch).not.toBeNull();
   const expected = Number(eqMatch![1]) * Number(eqMatch![2]);
@@ -180,10 +180,14 @@ test('UI08 interactive flow: S09 gate -> S10 -> S11 settings & 2-step wipe -> S1
     await page.getByRole('button', { name: digit, exact: true }).click();
   }
   await page.getByRole('button', { name: 'Mở khoá' }).click();
-  await expect(page).toHaveURL(/\/parent$/);
+  await expect(page).toHaveURL(/\/parent\/settings$/);
+  await expect(page.getByRole('heading', { name: 'Đồng bộ đám mây' })).toBeVisible();
 
-  // Navigate S10 -> S11
-  await page.getByRole('link', { name: 'Cài đặt' }).click();
+  // Check Tiến độ tab (S10) has no redundant "Mở cài đặt" button, then return to Tuỳ chỉnh (S11)
+  await page.getByRole('link', { name: 'Tiến độ' }).click();
+  await expect(page).toHaveURL(/\/parent$/);
+  await expect(page.getByRole('button', { name: 'Mở cài đặt' })).toHaveCount(0);
+  await page.getByRole('link', { name: 'Tuỳ chỉnh' }).click();
   await expect(page).toHaveURL(/\/parent\/settings$/);
   await page.getByRole('button', { name: '15 phút' }).click();
   await expect(page.getByText(/Đã lưu cài đặt/i)).toBeVisible();

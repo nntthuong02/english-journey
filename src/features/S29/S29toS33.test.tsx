@@ -51,7 +51,7 @@ describe('UI29 & WIRE3 S01 Menu, Parent Guard, and Screens S29–S33', () => {
 
     expect(screen.getByText('Hướng dẫn')).toBeInTheDocument();
     expect(screen.getByText('Sticker')).toBeInTheDocument();
-    expect(screen.getByText('Phụ huynh')).toBeInTheDocument();
+    expect(screen.getByText('Cài đặt')).toBeInTheDocument();
 
     const openMenuBtn = screen.getByRole('button', {
       name: 'Mở menu tất cả khu học tập',
@@ -122,8 +122,8 @@ describe('UI29 & WIRE3 S01 Menu, Parent Guard, and Screens S29–S33', () => {
     const guardedRouter = createMemoryRouter(routes, { initialEntries: ['/parent/videos/new'] });
     const { unmount } = render(<RouterProvider router={guardedRouter} />);
 
-    expect(await screen.findByRole('heading', { name: 'Cổng phụ huynh' })).toBeInTheDocument();
-    const eqEl = screen.getByLabelText('Câu hỏi xác nhận phụ huynh');
+    expect(await screen.findByRole('heading', { name: 'Mở Cài đặt' })).toBeInTheDocument();
+    const eqEl = screen.getByLabelText('Câu hỏi xác nhận mở Cài đặt');
     const match = eqEl.textContent?.match(/(\d+)\s*×\s*(\d+)/);
     expect(match).not.toBeNull();
     const expectedAnswer = Number(match![1]) * Number(match![2]);

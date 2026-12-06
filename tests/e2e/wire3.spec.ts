@@ -16,7 +16,7 @@ const EXPECTED_SHORTCUT_LABELS = [
 
 async function passParentGate(page: Page) {
   await expect(page).toHaveURL(/\/parent\/gate/);
-  const eqText = await page.getByLabel('Câu hỏi xác nhận phụ huynh').innerText();
+  const eqText = await page.getByLabel('Câu hỏi xác nhận mở Cài đặt').innerText();
   const eqMatch = eqText.match(/(\d+)\s*×\s*(\d+)/);
   expect(eqMatch).not.toBeNull();
   const expected = Number(eqMatch![1]) * Number(eqMatch![2]);
@@ -47,7 +47,7 @@ test('WIRE3 Owner S01 shortcut labels (>=14px, no clip/overflow) & top bar label
 
     await expect(page.getByText('Hướng dẫn', { exact: true })).toBeVisible();
     await expect(page.getByText('Sticker', { exact: true })).toBeVisible();
-    await expect(page.getByText('Phụ huynh', { exact: true })).toBeVisible();
+    await expect(page.getByText('Cài đặt', { exact: true })).toBeVisible();
 
     const metrics = await page.evaluate(() => {
       const nav = document.querySelector('nav[aria-label="Menu khu học tập"]');

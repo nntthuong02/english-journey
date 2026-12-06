@@ -92,7 +92,7 @@ const CAPTURES: Array<{ file: string; url: string; fitInViewDesktop: boolean }> 
 ];
 
 async function passParentGate(page: Page) {
-  const eqText = await page.getByLabel('Câu hỏi xác nhận phụ huynh').innerText();
+  const eqText = await page.getByLabel('Câu hỏi xác nhận mở Cài đặt').innerText();
   const eqMatch = eqText.match(/(\d+)\s*×\s*(\d+)/);
   expect(eqMatch).not.toBeNull();
   const expected = Number(eqMatch![1]) * Number(eqMatch![2]);
@@ -113,7 +113,7 @@ for (const vp of VIEWPORTS) {
       if (item.url.startsWith('/parent') && !gatePassed) {
         await page.goto('/parent/gate');
         await passParentGate(page);
-        await expect(page).toHaveURL(/\/parent$/);
+        await expect(page).toHaveURL(/\/parent\/settings$/);
         gatePassed = true;
       }
       await page.goto(item.url);
@@ -178,7 +178,7 @@ test('UI29 interactive flows and extra viewports (1440x900, 768x1024)', async ({
       if (url.startsWith('/parent') && !gateUnlocked) {
         await page.goto('/parent/gate');
         await passParentGate(page);
-        await expect(page).toHaveURL(/\/parent$/);
+        await expect(page).toHaveURL(/\/parent\/settings$/);
         gateUnlocked = true;
       }
       await page.goto(url);

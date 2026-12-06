@@ -185,9 +185,9 @@ test('WIRE2 GĐ2–GĐ3 E2E: S00 -> S02 -> S13 (dialog+record) -> S14–S18 (sto
   await expect(page.getByRole('img', { name: 'Bé rùa thám hiểm cấp 2' })).toBeVisible();
   await expect(page.getByText('30/90 điểm')).toBeVisible();
 
-  // 8. S10 Parent Overview shows saved Dialog & Retell recordings (via Parent Gate)
+  // 8. S10 Progress shows saved Dialog & Retell recordings (via Gate -> S11 -> Tiến độ tab)
   await page.goto('/parent/gate');
-  const eqText = await page.getByLabel('Câu hỏi xác nhận phụ huynh').innerText();
+  const eqText = await page.getByLabel('Câu hỏi xác nhận mở Cài đặt').innerText();
   const eqMatch = eqText.match(/(\d+)\s*×\s*(\d+)/);
   expect(eqMatch).not.toBeNull();
   const gateAnswer = Number(eqMatch![1]) * Number(eqMatch![2]);
@@ -195,6 +195,8 @@ test('WIRE2 GĐ2–GĐ3 E2E: S00 -> S02 -> S13 (dialog+record) -> S14–S18 (sto
     await page.getByRole('button', { name: digit, exact: true }).click();
   }
   await page.getByRole('button', { name: 'Mở khoá' }).click();
+  await expect(page).toHaveURL(/\/parent\/settings$/);
+  await page.getByRole('link', { name: 'Tiến độ' }).click();
   await expect(page).toHaveURL(/\/parent$/);
   await expect(page.getByText('Bé Bông')).toBeVisible();
   await expect(page.getByText(/Hội thoại · Borrowing an Eraser/i)).toBeVisible();

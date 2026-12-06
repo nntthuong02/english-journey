@@ -72,7 +72,7 @@ export function ParentGateScreen() {
       .play('s09_guide', {
         kind: 'vi',
         lang: 'vi-VN',
-        text: `Đây là cổng phụ huynh. Ba mẹ hãy nhập kết quả của phép tính ${challenge.a} nhân ${challenge.b} để mở khoá nhé.`,
+        text: `Đây là cổng xác nhận mở Cài đặt. Hãy nhập kết quả của phép tính ${challenge.a} nhân ${challenge.b} để mở khoá nhé.`,
         onEnd: () => setAudioState('idle'),
         onError: () => setAudioState('idle'),
       })
@@ -139,7 +139,7 @@ export function ParentGateScreen() {
               mode="normal"
               state={audioState}
               onClick={handleAudioGuide}
-              ariaLabel="Nghe hướng dẫn cổng phụ huynh"
+              ariaLabel="Nghe hướng dẫn mở Cài đặt"
               label="Hướng dẫn"
             />
           </div>
@@ -150,13 +150,13 @@ export function ParentGateScreen() {
                 <ParentShieldSvg className={styles.shieldIcon} />
                 <div>
                   <h1 id="s09-heading" className={styles.title}>
-                    Cổng phụ huynh
+                    Mở Cài đặt
                   </h1>
-                  <p className={styles.subtitle}>Giải phép tính để vào khu vực ba mẹ</p>
+                  <p className={styles.subtitle}>Giải phép tính người lớn để vào Cài đặt</p>
                 </div>
               </div>
 
-              <div className={styles.equationCard} aria-label="Câu hỏi xác nhận phụ huynh">
+              <div className={styles.equationCard} aria-label="Câu hỏi xác nhận mở Cài đặt">
                 <span className={styles.equationText}>
                   {challenge.a} × {challenge.b} = ?
                 </span>

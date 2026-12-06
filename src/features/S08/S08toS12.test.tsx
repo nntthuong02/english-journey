@@ -82,12 +82,12 @@ describe('UI08 screens S08–S12 & S01 t09–t24 SVG islands', () => {
     expect(await screen.findByRole('heading', { name: 'Chưa có sticker nào' })).toBeInTheDocument();
   });
 
-  it('validates S09 Parent Gate wrong state and unlocks S10 on dynamic equation answer', async () => {
+  it('validates S09 Parent Gate wrong state and unlocks S11 settings by default', async () => {
     const router = createMemoryRouter(routes, { initialEntries: ['/parent/gate'] });
     render(<RouterProvider router={router} />);
 
-    expect(screen.getByRole('heading', { name: 'Cổng phụ huynh' })).toBeInTheDocument();
-    const eqEl = screen.getByLabelText('Câu hỏi xác nhận phụ huynh');
+    expect(screen.getByRole('heading', { name: 'Mở Cài đặt' })).toBeInTheDocument();
+    const eqEl = screen.getByLabelText('Câu hỏi xác nhận mở Cài đặt');
     const match = eqEl.textContent?.match(/(\d+)\s*×\s*(\d+)/);
     expect(match).not.toBeNull();
     const expectedAnswer = Number(match![1]) * Number(match![2]);
@@ -108,8 +108,11 @@ describe('UI08 screens S08–S12 & S01 t09–t24 SVG islands', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Mở khoá' }));
 
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: 'Khu vực phụ huynh' })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { name: 'Cài đặt' })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { name: 'Đồng bộ đám mây' })).toBeInTheDocument();
     });
+    expect(screen.getByRole('link', { name: 'Tuỳ chỉnh' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Tiến độ' })).toBeInTheDocument();
   });
 
   it('keeps S11 header consistent with 0/3 profiles when no profile exists', async () => {
@@ -129,6 +132,7 @@ describe('UI08 screens S08–S12 & S01 t09–t24 SVG islands', () => {
     expect(
       await screen.findByRole('heading', { name: 'Chưa có dữ liệu học tập' }),
     ).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Mở cài đặt' })).not.toBeInTheDocument();
     unmount();
 
     const profile = await profilesRepo.create({

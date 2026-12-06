@@ -92,9 +92,11 @@ Q1–Q4, Q7, Q8 được **sinh lúc chạy** từ `words.json` (`src/ioe/genera
 ```json
 { "id": "v_t12_broccoli", "youtubeId": "<11 ký tự>", "channel": "Super Simple Songs", "title": "Do You Like Broccoli Ice Cream?",
   "topic": "t12", "level": 1, "embeddable": true, "checkedAt": "2026-12-10",
-  "segments": [ { "id": "g1", "start": 12.4, "end": 15.1, "text": "Do you like broccoli ice cream?", "role": null } ],
+  "segments": [ { "id": "g1", "start": 12.4, "end": 15.1, "text": "Do you like broccoli ice cream?", "vi": "Bạn có thích kem bông cải không?", "viSource": "machine", "role": null } ],
   "dubRole": null, "keywords": ["like", "ice cream"] }
 ```
+
+`vi` (nghĩa tiếng Việt) tuỳ chọn; `viSource` là `"caption"` (phụ đề có sẵn) hoặc `"machine"` (dịch máy, cần soát). Xem D-022.
 
 `embeddable` phải được kiểm tra thật (oEmbed hoặc thử nhúng). Không có `youtubeId` thật thì để `null` và ghi TODO, không bịa.
 
