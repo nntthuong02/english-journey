@@ -176,6 +176,18 @@
   color: var(--color-text-muted);
 }
 
+.guestSyncNotice {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background-color: #fff7e0;
+  border: 1.5px solid #f59e0b;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 20px;
+  color: #78350f;
+}
+
 .emptyProfileNote {
   display: flex;
   flex-direction: column;

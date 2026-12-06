@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { expect, test } from './fixtures';
+import { expect, passGuestLoginIfShown, test } from './fixtures';
 
 interface WordEntry {
   id: string;
@@ -65,6 +65,7 @@ test('WIRE1 MVP E2E: S00 -> S01 -> S02 -> S03 -> S04 -> S05 -> S06 -> S08 -> S07
 
   // 1. S00: Create profile
   await page.goto('/');
+  await passGuestLoginIfShown(page);
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();
   await page.getByLabel('Tên của bé').fill('Minh');
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();

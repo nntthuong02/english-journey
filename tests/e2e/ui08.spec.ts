@@ -1,4 +1,4 @@
-import { expect, test, type Page } from './fixtures';
+import { expect, passGuestLoginIfShown, test, type Page } from './fixtures';
 
 const VIEWPORTS = [
   { name: '1280x800', width: 1280, height: 800 },
@@ -149,6 +149,7 @@ test('UI08 interactive flow: S09 gate -> S10 -> S11 settings & 2-step wipe -> S1
 
   // Create a profile first so S11 has real Dexie data
   await page.goto('/');
+  await passGuestLoginIfShown(page);
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();
   await page.getByLabel('Tên của bé').fill('Bé An');
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();

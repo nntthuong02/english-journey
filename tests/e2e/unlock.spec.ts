@@ -1,6 +1,6 @@
 import { mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
-import { expect, test } from './fixtures';
+import { expect, passGuestLoginIfShown, test } from './fixtures';
 
 const SCREEN_DIR = resolve(process.cwd(), 'reviews/screens/UNLOCK');
 
@@ -12,6 +12,7 @@ test('UNLOCK: S01 all 24 islands open, S02 all 6 stations open, L1-L7 Vietnamese
 
   // S00 -> create profile -> S01
   await page.goto('/');
+  await passGuestLoginIfShown(page);
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();
   await page.getByLabel('Tên của bé').fill('Bé An');
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();

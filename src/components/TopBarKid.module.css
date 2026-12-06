@@ -14,8 +14,14 @@
 .left {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
   min-width: 0;
   flex: 1;
+}
+
+.syncBadge {
+  margin-left: auto;
 }
 
 .profileBadge {
@@ -154,7 +160,8 @@
   }
 
   .left {
-    flex: 1 1 220px;
+    flex: 1 1 100%;
+    max-width: 100%;
   }
 
   .subpageLeft {
@@ -185,7 +192,9 @@
   }
 
   .right {
+    width: 100%;
     gap: var(--space-8);
+    justify-content: flex-end;
     flex-wrap: wrap;
   }
 

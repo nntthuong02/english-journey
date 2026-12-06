@@ -24,5 +24,16 @@ export const test = base.extend({
   },
 });
 
+export async function passGuestLoginIfShown(page: Page): Promise<void> {
+  const guestBtn = page.getByRole('button', { name: 'Vào chế độ khách' });
+  const heading = page.getByRole('heading', {
+    name: /Choose your explorer!|Who is exploring today\?|Đăng nhập để lưu tiến trình học của bé/i,
+  });
+  await heading.waitFor({ state: 'visible', timeout: 10000 });
+  if (await guestBtn.isVisible()) {
+    await guestBtn.click();
+  }
+}
+
 export { expect };
 export type { Page };

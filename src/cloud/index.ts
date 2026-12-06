@@ -1,8 +1,20 @@
 export { isFirebaseConfigured, readFirebaseConfig } from './firebase';
 export { formatFirebaseErrorVi } from './auth';
 export {
+  GUEST_MODE_STORAGE_KEY,
+  getLoginGateDecision,
+  isGuestModeSelected,
+  setGuestModeSelected,
+  type LoginGateDecision,
+  type LoginGateInput,
+  type LoginGateReason,
+  type LoginGateView,
+} from './loginGate';
+export {
+  SYNC_DEBOUNCE_MS,
   clearCloudAndOrLocal,
   initCloudSync,
+  resetCloudSyncForTests,
   resolveAccountSwitch,
   signInParentGoogle,
   signOutParentGoogle,

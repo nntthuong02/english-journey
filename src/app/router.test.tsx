@@ -1,9 +1,24 @@
-import { describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
+import { useCloudSyncStore } from '../cloud';
 import { routes } from './router';
 
 describe('App router (S00–S12)', () => {
+  beforeEach(() => {
+    window.sessionStorage.clear();
+    useCloudSyncStore.setState({
+      configured: false,
+      initialized: true,
+      user: null,
+      status: 'disabled',
+      hasPendingChanges: false,
+      lastSyncedAt: null,
+      error: null,
+      pendingSwitch: null,
+    });
+  });
+
   it('renders S00 at root path', async () => {
     const memoryRouter = createMemoryRouter(routes, { initialEntries: ['/'] });
     render(<RouterProvider router={memoryRouter} />);

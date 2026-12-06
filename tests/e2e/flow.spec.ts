@@ -1,4 +1,4 @@
-import { expect, test, type Page } from './fixtures';
+import { expect, passGuestLoginIfShown, test, type Page } from './fixtures';
 
 const VIEWPORTS = [
   { name: '1440x900', width: 1440, height: 900 },
@@ -56,6 +56,7 @@ test('E2E flow: tạo hồ sơ (S00) -> bản đồ 24 đảo cuộn được (S
 }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/');
+  await passGuestLoginIfShown(page);
 
   // S00 Empty -> Create profile
   await expect(page.getByRole('heading', { name: /Choose your explorer!/i })).toBeVisible();
@@ -116,6 +117,7 @@ for (const vp of VIEWPORTS) {
   }) => {
     await page.setViewportSize({ width: vp.width, height: vp.height });
     await page.goto('/');
+    await passGuestLoginIfShown(page);
 
     // Create two profiles with distinct avatars so S00 Default state can be captured cleanly
     await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();

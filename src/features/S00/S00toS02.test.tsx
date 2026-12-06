@@ -4,6 +4,11 @@ import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { useProfileStore } from '../../app/profileStore';
 import { routes } from '../../app/router';
+import {
+  GUEST_MODE_STORAGE_KEY,
+  setGuestModeSelected,
+  useCloudSyncStore,
+} from '../../cloud';
 import { clearAllDatabaseData, db, profilesRepo, progressRepo, sessionsRepo } from '../../db';
 
 vi.mock('../../audio', async () => {
@@ -22,6 +27,17 @@ vi.mock('../../audio', async () => {
 describe('S00 -> S01 -> S02 integration with Dexie', () => {
   beforeEach(async () => {
     window.localStorage.clear();
+    window.sessionStorage.clear();
+    useCloudSyncStore.setState({
+      configured: false,
+      initialized: true,
+      user: null,
+      status: 'disabled',
+      hasPendingChanges: false,
+      lastSyncedAt: null,
+      error: null,
+      pendingSwitch: null,
+    });
     useProfileStore.setState({
       profiles: [],
       activeProfileId: null,
@@ -138,5 +154,95 @@ describe('S00 -> S01 -> S02 integration with Dexie', () => {
     });
     expect(screen.getByRole('button', { name: /Flashcards — Đã xong/i })).toBeEnabled();
     expect(screen.getByRole('button', { name: /Listen & pick — Bài hôm nay/i })).toBeEnabled();
+  });
+
+  it('shows Google login gate before S00 when configured & signed out, remembers guest in sessionStorage, and handles offline', async () => {
+    useCloudSyncStore.setState({
+      configured: true,
+      initialized: true,
+      user: null,
+      status: 'signed-out',
+      hasPendingChanges: false,
+      lastSyncedAt: null,
+      error: null,
+      pendingSwitch: null,
+    });
+
+    const r1 = createMemoryRouter(routes, { initialEntries: ['/'] });
+    const { unmount: u1 } = render(<RouterProvider router={r1} />);
+
+    expect(
+      await screen.findByRole('heading', { name: /Đăng nhập để lưu tiến trình học của bé/i }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Đăng nhập bằng Google/i })).toBeEnabled();
+    expect(
+      screen.getByText(
+        /Nếu không đăng nhập, tiến trình học chỉ lưu trên máy này và sẽ mất khi xoá dữ liệu trình duyệt hoặc đổi máy\./i,
+      ),
+    ).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Vào chế độ khách' }));
+    expect(window.sessionStorage.getItem(GUEST_MODE_STORAGE_KEY)).toBe('1');
+    expect(
+      await screen.findByRole('heading', { name: /Choose your explorer!/i }),
+    ).toBeInTheDocument();
+    u1();
+
+    // Returning to / in the same session remembers guest choice without asking again
+    const r2 = createMemoryRouter(routes, { initialEntries: ['/'] });
+    const { unmount: u2 } = render(<RouterProvider router={r2} />);
+    expect(
+      await screen.findByRole('heading', { name: /Choose your explorer!/i }),
+    ).toBeInTheDocument();
+    u2();
+
+    // New session when offline disables Google sign-in with clear message but allows Guest
+    setGuestModeSelected(false);
+    const originalOnLine = Object.getOwnPropertyDescriptor(window.navigator, 'onLine');
+    Object.defineProperty(window.navigator, 'onLine', {
+      configurable: true,
+      get: () => false,
+    });
+    try {
+      const r3 = createMemoryRouter(routes, { initialEntries: ['/'] });
+      render(<RouterProvider router={r3} />);
+
+      const googleBtn = await screen.findByRole('button', { name: /Đăng nhập bằng Google/i });
+      expect(googleBtn).toBeDisabled();
+      expect(screen.getByText('Cần mạng để đăng nhập')).toBeInTheDocument();
+      fireEvent.click(screen.getByRole('button', { name: 'Vào chế độ khách' }));
+      expect(
+        await screen.findByRole('heading', { name: /Choose your explorer!/i }),
+      ).toBeInTheDocument();
+    } finally {
+      if (originalOnLine) {
+        Object.defineProperty(window.navigator, 'onLine', originalOnLine);
+      }
+    }
+  });
+
+  it('bypasses login gate when already signed in with Google', async () => {
+    useCloudSyncStore.setState({
+      configured: true,
+      initialized: true,
+      user: {
+        uid: 'u_1',
+        email: 'parent@example.com',
+        displayName: 'Mẹ Bin',
+        photoURL: null,
+      },
+      status: 'idle',
+      hasPendingChanges: false,
+      lastSyncedAt: '2026-12-06T08:00:00.000Z',
+      error: null,
+      pendingSwitch: null,
+    });
+
+    const router = createMemoryRouter(routes, { initialEntries: ['/'] });
+    render(<RouterProvider router={router} />);
+    expect(
+      await screen.findByRole('heading', { name: /Choose your explorer!/i }),
+    ).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Vào chế độ khách' })).not.toBeInTheDocument();
   });
 });

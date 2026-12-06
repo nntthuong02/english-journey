@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { assetUrl } from '../../app/assets';
-import { AudioButton, ProgressBar, type AudioButtonState } from '../../components';
+import { AudioButton, CloudSyncBadge, ProgressBar, type AudioButtonState } from '../../components';
 import styles from './LessonHeader.module.css';
 
 export interface LessonHeaderProps {
@@ -62,6 +62,7 @@ export function LessonHeader({
 
       <div className={styles.right}>
         {extraRight}
+        <CloudSyncBadge compact />
         <div className={styles.progressWrap}>
           <ProgressBar value={progressValue} max={progressMax} label={progressLabel} />
         </div>

@@ -5,7 +5,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { lockParentGate, unlockParentGate } from '../../app/parentGate';
 import { useProfileStore } from '../../app/profileStore';
 import { routes } from '../../app/router';
-import { useCloudSyncStore } from '../../cloud';
+import { setGuestModeSelected, useCloudSyncStore } from '../../cloud';
 import {
   clearAllDatabaseData,
   db,
@@ -31,7 +31,18 @@ vi.mock('../../audio', async () => {
 describe('UI08 screens S08–S12 & S01 t09–t24 SVG islands', () => {
   beforeEach(async () => {
     window.localStorage.clear();
+    window.sessionStorage.clear();
     lockParentGate();
+    useCloudSyncStore.setState({
+      configured: false,
+      initialized: true,
+      user: null,
+      status: 'disabled',
+      hasPendingChanges: false,
+      lastSyncedAt: null,
+      error: null,
+      pendingSwitch: null,
+    });
     useProfileStore.setState({
       profiles: [],
       activeProfileId: null,
@@ -259,5 +270,68 @@ describe('UI08 screens S08–S12 & S01 t09–t24 SVG islands', () => {
     expect(screen.getByText(/Lần đồng bộ cuối:/i)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Đồng bộ ngay' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Đăng xuất' })).toBeInTheDocument();
+  });
+
+  it('shows guest reminder in S11 and subtle sync status badge on S01 top bar without showing errors to child', async () => {
+    setGuestModeSelected(true);
+    unlockParentGate();
+
+    useCloudSyncStore.setState({
+      configured: true,
+      initialized: true,
+      user: null,
+      status: 'signed-out',
+      hasPendingChanges: false,
+      lastSyncedAt: null,
+      error: null,
+      pendingSwitch: null,
+    });
+
+    const s11Router = createMemoryRouter(routes, { initialEntries: ['/parent/settings'] });
+    const { unmount: u1 } = render(<RouterProvider router={s11Router} />);
+    expect(await screen.findByText(/Đang dùng chế độ khách:/i)).toBeInTheDocument();
+    u1();
+
+    // S01 top bar shows "Đã lưu lên mạng" when synced
+    useCloudSyncStore.setState({
+      configured: true,
+      initialized: true,
+      user: {
+        uid: 'u_1',
+        email: 'parent@example.com',
+        displayName: 'Mẹ Na',
+        photoURL: null,
+      },
+      status: 'idle',
+      hasPendingChanges: false,
+      lastSyncedAt: '2026-12-06T08:00:00.000Z',
+      error: null,
+      pendingSwitch: null,
+    });
+    const mapSyncedRouter = createMemoryRouter(routes, { initialEntries: ['/map'] });
+    const { unmount: u2 } = render(<RouterProvider router={mapSyncedRouter} />);
+    expect(await screen.findByText('Đã lưu lên mạng')).toBeInTheDocument();
+    u2();
+
+    // S01 top bar shows "Chưa đồng bộ" quietly when error/pending (never exposing error alert to child)
+    useCloudSyncStore.setState({
+      configured: true,
+      initialized: true,
+      user: {
+        uid: 'u_1',
+        email: 'parent@example.com',
+        displayName: 'Mẹ Na',
+        photoURL: null,
+      },
+      status: 'error',
+      hasPendingChanges: true,
+      lastSyncedAt: null,
+      error: 'permission-denied',
+      pendingSwitch: null,
+    });
+    const mapErrRouter = createMemoryRouter(routes, { initialEntries: ['/map'] });
+    render(<RouterProvider router={mapErrRouter} />);
+    expect(await screen.findByText('Chưa đồng bộ')).toBeInTheDocument();
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument();
   });
 });

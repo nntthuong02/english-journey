@@ -1,4 +1,4 @@
-import { expect, test } from './fixtures';
+import { expect, passGuestLoginIfShown, test } from './fixtures';
 
 test('WIRE2 GĐ2–GĐ3 E2E: S00 -> S02 -> S13 (dialog+record) -> S14–S18 (story+map+retell) -> S19–S22 (phonics/games/missions/pet) -> S10', async ({
   page,
@@ -50,6 +50,7 @@ test('WIRE2 GĐ2–GĐ3 E2E: S00 -> S02 -> S13 (dialog+record) -> S14–S18 (sto
 
   // 1. S00 Create profile
   await page.goto('/');
+  await passGuestLoginIfShown(page);
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();
   await page.getByLabel('Tên của bé').fill('Bông');
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();

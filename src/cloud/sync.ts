@@ -26,6 +26,7 @@ import {
   subscribeAuthState,
 } from './auth';
 import { getFirebaseClient, isFirebaseConfigured } from './firebase';
+import { setGuestModeSelected } from './loginGate';
 import { mergeDatasets } from './merge';
 import { onLocalDataChanged, runWithoutSyncNotification } from './syncEvents';
 import type { CloudDataset, CloudSyncState, CloudUser, CloudVideoRecord } from './types';
@@ -36,6 +37,7 @@ const CLOUD_LAST_SYNC_KEY = 'kiddo_cloud_last_sync';
 const CLOUD_DIRTY_KEY = 'kiddo_cloud_dirty';
 const PRE_SYNC_BACKUP_KEY = 'kiddo_cloud_pre_sync_backup_v1';
 const BATCH_WRITE_LIMIT = 400;
+export const SYNC_DEBOUNCE_MS = 2000;
 
 function readStorage(key: string): string | null {
   try {
@@ -586,6 +588,7 @@ export const useCloudSyncStore = create<CloudSyncState>(() => ({
   initialized: false,
   user: null,
   status: isFirebaseConfigured() ? 'signed-out' : 'disabled',
+  hasPendingChanges: readStorage(CLOUD_DIRTY_KEY) === '1',
   lastSyncedAt: readStorage(CLOUD_LAST_SYNC_KEY),
   error: null,
   pendingSwitch: null,
@@ -618,6 +621,7 @@ export async function syncNow(): Promise<boolean> {
       writeStorage(CLOUD_DIRTY_KEY, '1');
       useCloudSyncStore.setState({
         status: 'offline',
+        hasPendingChanges: true,
         error: 'Thiết bị đang ngoại tuyến. Dữ liệu sẽ tự đồng bộ khi có mạng.',
       });
       return false;
@@ -657,13 +661,16 @@ export async function syncNow(): Promise<boolean> {
 
       useCloudSyncStore.setState({
         status: 'idle',
+        hasPendingChanges: false,
         lastSyncedAt: syncedAt,
         error: null,
       });
       return true;
     } catch (error) {
+      writeStorage(CLOUD_DIRTY_KEY, '1');
       useCloudSyncStore.setState({
         status: isNavigatorOffline() ? 'offline' : 'error',
+        hasPendingChanges: true,
         error: formatFirebaseErrorVi(error),
       });
       return false;
@@ -698,6 +705,7 @@ async function handleSignedInUser(user: CloudUser): Promise<void> {
     }
   }
 
+  setGuestModeSelected(false);
   useCloudSyncStore.setState({
     user,
     initialized: true,
@@ -713,6 +721,14 @@ export async function signInParentGoogle(): Promise<boolean> {
       configured: false,
       status: 'disabled',
       error: 'Chưa cấu hình biến môi trường Firebase.',
+    });
+    return false;
+  }
+
+  if (isNavigatorOffline()) {
+    useCloudSyncStore.setState({
+      status: useCloudSyncStore.getState().user ? 'offline' : 'signed-out',
+      error: 'Cần mạng để đăng nhập.',
     });
     return false;
   }
@@ -799,6 +815,7 @@ export async function signOutParentGoogle(): Promise<void> {
   useCloudSyncStore.setState({
     user: null,
     pendingSwitch: null,
+    hasPendingChanges: false,
     status: isFirebaseConfigured() ? 'signed-out' : 'disabled',
     error: null,
   });
@@ -814,6 +831,7 @@ export async function clearCloudAndOrLocal(options: { includeCloud: boolean }): 
   writeStorage(CLOUD_DIRTY_KEY, null);
   writeStorage(CLOUD_LAST_UID_KEY, null);
   writeStorage(CLOUD_LAST_EMAIL_KEY, null);
+  useCloudSyncStore.setState({ hasPendingChanges: false });
 }
 
 function schedulePushSync(): void {
@@ -822,6 +840,19 @@ function schedulePushSync(): void {
     return;
   }
   writeStorage(CLOUD_DIRTY_KEY, '1');
+  if (isNavigatorOffline()) {
+    if (debounceTimer !== null && typeof window !== 'undefined') {
+      window.clearTimeout(debounceTimer);
+      debounceTimer = null;
+    }
+    useCloudSyncStore.setState({
+      hasPendingChanges: true,
+      status: 'offline',
+      error: 'Thiết bị đang ngoại tuyến. Dữ liệu sẽ tự đồng bộ khi có mạng.',
+    });
+    return;
+  }
+  useCloudSyncStore.setState({ hasPendingChanges: true });
   if (typeof window === 'undefined') return;
   if (debounceTimer !== null) {
     window.clearTimeout(debounceTimer);
@@ -829,7 +860,7 @@ function schedulePushSync(): void {
   debounceTimer = window.setTimeout(() => {
     debounceTimer = null;
     void syncNow();
-  }, 400);
+  }, SYNC_DEBOUNCE_MS);
 }
 
 export function initCloudSync(): () => void {
@@ -841,6 +872,11 @@ export function initCloudSync(): () => void {
     });
     return () => {};
   }
+
+  useCloudSyncStore.setState({
+    configured: true,
+    hasPendingChanges: readStorage(CLOUD_DIRTY_KEY) === '1',
+  });
 
   if (initializedRuntime) {
     return () => {};
@@ -856,7 +892,12 @@ export function initCloudSync(): () => void {
 
   const handleOnline = () => {
     const s = useCloudSyncStore.getState();
-    if (s.user && !s.pendingSwitch) {
+    const hasQueued =
+      s.hasPendingChanges ||
+      s.status === 'offline' ||
+      s.status === 'error' ||
+      readStorage(CLOUD_DIRTY_KEY) === '1';
+    if (s.configured && s.user && !s.pendingSwitch && hasQueued) {
       void syncNow();
     }
   };
@@ -918,4 +959,23 @@ export function initCloudSync(): () => void {
       window.removeEventListener('offline', handleOffline);
     }
   };
+}
+
+export function resetCloudSyncForTests(): void {
+  if (debounceTimer !== null && typeof window !== 'undefined') {
+    window.clearTimeout(debounceTimer);
+    debounceTimer = null;
+  }
+  activeSyncPromise = null;
+  initializedRuntime = false;
+  useCloudSyncStore.setState({
+    configured: isFirebaseConfigured(),
+    initialized: false,
+    user: null,
+    status: isFirebaseConfigured() ? 'signed-out' : 'disabled',
+    hasPendingChanges: false,
+    lastSyncedAt: null,
+    error: null,
+    pendingSwitch: null,
+  });
 }

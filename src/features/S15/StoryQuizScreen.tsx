@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { assetUrl } from '../../app/assets';
 import { getWordImageSrc } from '../../app/learningProgress';
@@ -16,6 +16,8 @@ import {
   type PictureCardState,
 } from '../../components';
 import { getTopicById } from '../../content';
+import { sessionsRepo } from '../../db';
+import { nowIso } from '../../db/utils';
 import { LessonHeader } from '../shared/LessonHeader';
 import {
   buildWordLookup,
@@ -59,6 +61,8 @@ export function StoryQuizScreen() {
   const [status, setStatus] = useState<QuizViewState>(paramState);
   const [guideState, setGuideState] = useState<AudioButtonState>('idle');
   const [questionAudioState, setQuestionAudioState] = useState<AudioButtonState>('idle');
+  const quizStartedAtRef = useRef(nowIso());
+  const quizSavedRef = useRef(false);
 
   const quizItems = story.quiz;
   const activeQuiz = quizItems[questionIdx] ?? quizItems[0];
@@ -343,7 +347,24 @@ export function StoryQuizScreen() {
               ) : (
                 <Button
                   variant="primary"
-                  onClick={() => navigate(`/story/${story.id}/picture-map`)}
+                  onClick={() => {
+                    if (activeProfile && !searchParams.has('state') && !quizSavedRef.current) {
+                      quizSavedRef.current = true;
+                      void sessionsRepo.create({
+                        profileId: activeProfile.id,
+                        type: 'story-quiz',
+                        topicId: `story_quiz_${story.id}`,
+                        startedAt: quizStartedAtRef.current,
+                        endedAt: nowIso(),
+                        stars: 0,
+                        items: quizItems.map((q) => ({
+                          wordId: q.q,
+                          correct: true,
+                        })),
+                      });
+                    }
+                    navigate(`/story/${story.id}/picture-map`);
+                  }}
                 >
                   Sang Picture Map
                 </Button>

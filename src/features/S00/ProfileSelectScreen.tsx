@@ -3,7 +3,14 @@ import { useNavigate } from 'react-router-dom';
 import { assetUrl } from '../../app/assets';
 import { PROFILE_AVATARS, useProfileStore } from '../../app/profileStore';
 import { player } from '../../audio';
+import {
+  getLoginGateDecision,
+  isGuestModeSelected,
+  setGuestModeSelected,
+  useCloudSyncStore,
+} from '../../cloud';
 import { AudioButton, Button, Mascot, ProfileCard, type AudioButtonState } from '../../components';
+import { AuthGatePanel } from './AuthGatePanel';
 import styles from './ProfileSelectScreen.module.css';
 
 type ScreenMode = 'list' | 'create';
@@ -18,6 +25,17 @@ export function ProfileSelectScreen() {
   const selectProfile = useProfileStore((s) => s.selectProfile);
   const createProfile = useProfileStore((s) => s.createProfile);
 
+  const cloudConfigured = useCloudSyncStore((s) => s.configured);
+  const cloudInitialized = useCloudSyncStore((s) => s.initialized);
+  const cloudUser = useCloudSyncStore((s) => s.user);
+  const cloudStatus = useCloudSyncStore((s) => s.status);
+  const cloudLastSyncedAt = useCloudSyncStore((s) => s.lastSyncedAt);
+  const pendingSwitch = useCloudSyncStore((s) => s.pendingSwitch);
+
+  const [guestSelected, setGuestSelected] = useState<boolean>(() => isGuestModeSelected());
+  const [offline, setOffline] = useState<boolean>(
+    () => typeof navigator !== 'undefined' && navigator.onLine === false,
+  );
   const [mode, setMode] = useState<ScreenMode>('list');
   const [selectedId, setSelectedId] = useState<string | null>(activeProfileId);
   const [nameInput, setNameInput] = useState('');
@@ -28,7 +46,20 @@ export function ProfileSelectScreen() {
 
   useEffect(() => {
     void hydrate();
-  }, [hydrate]);
+  }, [hydrate, cloudUser, cloudLastSyncedAt, cloudStatus]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const syncOnlineState = () => {
+      setOffline(typeof navigator !== 'undefined' && navigator.onLine === false);
+    };
+    window.addEventListener('online', syncOnlineState);
+    window.addEventListener('offline', syncOnlineState);
+    return () => {
+      window.removeEventListener('online', syncOnlineState);
+      window.removeEventListener('offline', syncOnlineState);
+    };
+  }, []);
 
   useEffect(() => {
     if (profiles.length === 0) {
@@ -52,8 +83,21 @@ export function ProfileSelectScreen() {
     };
   }, []);
 
+  const gateDecision = getLoginGateDecision({
+    configured: cloudConfigured,
+    initialized: cloudInitialized,
+    user: pendingSwitch ? null : cloudUser,
+    guestSelected,
+    offline,
+  });
+
   const isEmpty = hydrated && profiles.length === 0 && mode !== 'create';
   const isCreate = mode === 'create';
+
+  const handleEnterGuest = () => {
+    setGuestModeSelected(true);
+    setGuestSelected(true);
+  };
 
   const handleAudioGuide = () => {
     if (audioState === 'playing') {
@@ -120,23 +164,34 @@ export function ProfileSelectScreen() {
     <main className={styles.screen}>
       <div className={styles.container}>
         <section className={styles.card} aria-labelledby="s00-heading">
-          <div className={styles.audioCorner}>
-            <AudioButton
-              mode="normal"
-              state={audioState}
-              onClick={handleAudioGuide}
-              ariaLabel="Nghe hướng dẫn"
-            />
-          </div>
-
-          {!hydrated ? (
+          {gateDecision.view === 'loading' ? (
             <div className={styles.loadingState} role="status" aria-live="polite">
-              <p className={styles.title} lang="en">
-                Who is exploring today?
+              <p id="s00-heading" className={styles.title} lang="en">
+                Kiddo English
               </p>
-              <p className={styles.subtitle}>Đang tải hồ sơ của bé...</p>
+              <p className={styles.subtitle}>Đang kiểm tra trạng thái đăng nhập...</p>
             </div>
-          ) : isCreate ? (
+          ) : gateDecision.view === 'login' ? (
+            <AuthGatePanel offline={offline} onEnterGuest={handleEnterGuest} />
+          ) : (
+            <>
+              <div className={styles.audioCorner}>
+                <AudioButton
+                  mode="normal"
+                  state={audioState}
+                  onClick={handleAudioGuide}
+                  ariaLabel="Nghe hướng dẫn"
+                />
+              </div>
+
+              {!hydrated ? (
+                <div className={styles.loadingState} role="status" aria-live="polite">
+                  <p className={styles.title} lang="en">
+                    Who is exploring today?
+                  </p>
+                  <p className={styles.subtitle}>Đang tải hồ sơ của bé...</p>
+                </div>
+              ) : isCreate ? (
             <form
               className={styles.createFlow}
               onSubmit={(e) => void handleCreateSubmit(e)}
@@ -282,6 +337,8 @@ export function ProfileSelectScreen() {
                 </Button>
               </div>
             </div>
+          )}
+            </>
           )}
         </section>
       </div>

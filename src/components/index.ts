@@ -6,6 +6,7 @@ export {
 } from './AudioButton';
 export { Button, type ButtonProps, type ButtonSize, type ButtonVariant } from './Button';
 export { Chart, type ChartDatum, type ChartProps } from './Chart';
+export { CloudSyncBadge, type CloudSyncBadgeProps } from './CloudSyncBadge';
 export { FeedbackToast, type FeedbackToastProps, type FeedbackToastVariant } from './FeedbackToast';
 export { Flashcard, type FlashcardProps, type FlashcardSide } from './Flashcard';
 export { IslandNode, type IslandNodeProps, type IslandNodeState } from './IslandNode';

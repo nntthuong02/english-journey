@@ -1,6 +1,7 @@
 import { assetUrl } from '../app/assets';
 import { AudioButton, type AudioButtonState } from './AudioButton';
 import { Button } from './Button';
+import { CloudSyncBadge } from './CloudSyncBadge';
 import styles from './TopBarKid.module.css';
 
 export type TopBarKidVariant = 'home' | 'subpage';
@@ -56,6 +57,7 @@ export function TopBarKid({
             <span className={styles.title}>{title}</span>
           </div>
         )}
+        <CloudSyncBadge className={styles.syncBadge} />
       </div>
 
       <div className={styles.right}>

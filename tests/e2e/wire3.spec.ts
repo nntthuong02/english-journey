@@ -1,4 +1,4 @@
-import { expect, test, type Page } from './fixtures';
+import { expect, passGuestLoginIfShown, test, type Page } from './fixtures';
 
 const EXPECTED_SHORTCUT_LABELS = [
   'Hội thoại',
@@ -194,6 +194,7 @@ test('WIRE3 GĐ4–GĐ5 E2E: S00 -> IOE (S23–S28, Q5 word order, Q9 picture, E
 
   // 1. Create child profile on S00
   await page.goto('/');
+  await passGuestLoginIfShown(page);
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();
   await page.getByLabel('Tên của bé').fill('Sóc');
   await page.getByRole('button', { name: 'Tạo hồ sơ' }).click();

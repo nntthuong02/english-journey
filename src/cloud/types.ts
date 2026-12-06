@@ -64,6 +64,7 @@ export interface CloudSyncState {
   initialized: boolean;
   user: CloudUser | null;
   status: CloudSyncStatus;
+  hasPendingChanges: boolean;
   lastSyncedAt: string | null;
   error: string | null;
   pendingSwitch: PendingAccountSwitch | null;

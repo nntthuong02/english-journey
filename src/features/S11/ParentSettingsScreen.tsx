@@ -7,6 +7,7 @@ import { useProfileStore } from '../../app/profileStore';
 import { clearStudyTimers } from '../../app/studyTimer';
 import {
   clearCloudAndOrLocal,
+  isGuestModeSelected,
   resolveAccountSwitch,
   signInParentGoogle,
   signOutParentGoogle,
@@ -57,6 +58,7 @@ export function ParentSettingsScreen() {
   const cloudLastSyncedAt = useCloudSyncStore((s) => s.lastSyncedAt);
   const cloudError = useCloudSyncStore((s) => s.error);
   const pendingSwitch = useCloudSyncStore((s) => s.pendingSwitch);
+  const isGuestMode = cloudConfigured && !cloudUser && isGuestModeSelected();
 
   const [dailyLimitMin, setDailyLimitMin] = useState<number>(20);
   const [voiceRate, setVoiceRate] = useState<'normal' | 'slow'>('normal');
@@ -290,10 +292,18 @@ export function ParentSettingsScreen() {
                     tiếp trên thiết bị này.
                   </p>
                 ) : !cloudUser ? (
-                  <p className={styles.mutedText}>
-                    Đăng nhập Google để đồng bộ tiến độ giữa nhiều máy (không bắt buộc, không tải
-                    ghi âm).
-                  </p>
+                  isGuestMode ? (
+                    <p className={styles.guestSyncNotice} role="note">
+                      <strong>Đang dùng chế độ khách:</strong> tiến trình chỉ lưu trên máy này và
+                      sẽ mất nếu xoá trình duyệt hoặc đổi máy. Hãy đăng nhập Google để lưu và đồng
+                      bộ tiến trình của bé.
+                    </p>
+                  ) : (
+                    <p className={styles.mutedText}>
+                      Đăng nhập Google để đồng bộ tiến độ giữa nhiều máy (không bắt buộc, không
+                      tải ghi âm).
+                    </p>
+                  )
                 ) : (
                   <div className={styles.cloudBody}>
                     <div className={styles.cloudAccountBox}>
@@ -310,7 +320,9 @@ export function ParentSettingsScreen() {
                           ? 'Đang đồng bộ...'
                           : cloudStatus === 'offline'
                             ? 'Ngoại tuyến'
-                            : 'Đã kết nối'}
+                            : cloudStatus === 'error'
+                              ? 'Chưa đồng bộ'
+                              : 'Đã kết nối'}
                       </span>
                     </div>
                     <p className={styles.cloudSyncTime}>

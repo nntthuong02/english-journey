@@ -38,7 +38,22 @@ export function readFirebaseConfig(): FirebaseWebConfig | null {
   };
 }
 
+declare global {
+  interface Window {
+    __KIDDO_CLOUD_MOCK__?: {
+      configured?: boolean;
+    };
+  }
+}
+
 export function isFirebaseConfigured(): boolean {
+  if (
+    typeof window !== 'undefined' &&
+    window.__KIDDO_CLOUD_MOCK__ &&
+    typeof window.__KIDDO_CLOUD_MOCK__.configured === 'boolean'
+  ) {
+    return window.__KIDDO_CLOUD_MOCK__.configured;
+  }
   return readFirebaseConfig() !== null;
 }
 

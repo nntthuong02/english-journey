@@ -1,3 +1,4 @@
+import { notifyLocalDataChanged } from '../../cloud/syncEvents';
 import { db, type KiddoDatabase } from '../dexie';
 import type { RewardRecord } from '../types';
 import { nowIso } from '../utils';
@@ -11,6 +12,9 @@ export function createRewardsRepo(database: KiddoDatabase = db) {
       }
       const record: RewardRecord = { profileId, stickerId, earnedAt };
       await database.rewards.put(record);
+      if (database === db) {
+        notifyLocalDataChanged();
+      }
       return record;
     },
 
