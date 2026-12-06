@@ -1,8 +1,11 @@
+import { notifyLocalDataChanged } from '../cloud/syncEvents';
+
 export type PetStageLevel = 1 | 2 | 3;
 
 export interface PetProgressState {
   growthPoints: number;
   spentStars: number;
+  updatedAt?: string;
 }
 
 const PET_STATE_PREFIX = 'kiddo_pet_state_';
@@ -30,20 +33,29 @@ export function getPetProgress(profileId: string): PetProgressState {
       typeof parsed.spentStars === 'number' && Number.isFinite(parsed.spentStars)
         ? Math.max(0, Math.trunc(parsed.spentStars))
         : 0;
-    return { growthPoints, spentStars };
+    const updatedAt = typeof parsed.updatedAt === 'string' ? parsed.updatedAt : undefined;
+    return { growthPoints, spentStars, ...(updatedAt ? { updatedAt } : {}) };
   } catch {
     return { growthPoints: 0, spentStars: 0 };
   }
 }
 
-export function savePetProgress(profileId: string, state: PetProgressState): void {
+export function savePetProgress(
+  profileId: string,
+  state: PetProgressState,
+  options?: { silent?: boolean },
+): void {
   try {
     if (typeof window === 'undefined' || !window.localStorage) return;
     const normalized: PetProgressState = {
       growthPoints: Math.min(MAX_PET_GROWTH_POINTS, Math.max(0, Math.trunc(state.growthPoints))),
       spentStars: Math.max(0, Math.trunc(state.spentStars)),
+      updatedAt: state.updatedAt ?? new Date().toISOString(),
     };
     window.localStorage.setItem(`${PET_STATE_PREFIX}${profileId}`, JSON.stringify(normalized));
+    if (!options?.silent) {
+      notifyLocalDataChanged();
+    }
   } catch {
     // Ignore storage errors in restricted environments
   }

@@ -1,4 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
+import { assetUrl } from '../app/assets';
 import styles from './Button.module.css';
 
 export type ButtonVariant = 'primary' | 'secondary' | 'icon';
@@ -47,7 +48,12 @@ export function Button({
       {...rest}
     >
       {iconSrc ? (
-        <img src={iconSrc} alt={iconAlt} className={styles.iconImg} aria-hidden={!iconAlt} />
+        <img
+          src={assetUrl(iconSrc)}
+          alt={iconAlt}
+          className={styles.iconImg}
+          aria-hidden={!iconAlt}
+        />
       ) : null}
       {children ? <span className={styles.label}>{children}</span> : null}
     </button>

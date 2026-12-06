@@ -13,12 +13,21 @@ const ProfileSettingsSchema = z.object({
   voiceRate: z.union([z.enum(['normal', 'slow']), z.number().positive()]),
 });
 
+const PetSnapshotSchema = z.object({
+  growthPoints: z.number().int().nonnegative(),
+  spentStars: z.number().int().nonnegative(),
+  updatedAt: z.string().optional(),
+});
+
 const ProfileRecordSchema = z.object({
   id: z.string().min(1),
   name: z.string().min(1),
   avatar: z.string().min(1),
   createdAt: z.string().min(1),
   settings: ProfileSettingsSchema,
+  pet: PetSnapshotSchema.optional(),
+  updatedAt: z.string().optional(),
+  deletedAt: z.string().optional(),
 });
 
 const PracticeLevelSchema = z.enum(['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7']);
@@ -41,6 +50,7 @@ const WordProgressRecordSchema = z.object({
   wrong: z.number().int().nonnegative(),
   lastLevel: PracticeLevelSchema,
   letterErrors: z.record(z.string(), z.number().int().nonnegative()),
+  updatedAt: z.string().optional(),
 });
 
 const SessionItemRecordSchema = z
@@ -89,6 +99,7 @@ const MistakeRecordSchema = z.object({
   firstWrongAt: z.string().min(1),
   nextAsk: z.string().min(1),
   count: z.number().int().positive(),
+  updatedAt: z.string().optional(),
 });
 
 const MissionRecordSchema = z.object({
@@ -97,6 +108,7 @@ const MissionRecordSchema = z.object({
   missionId: z.string().min(1),
   doneByChild: z.boolean(),
   confirmedByParent: z.boolean(),
+  updatedAt: z.string().optional(),
 });
 
 const SerializedRecordingSchema = z.object({
@@ -250,7 +262,7 @@ export async function exportProgressBundle(
     version: 1,
     exportedAt: nowIso(),
     tables: {
-      profiles,
+      profiles: profiles.filter((p) => !p.deletedAt),
       wordProgress,
       sessions,
       rewards,

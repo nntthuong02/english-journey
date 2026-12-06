@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import {
   getPetProgress,
   MAX_PET_GROWTH_POINTS,
@@ -227,7 +228,12 @@ export function PetScreen() {
             </div>
 
             <div className={styles.walletPill} aria-label={`Bé đang có ${starsWallet} ngôi sao`}>
-              <img src="/img/ui/star.png" alt="" className={styles.starIcon} aria-hidden="true" />
+              <img
+                src={assetUrl('/img/ui/star.png')}
+                alt=""
+                className={styles.starIcon}
+                aria-hidden="true"
+              />
               <span>{starsWallet} sao</span>
             </div>
           </div>

@@ -5,6 +5,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { lockParentGate, unlockParentGate } from '../../app/parentGate';
 import { useProfileStore } from '../../app/profileStore';
 import { routes } from '../../app/router';
+import { useCloudSyncStore } from '../../cloud';
 import {
   clearAllDatabaseData,
   db,
@@ -203,5 +204,56 @@ describe('UI08 screens S08–S12 & S01 t09–t24 SVG islands', () => {
     await waitFor(async () => {
       expect(await profilesRepo.list()).toHaveLength(0);
     });
+  });
+
+  it('renders S11 cloud sync disabled, signed-out, signed-in, error, and switch-account states', async () => {
+    unlockParentGate();
+
+    useCloudSyncStore.setState({
+      configured: false,
+      user: null,
+      status: 'disabled',
+      lastSyncedAt: null,
+      error: null,
+      pendingSwitch: null,
+    });
+    const r1 = createMemoryRouter(routes, { initialEntries: ['/parent/settings'] });
+    const { unmount: u1 } = render(<RouterProvider router={r1} />);
+    expect(await screen.findByText(/Chưa bật đồng bộ đám mây/i)).toBeInTheDocument();
+    u1();
+
+    useCloudSyncStore.setState({
+      configured: true,
+      user: null,
+      status: 'signed-out',
+      lastSyncedAt: null,
+      error: 'Không có kết nối mạng. Bé vẫn học bình thường, dữ liệu sẽ đồng bộ khi có mạng.',
+      pendingSwitch: null,
+    });
+    const r2 = createMemoryRouter(routes, { initialEntries: ['/parent/settings'] });
+    const { unmount: u2 } = render(<RouterProvider router={r2} />);
+    expect(await screen.findByRole('button', { name: /Đăng nhập bằng Google/i })).toBeInTheDocument();
+    expect(screen.getByRole('alert')).toHaveTextContent(/Không có kết nối mạng/i);
+    u2();
+
+    useCloudSyncStore.setState({
+      configured: true,
+      user: {
+        uid: 'u_1',
+        email: 'parent@example.com',
+        displayName: 'Mẹ Na',
+        photoURL: null,
+      },
+      status: 'idle',
+      lastSyncedAt: '2026-12-06T06:00:00.000Z',
+      error: null,
+      pendingSwitch: null,
+    });
+    const r3 = createMemoryRouter(routes, { initialEntries: ['/parent/settings'] });
+    render(<RouterProvider router={r3} />);
+    expect(await screen.findByText('parent@example.com')).toBeInTheDocument();
+    expect(screen.getByText(/Lần đồng bộ cuối:/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Đồng bộ ngay' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Đăng xuất' })).toBeInTheDocument();
   });
 });

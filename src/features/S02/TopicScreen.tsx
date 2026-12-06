@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { IslandArtSvg } from '../../assets/placeholder';
 import { computeTopicStations, getAvailableIslandArtSrc } from '../../app/learningProgress';
 import { useProfileStore } from '../../app/profileStore';
@@ -192,7 +193,12 @@ export function TopicScreen() {
 
           <div className={styles.headerControls}>
             <div className={styles.stars} aria-label={`${totalStars} ngôi sao`}>
-              <img src="/img/ui/star.png" alt="" className={styles.starIcon} aria-hidden="true" />
+              <img
+                src={assetUrl('/img/ui/star.png')}
+                alt=""
+                className={styles.starIcon}
+                aria-hidden="true"
+              />
               <span className={styles.starCount}>{totalStars}</span>
             </div>
 

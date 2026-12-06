@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import styles from './ProfileCard.module.css';
 
 export interface ProfileCardProps {
@@ -33,7 +34,7 @@ export function ProfileCard({
             +
           </span>
         ) : (
-          <img src={avatarSrc} alt="" className={styles.avatar} aria-hidden="true" />
+          <img src={assetUrl(avatarSrc)} alt="" className={styles.avatar} aria-hidden="true" />
         )}
       </span>
       <span className={styles.name}>{name}</span>

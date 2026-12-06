@@ -8,6 +8,8 @@ REPO WRITER: NONE
 
 ## Nhật ký (mới nhất ở trên)
 
+- 2026-12-06 14:02 | ANTIGRAVITY | FB01 | DONE | Cài firebase ^13.4.0 (dynamic import), src/cloud/{firebase,auth,merge,sync}, Dexie v2 migration (updatedAt/deletedAt/pet), UI đồng bộ Google ở S11, firestore.rules, .env.example, cấu hình subpath /english-journey/ (assetUrl, 404.html, Router basename) + .github/workflows/deploy.yml; lint/30 files 173 tests/build & preview /english-journey/ (0 404)/35-35 e2e pass; Emulator & live 2-máy OAuth chưa thử; reviews/FB01-report.md
+
 - 2026-12-06 06:11 | ANTIGRAVITY | UXFLASH | DONE | Thêm công tắc "Gợi ý tiếng Việt" (mặc định bật, nhớ qua localStorage, role="switch"), hiện word.vi trên "Tap the card to flip" và hiện từ tiếng Anh bên dưới khi đã lật (chừa chỗ chống nhảy bố cục) ở 1280x800 & 390px; lint/29 files 165 tests/build/35-35 e2e + 2 ảnh pass; reviews/UXFLASH-report.md
 
 - 2026-12-06 06:06 | ANTIGRAVITY | FIXOFFLINE | DONE | Precache 571 entries (17798.97 KiB) gồm toàn bộ public/img & font trong sw.js, sửa WordImage không kẹt placeholder khi quay lại thẻ/online, sửa race test wire1.spec.ts srs-review (lỗi do test); lint/29 files 164 tests/build/e2e x2 (34/34) pass; reviews/FIXOFFLINE-report.md

@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import { AudioButton, type AudioButtonState } from './AudioButton';
 import { Button } from './Button';
 import styles from './TopBarKid.module.css';
@@ -38,7 +39,7 @@ export function TopBarKid({
       <div className={styles.left}>
         {variant === 'home' ? (
           <div className={styles.profileBadge}>
-            <img src={avatarSrc} alt={childName} className={styles.avatar} />
+            <img src={assetUrl(avatarSrc)} alt={childName} className={styles.avatar} />
             <span className={styles.childName}>{childName}</span>
           </div>
         ) : (
@@ -59,7 +60,12 @@ export function TopBarKid({
 
       <div className={styles.right}>
         <div className={styles.stars} aria-label={`${stars} ngôi sao`}>
-          <img src="/img/ui/star.png" alt="" className={styles.starIcon} aria-hidden="true" />
+          <img
+            src={assetUrl('/img/ui/star.png')}
+            alt=""
+            className={styles.starIcon}
+            aria-hidden="true"
+          />
           <span className={styles.starCount}>{stars}</span>
         </div>
 
@@ -80,7 +86,7 @@ export function TopBarKid({
               aria-label="Sổ sticker"
             >
               <img
-                src="/img/ui/sticker_album.png"
+                src={assetUrl('/img/ui/sticker_album.png')}
                 alt=""
                 className={styles.navIcon}
                 aria-hidden="true"
@@ -96,7 +102,7 @@ export function TopBarKid({
               aria-label="Khu phụ huynh"
             >
               <img
-                src="/img/ui/parent_gear.png"
+                src={assetUrl('/img/ui/parent_gear.png')}
                 alt=""
                 className={styles.navIcon}
                 aria-hidden="true"

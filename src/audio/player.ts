@@ -1,4 +1,5 @@
 import { Howl, Howler } from 'howler';
+import { assetUrl } from '../app/assets';
 
 export const TTS_DEFAULT_LANG = 'en-US';
 export const TTS_RATE_NORMAL = 0.85;
@@ -77,30 +78,8 @@ function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
 }
 
-function getBaseUrl(): string {
-  try {
-    const base = import.meta.env?.BASE_URL;
-    if (typeof base === 'string' && base.length > 0) {
-      return base.endsWith('/') ? base : `${base}/`;
-    }
-  } catch {
-    // ignore outside Vite
-  }
-  return '/';
-}
-
 function normalizeAudioPath(rawPath: string): string {
-  const trimmed = rawPath.trim();
-  if (
-    trimmed.startsWith('/') ||
-    trimmed.startsWith('http://') ||
-    trimmed.startsWith('https://') ||
-    trimmed.startsWith('blob:') ||
-    trimmed.startsWith('data:')
-  ) {
-    return trimmed;
-  }
-  return `${getBaseUrl()}${trimmed}`;
+  return assetUrl(rawPath);
 }
 
 export function resolveTtsRate(rate: AudioRateOption = 'normal'): number {

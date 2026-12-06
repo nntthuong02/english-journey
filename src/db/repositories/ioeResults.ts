@@ -1,3 +1,4 @@
+import { notifyLocalDataChanged } from '../../cloud/syncEvents';
 import { db, type KiddoDatabase } from '../dexie';
 import type { IoeResultRecord } from '../types';
 import { generateId, nowIso } from '../utils';
@@ -25,6 +26,7 @@ export function createIoeResultsRepo(database: KiddoDatabase = db) {
         completedAt: input.completedAt ?? nowIso(),
       };
       await database.ioeResults.put(record);
+      if (database === db) notifyLocalDataChanged();
       return record;
     },
 

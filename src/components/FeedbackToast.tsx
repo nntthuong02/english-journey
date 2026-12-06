@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import styles from './FeedbackToast.module.css';
 
 export type FeedbackToastVariant = 'correct' | 'try-again' | 'hint';
@@ -38,7 +39,7 @@ export function FeedbackToast({ variant, message, className }: FeedbackToastProp
       role={cfg.role}
       aria-live="polite"
     >
-      <img src={cfg.iconSrc} alt="" className={styles.icon} aria-hidden="true" />
+      <img src={assetUrl(cfg.iconSrc)} alt="" className={styles.icon} aria-hidden="true" />
       <span className={styles.text}>{message ?? cfg.message}</span>
     </div>
   );

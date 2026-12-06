@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import { IslandArtSvg } from '../assets/placeholder';
 import { WordImage } from './WordImage';
 import styles from './IslandNode.module.css';
@@ -57,7 +58,12 @@ export function IslandNode({
         </div>
 
         {state === 'done' || state === 'review-badge' ? (
-          <img src="/img/ui/star.png" alt="" className={styles.starBadge} aria-hidden="true" />
+          <img
+            src={assetUrl('/img/ui/star.png')}
+            alt=""
+            className={styles.starBadge}
+            aria-hidden="true"
+          />
         ) : null}
 
         {state === 'review-badge' && reviewCount > 0 ? (
@@ -67,7 +73,12 @@ export function IslandNode({
         ) : null}
 
         {isLocked ? (
-          <img src="/img/ui/lock.png" alt="" className={styles.lockBadge} aria-hidden="true" />
+          <img
+            src={assetUrl('/img/ui/lock.png')}
+            alt=""
+            className={styles.lockBadge}
+            aria-hidden="true"
+          />
         ) : null}
       </div>
 

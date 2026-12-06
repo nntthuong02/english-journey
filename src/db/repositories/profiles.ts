@@ -1,3 +1,4 @@
+import { notifyLocalDataChanged } from '../../cloud/syncEvents';
 import { db, type KiddoDatabase } from '../dexie';
 import type { ProfileRecord, ProfileSettings } from '../types';
 import { generateId, nowIso } from '../utils';
@@ -7,6 +8,7 @@ export interface CreateProfileInput {
   name: string;
   avatar: string;
   createdAt?: string;
+  updatedAt?: string;
   settings?: Partial<ProfileSettings>;
 }
 
@@ -18,34 +20,43 @@ export const DEFAULT_PROFILE_SETTINGS: ProfileSettings = {
 export function createProfilesRepo(database: KiddoDatabase = db) {
   return {
     async list(): Promise<ProfileRecord[]> {
+      const all = await database.profiles.orderBy('createdAt').toArray();
+      return all.filter((profile) => !profile.deletedAt);
+    },
+
+    async listAllIncludingDeleted(): Promise<ProfileRecord[]> {
       return database.profiles.orderBy('createdAt').toArray();
     },
 
     async getById(id: string): Promise<ProfileRecord | undefined> {
-      return database.profiles.get(id);
+      const row = await database.profiles.get(id);
+      return row && !row.deletedAt ? row : undefined;
     },
 
     async create(input: CreateProfileInput): Promise<ProfileRecord> {
+      const createdAt = input.createdAt ?? nowIso();
       const record: ProfileRecord = {
         id: input.id ?? generateId('prof'),
         name: input.name.trim(),
         avatar: input.avatar,
-        createdAt: input.createdAt ?? nowIso(),
+        createdAt,
+        updatedAt: input.updatedAt ?? createdAt,
         settings: {
           ...DEFAULT_PROFILE_SETTINGS,
           ...input.settings,
         },
       };
       await database.profiles.put(record);
+      if (database === db) notifyLocalDataChanged();
       return record;
     },
 
     async update(
       id: string,
-      patch: Partial<Pick<ProfileRecord, 'name' | 'avatar' | 'settings'>>,
+      patch: Partial<Pick<ProfileRecord, 'name' | 'avatar' | 'settings' | 'pet'>>,
     ): Promise<ProfileRecord | undefined> {
       const existing = await database.profiles.get(id);
-      if (!existing) {
+      if (!existing || existing.deletedAt) {
         return undefined;
       }
       const updated: ProfileRecord = {
@@ -53,8 +64,10 @@ export function createProfilesRepo(database: KiddoDatabase = db) {
         ...patch,
         name: patch.name !== undefined ? patch.name.trim() : existing.name,
         settings: patch.settings ? { ...existing.settings, ...patch.settings } : existing.settings,
+        updatedAt: nowIso(),
       };
       await database.profiles.put(updated);
+      if (database === db) notifyLocalDataChanged();
       return updated;
     },
 
@@ -63,7 +76,7 @@ export function createProfilesRepo(database: KiddoDatabase = db) {
       settingsPatch: Partial<ProfileSettings>,
     ): Promise<ProfileRecord | undefined> {
       const existing = await database.profiles.get(id);
-      if (!existing) {
+      if (!existing || existing.deletedAt) {
         return undefined;
       }
       const updated: ProfileRecord = {
@@ -72,12 +85,16 @@ export function createProfilesRepo(database: KiddoDatabase = db) {
           ...existing.settings,
           ...settingsPatch,
         },
+        updatedAt: nowIso(),
       };
       await database.profiles.put(updated);
+      if (database === db) notifyLocalDataChanged();
       return updated;
     },
 
-    async remove(id: string): Promise<void> {
+    async remove(id: string, options?: { hard?: boolean }): Promise<void> {
+      const existing = await database.profiles.get(id);
+      const deletedAt = nowIso();
       await database.transaction(
         'rw',
         [
@@ -92,7 +109,13 @@ export function createProfilesRepo(database: KiddoDatabase = db) {
         ],
         async () => {
           await Promise.all([
-            database.profiles.delete(id),
+            options?.hard || !existing
+              ? database.profiles.delete(id)
+              : database.profiles.put({
+                  ...existing,
+                  deletedAt,
+                  updatedAt: deletedAt,
+                }),
             database.wordProgress.where('profileId').equals(id).delete(),
             database.sessions.where('profileId').equals(id).delete(),
             database.recordings.where('profileId').equals(id).delete(),
@@ -103,6 +126,7 @@ export function createProfilesRepo(database: KiddoDatabase = db) {
           ]);
         },
       );
+      if (database === db) notifyLocalDataChanged();
     },
   };
 }

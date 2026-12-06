@@ -1,5 +1,6 @@
 import { useEffect, type ReactNode } from 'react';
 import { setupIOSAudioUnlock } from '../audio';
+import { initCloudSync } from '../cloud';
 import { ErrorBoundary } from './ErrorBoundary';
 
 interface ProvidersProps {
@@ -8,7 +9,12 @@ interface ProvidersProps {
 
 export function Providers({ children }: ProvidersProps) {
   useEffect(() => {
-    return setupIOSAudioUnlock();
+    const cleanupAudio = setupIOSAudioUnlock();
+    const cleanupCloud = initCloudSync();
+    return () => {
+      cleanupAudio();
+      cleanupCloud();
+    };
   }, []);
 
   return <ErrorBoundary>{children}</ErrorBoundary>;

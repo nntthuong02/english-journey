@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { assetUrl } from '../../app/assets';
 import { AudioButton, ProgressBar, type AudioButtonState } from '../../components';
 import styles from './LessonHeader.module.css';
 
@@ -41,7 +42,7 @@ export function LessonHeader({
           aria-label={backAriaLabel}
         >
           <img
-            src="/img/ui/arrow_right.png"
+            src={assetUrl('/img/ui/arrow_right.png')}
             alt=""
             className={styles.backIcon}
             aria-hidden="true"

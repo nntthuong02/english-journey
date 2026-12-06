@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { useProfileStore } from '../../app/profileStore';
 import { completeStudySession, resolveProfileVoiceRate } from '../../app/studySessionHelpers';
 import { StorySceneSvg } from '../../assets/placeholder';
@@ -466,7 +467,7 @@ export function RetellScreen() {
                             aria-pressed={active}
                           >
                             <img
-                              src="/img/ui/star.png"
+                              src={assetUrl('/img/ui/star.png')}
                               alt=""
                               className={styles.starImg}
                               aria-hidden="true"

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { getWordImageSrc } from '../../app/learningProgress';
 import { useProfileStore } from '../../app/profileStore';
 import { resolveProfileVoiceRate } from '../../app/studySessionHelpers';
@@ -282,7 +283,7 @@ export function StoryQuizScreen() {
                   </span>
                   {cardState === 'correct' ? (
                     <img
-                      src="/img/ui/check.png"
+                      src={assetUrl('/img/ui/check.png')}
                       alt=""
                       className={styles.resultIcon}
                       aria-hidden="true"

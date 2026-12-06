@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { useProfileStore } from '../../app/profileStore';
 import { StickerBadgeSvg } from '../../assets/placeholder';
 import { player } from '../../audio';
@@ -105,7 +106,11 @@ export function SessionDoneScreen() {
           <div className={styles.rewardsGrid}>
             <article className={styles.rewardCard} aria-label="Phần thưởng ngôi sao">
               <div className={styles.artworkWrap}>
-                <img src="/img/ui/star.png" alt="Ngôi sao phần thưởng" className={styles.starImg} />
+                <img
+                  src={assetUrl('/img/ui/star.png')}
+                  alt="Ngôi sao phần thưởng"
+                  className={styles.starImg}
+                />
               </div>
               <h3 className={styles.cardTitle} lang="en">
                 {earnedStars > 1 ? `You earned ${earnedStars} stars!` : 'You earned a star!'}

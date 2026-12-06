@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import { WordImage } from './WordImage';
 import styles from './PictureCard.module.css';
 
@@ -42,7 +43,7 @@ export function PictureCard({
         </span>
       ) : null}
       {state === 'correct' ? (
-        <img src="/img/ui/check.png" alt="" className={styles.badge} aria-hidden="true" />
+        <img src={assetUrl('/img/ui/check.png')} alt="" className={styles.badge} aria-hidden="true" />
       ) : null}
       {state === 'wrong' ? (
         <span className={styles.wrongBadge} aria-hidden="true">

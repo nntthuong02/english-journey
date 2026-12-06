@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { appendIoeAttempts } from '../../app/ioeState';
 import { useProfileStore } from '../../app/profileStore';
 import { resolveProfileVoiceRate } from '../../app/studySessionHelpers';
@@ -192,7 +193,12 @@ export function IoeExamScreen() {
               onClick={() => navigate('/ioe?state=unlocked')}
               aria-label="Quay lại IOE Hub"
             >
-              <img src="/img/ui/arrow_right.png" alt="" className={styles.backIcon} aria-hidden="true" />
+              <img
+                src={assetUrl('/img/ui/arrow_right.png')}
+                alt=""
+                className={styles.backIcon}
+                aria-hidden="true"
+              />
               <span className={styles.backLabel} aria-hidden="true">
                 Quay lại
               </span>

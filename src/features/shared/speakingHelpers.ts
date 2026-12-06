@@ -1,3 +1,5 @@
+import { notifyLocalDataChanged } from '../../cloud/syncEvents';
+import type { CloudVideoRecord } from '../../cloud/types';
 import {
   getShowAndTellById,
   getShowAndTellByTopic,
@@ -126,7 +128,7 @@ export const SAMPLE_VIDEOS: readonly VideoItem[] = [
   },
 ];
 
-export function loadCustomVideos(): VideoItem[] {
+export function loadCustomVideosRaw(): CloudVideoRecord[] {
   if (typeof window === 'undefined' || !window.localStorage) {
     return [];
   }
@@ -134,23 +136,44 @@ export function loadCustomVideos(): VideoItem[] {
     const raw = window.localStorage.getItem(CUSTOM_VIDEOS_STORAGE_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw) as unknown;
-    return Array.isArray(parsed) ? (parsed as VideoItem[]) : [];
+    return Array.isArray(parsed) ? (parsed as CloudVideoRecord[]) : [];
   } catch {
     return [];
   }
 }
 
-export function saveCustomVideo(video: VideoItem): VideoItem[] {
-  const existing = loadCustomVideos().filter((item) => item.id !== video.id);
-  const next = [video, ...existing];
-  if (typeof window !== 'undefined' && window.localStorage) {
-    try {
-      window.localStorage.setItem(CUSTOM_VIDEOS_STORAGE_KEY, JSON.stringify(next));
-    } catch {
-      // ignore storage quota errors
-    }
+export function loadCustomVideos(): VideoItem[] {
+  return loadCustomVideosRaw().filter((item) => !item.deletedAt);
+}
+
+export function replaceCustomVideos(videos: readonly CloudVideoRecord[]): void {
+  if (typeof window === 'undefined' || !window.localStorage) return;
+  try {
+    window.localStorage.setItem(CUSTOM_VIDEOS_STORAGE_KEY, JSON.stringify(videos));
+  } catch {
+    // ignore storage quota errors
   }
-  return next;
+}
+
+export function clearCustomVideos(): void {
+  if (typeof window === 'undefined' || !window.localStorage) return;
+  try {
+    window.localStorage.removeItem(CUSTOM_VIDEOS_STORAGE_KEY);
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export function saveCustomVideo(video: VideoItem): VideoItem[] {
+  const stamped: CloudVideoRecord = {
+    ...video,
+    updatedAt: new Date().toISOString(),
+  };
+  const existing = loadCustomVideosRaw().filter((item) => item.id !== video.id);
+  const next = [stamped, ...existing];
+  replaceCustomVideos(next);
+  notifyLocalDataChanged();
+  return next.filter((item) => !item.deletedAt);
 }
 
 export function resolveVideos(options?: { includeSamples?: boolean }): VideoItem[] {

@@ -1,3 +1,4 @@
+import { assetUrl } from '../../app/assets';
 import { decodeUtf8Mojibake } from '../../content/textEncoding';
 import type { IoeAnswerInput, IoeExamScoreReport, IoeExercise, IoeQuestionType } from '../../ioe';
 
@@ -124,7 +125,7 @@ export function resolveStaticAssetPath(rawPath: string | null): string | null {
   if (!rawPath) return null;
   const trimmed = rawPath.trim();
   if (!trimmed) return null;
-  return trimmed.startsWith('/') ? trimmed : `/${trimmed}`;
+  return assetUrl(trimmed);
 }
 
 export function extractWordSlugFromAssetPath(rawPath: string | null): string | null {

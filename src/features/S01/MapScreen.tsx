@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { computeMapProgress, getAvailableIslandArtSrc } from '../../app/learningProgress';
 import { useProfileStore } from '../../app/profileStore';
 import { AppMenuIconSvg, ParentShieldSvg, type AppMenuIconId } from '../../assets/placeholder';
@@ -179,10 +180,24 @@ const QUICK_MENU_IDS = new Set([
 
 function renderMenuIcon(icon: AppMenuEntry['icon'], className?: string) {
   if (icon === 'review') {
-    return <img src="/img/ui/review_cards.png" alt="" className={className} aria-hidden="true" />;
+    return (
+      <img
+        src={assetUrl('/img/ui/review_cards.png')}
+        alt=""
+        className={className}
+        aria-hidden="true"
+      />
+    );
   }
   if (icon === 'stickers') {
-    return <img src="/img/ui/sticker_album.png" alt="" className={className} aria-hidden="true" />;
+    return (
+      <img
+        src={assetUrl('/img/ui/sticker_album.png')}
+        alt=""
+        className={className}
+        aria-hidden="true"
+      />
+    );
   }
   if (icon === 'parent') {
     return <ParentShieldSvg className={className} />;

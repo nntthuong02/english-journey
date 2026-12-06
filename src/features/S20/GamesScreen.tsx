@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { getWordImageSrc } from '../../app/learningProgress';
 import { useProfileStore } from '../../app/profileStore';
 import { resolveProfileVoiceRate } from '../../app/studySessionHelpers';
@@ -616,7 +617,12 @@ export function GamesScreen() {
                         {label}
                       </span>
                       {isMarked ? (
-                        <img src="/img/ui/star.png" alt="" className={styles.bingoStar} aria-hidden="true" />
+                        <img
+                          src={assetUrl('/img/ui/star.png')}
+                          alt=""
+                          className={styles.bingoStar}
+                          aria-hidden="true"
+                        />
                       ) : null}
                     </button>
                   );

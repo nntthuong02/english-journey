@@ -9,12 +9,21 @@ export interface ProfileSettings {
   voiceRate: VoiceRateSetting;
 }
 
+export interface PetSnapshot {
+  growthPoints: number;
+  spentStars: number;
+  updatedAt?: string;
+}
+
 export interface ProfileRecord {
   id: string;
   name: string;
   avatar: string;
   createdAt: string;
   settings: ProfileSettings;
+  pet?: PetSnapshot;
+  updatedAt?: string;
+  deletedAt?: string;
 }
 
 export type LeitnerBox = 1 | 2 | 3 | 4 | 5;
@@ -31,6 +40,7 @@ export interface WordProgressRecord {
   wrong: number;
   lastLevel: PracticeLevel;
   letterErrors: Record<string, number>;
+  updatedAt?: string;
 }
 
 export type SessionType =
@@ -97,6 +107,7 @@ export interface MistakeRecord {
   firstWrongAt: string;
   nextAsk: string;
   count: number;
+  updatedAt?: string;
 }
 
 export interface MissionRecord {
@@ -105,6 +116,7 @@ export interface MissionRecord {
   missionId: string;
   doneByChild: boolean;
   confirmedByParent: boolean;
+  updatedAt?: string;
 }
 
 export interface SerializedRecording {

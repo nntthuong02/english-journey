@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import styles from './StationNode.module.css';
 
 export type StationNodeState = 'locked' | 'open' | 'done' | 'today';
@@ -41,7 +42,7 @@ export function StationNode({
     >
       <span className={styles.circleRing}>
         <span className={styles.circle}>
-          <img src={resolvedIcon} alt="" className={styles.icon} aria-hidden="true" />
+          <img src={assetUrl(resolvedIcon)} alt="" className={styles.icon} aria-hidden="true" />
         </span>
       </span>
       <span className={styles.namePill} lang="en">

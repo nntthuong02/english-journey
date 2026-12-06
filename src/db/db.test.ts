@@ -1,4 +1,5 @@
 import { Blob as NodeBlob } from 'node:buffer';
+import Dexie from 'dexie';
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb';
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import {
@@ -264,5 +265,107 @@ describe('Dexie schema and repositories', () => {
     expect(mergeResult.mode).toBe('merge');
     expect(mergeResult.counts.profiles).toBe(1);
     expect(await profiles.list()).toHaveLength(2);
+  });
+
+  it('migrates Dexie v1 records to v2 without losing data and backfills updatedAt', async () => {
+    const idbFactory = new IDBFactory();
+    const dbName = `kiddo_mig_v1_v2_${Date.now()}`;
+
+    // Create and populate v1 database (without updatedAt fields)
+    const v1 = new Dexie(dbName, { indexedDB: idbFactory, IDBKeyRange });
+    v1.version(1).stores({
+      profiles: 'id, createdAt',
+      wordProgress: '[profileId+wordId], profileId, [profileId+due], [profileId+box]',
+      sessions: 'id, profileId, [profileId+topicId], startedAt',
+      recordings: 'id, profileId, [profileId+kind], [profileId+refId], createdAt',
+      rewards: '[profileId+stickerId], profileId, earnedAt',
+      ioeResults: 'id, profileId, examId, completedAt',
+      mistakes: '[profileId+questionKey], profileId, nextAsk',
+      missions: '[profileId+date], profileId, date',
+    });
+    await v1.open();
+    await v1.table('profiles').put({
+      id: 'p_old',
+      name: 'Bé Cũ',
+      avatar: '/img/ui/avatar_kid.png',
+      createdAt: '2026-11-01T08:00:00.000Z',
+      settings: { dailyLimitMin: 20, voiceRate: 'normal' },
+    });
+    await v1.table('wordProgress').put({
+      profileId: 'p_old',
+      wordId: 'apple',
+      box: 2,
+      due: '2026-12-01',
+      seen: 3,
+      correct: 2,
+      wrong: 1,
+      lastLevel: 'L2',
+      letterErrors: { a: 1 },
+    });
+    await v1.table('sessions').put({
+      id: 'sess_old',
+      profileId: 'p_old',
+      type: 'practice',
+      topicId: 't01',
+      startedAt: '2026-11-02T08:00:00.000Z',
+      endedAt: '2026-11-02T08:05:00.000Z',
+      stars: 3,
+      items: [{ wordId: 'apple', level: 'L2', correct: true }],
+    });
+    await v1.table('rewards').put({
+      profileId: 'p_old',
+      stickerId: 't01',
+      earnedAt: '2026-11-02T08:05:00.000Z',
+    });
+    await v1.table('mistakes').put({
+      profileId: 'p_old',
+      questionKey: 'q06_01',
+      firstWrongAt: '2026-11-02T09:00:00.000Z',
+      nextAsk: '2026-11-03',
+      count: 2,
+    });
+    await v1.table('missions').put({
+      profileId: 'p_old',
+      date: '2026-11-02',
+      missionId: 'm1',
+      doneByChild: true,
+      confirmedByParent: false,
+    });
+    await v1.table('recordings').put({
+      id: 'rec_old',
+      profileId: 'p_old',
+      kind: 'card',
+      refId: 'apple',
+      blob: new Blob(['old-audio'], { type: 'audio/webm' }),
+      createdAt: '2026-11-02T08:01:00.000Z',
+      parentStars: 2,
+    });
+    v1.close();
+
+    // Re-open using v2 KiddoDatabase
+    const v2 = createDatabase(dbName, { indexedDB: idbFactory, IDBKeyRange });
+    await v2.open();
+
+    const migratedProfile = await v2.profiles.get('p_old');
+    expect(migratedProfile?.name).toBe('Bé Cũ');
+    expect(migratedProfile?.updatedAt).toBe('2026-11-01T08:00:00.000Z');
+
+    const migratedWord = await v2.wordProgress.get(['p_old', 'apple']);
+    expect(migratedWord?.seen).toBe(3);
+    expect(migratedWord?.updatedAt).toBe('2026-12-01T00:00:00.000Z');
+
+    const migratedMistake = await v2.mistakes.get(['p_old', 'q06_01']);
+    expect(migratedMistake?.count).toBe(2);
+    expect(migratedMistake?.updatedAt).toBe('2026-11-02T09:00:00.000Z');
+
+    const migratedMission = await v2.missions.get(['p_old', '2026-11-02']);
+    expect(migratedMission?.doneByChild).toBe(true);
+    expect(migratedMission?.updatedAt).toBe('2026-11-02T00:00:00.000Z');
+
+    expect(await v2.sessions.get('sess_old')).toBeDefined();
+    expect(await v2.rewards.get(['p_old', 't01'])).toBeDefined();
+    expect((await v2.recordings.get('rec_old'))?.blob.size).toBe(9);
+
+    await v2.delete();
   });
 });

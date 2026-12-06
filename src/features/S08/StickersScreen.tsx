@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { StickerBadgeSvg } from '../../assets/placeholder';
 import { useProfileStore } from '../../app/profileStore';
 import { player } from '../../audio';
@@ -291,14 +292,14 @@ export function StickersScreen() {
                         </div>
                         {!isEarned ? (
                           <img
-                            src="/img/ui/lock.png"
+                            src={assetUrl('/img/ui/lock.png')}
                             alt=""
                             className={styles.lockIcon}
                             aria-hidden="true"
                           />
                         ) : (
                           <img
-                            src="/img/ui/star.png"
+                            src={assetUrl('/img/ui/star.png')}
                             alt=""
                             className={styles.earnedStarIcon}
                             aria-hidden="true"

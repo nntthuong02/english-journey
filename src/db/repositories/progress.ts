@@ -1,5 +1,6 @@
 import { db, type KiddoDatabase } from '../dexie';
 import type { LeitnerBox, PracticeLevel, WordProgressRecord } from '../types';
+import { nowIso } from '../utils';
 
 export interface RecordWordAttemptInput {
   profileId: string;
@@ -18,12 +19,19 @@ export function createProgressRepo(database: KiddoDatabase = db) {
     },
 
     async upsert(record: WordProgressRecord): Promise<WordProgressRecord> {
-      await database.wordProgress.put(record);
-      return record;
+      const stamped: WordProgressRecord = {
+        ...record,
+        updatedAt: record.updatedAt ?? nowIso(),
+      };
+      await database.wordProgress.put(stamped);
+      return stamped;
     },
 
     async putMany(records: WordProgressRecord[]): Promise<void> {
-      await database.wordProgress.bulkPut(records);
+      const timestamp = nowIso();
+      await database.wordProgress.bulkPut(
+        records.map((r) => ({ ...r, updatedAt: r.updatedAt ?? timestamp })),
+      );
     },
 
     async listByProfile(profileId: string): Promise<WordProgressRecord[]> {
@@ -68,6 +76,7 @@ export function createProgressRepo(database: KiddoDatabase = db) {
         wrong: (existing?.wrong ?? 0) + (input.correct ? 0 : 1),
         lastLevel: input.level,
         letterErrors,
+        updatedAt: nowIso(),
       };
 
       await database.wordProgress.put(next);

@@ -3,7 +3,7 @@
   width: 100%;
   background:
     linear-gradient(180deg, rgba(255, 249, 236, 0.25) 0%, #fff9ec 240px),
-    url('/img/sea_sky.png') center top / 100% auto no-repeat;
+    var(--sea-sky-bg, none) center top / 100% auto no-repeat;
   background-color: var(--color-bg);
   padding: var(--space-16) var(--margin-desktop) var(--space-32);
 }

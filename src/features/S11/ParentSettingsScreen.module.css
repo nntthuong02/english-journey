@@ -3,9 +3,9 @@
   width: 100%;
   background:
     linear-gradient(180deg, rgba(255, 249, 236, 0.25) 0%, #fff9ec 240px),
-    url('/img/sea_sky.png') center top / 100% auto no-repeat;
+    var(--sea-sky-bg, none) center top / 100% auto no-repeat;
   background-color: var(--color-bg);
-  padding: var(--space-16) var(--margin-desktop) var(--space-32);
+  padding: var(--space-12) var(--margin-desktop) var(--space-24);
 }
 
 .container {
@@ -14,7 +14,7 @@
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: var(--space-16);
+  gap: var(--space-12);
 }
 
 .toastWrap {
@@ -23,9 +23,9 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-16);
-  align-items: start;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-12);
+  align-items: stretch;
 }
 
 .card {
@@ -33,10 +33,10 @@
   border-radius: var(--radius-card);
   border: 2px solid rgba(91, 100, 120, 0.24);
   box-shadow: var(--shadow-card);
-  padding: var(--space-24);
+  padding: var(--space-16);
   display: flex;
   flex-direction: column;
-  gap: var(--space-16);
+  gap: var(--space-12);
 }
 
 .dangerCard {
@@ -48,15 +48,15 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-12);
+  gap: var(--space-8);
   flex-wrap: wrap;
 }
 
 .cardTitle {
   margin: 0;
   font-family: var(--font-title);
-  font-size: 24px;
-  line-height: 30px;
+  font-size: 21px;
+  line-height: 27px;
   font-weight: 800;
   color: var(--color-text);
 }
@@ -71,14 +71,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-12);
+  gap: var(--space-8);
   flex-wrap: wrap;
 }
 
 .settingLabel {
   font-family: var(--font-ui);
-  font-size: 17px;
-  line-height: 24px;
+  font-size: 16px;
+  line-height: 22px;
   font-weight: 700;
   color: var(--color-text);
 }
@@ -108,15 +108,15 @@
 }
 
 .pillBtn {
-  min-height: 48px;
-  padding: var(--space-8) var(--space-16);
+  min-height: 44px;
+  padding: 6px 14px;
   border-radius: var(--radius-pill);
   border: 2px solid rgba(47, 128, 237, 0.28);
   background-color: #f6f9ff;
   color: var(--color-text);
   font-family: var(--font-ui);
-  font-size: 16px;
-  line-height: 22px;
+  font-size: 15px;
+  line-height: 20px;
   font-weight: 700;
   cursor: pointer;
   transition:
@@ -143,8 +143,8 @@
 .mutedText {
   margin: 0;
   font-family: var(--font-body);
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 15px;
+  line-height: 22px;
   color: var(--color-text-muted);
 }
 
@@ -168,7 +168,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-12);
+  gap: var(--space-8);
   padding: var(--space-8) var(--space-12);
   border-radius: var(--radius-sm);
   background-color: #f6f9ff;
@@ -178,13 +178,13 @@
 .profileLeft {
   display: flex;
   align-items: center;
-  gap: var(--space-12);
+  gap: var(--space-8);
   min-width: 0;
 }
 
 .profileAvatar {
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   border-radius: var(--radius-pill);
   object-fit: cover;
   border: 2px solid var(--color-primary);
@@ -199,8 +199,8 @@
 
 .profileName {
   font-family: var(--font-title);
-  font-size: 20px;
-  line-height: 26px;
+  font-size: 18px;
+  line-height: 24px;
   font-weight: 800;
   color: var(--color-text);
 }
@@ -220,13 +220,13 @@
 }
 
 .renameInput {
-  width: 160px;
-  min-height: 48px;
-  padding: 6px 12px;
+  width: 140px;
+  min-height: 44px;
+  padding: 6px 10px;
   border-radius: var(--radius-sm);
   border: 2px solid var(--color-primary);
   font-family: var(--font-ui);
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--color-text);
 }
@@ -234,13 +234,13 @@
 .profileActions {
   display: flex;
   align-items: center;
-  gap: var(--space-8);
+  gap: var(--space-4);
   flex-wrap: wrap;
 }
 
 .textBtn,
 .dangerLinkBtn {
-  min-height: 48px;
+  min-height: 44px;
   padding: 6px 12px;
   border-radius: var(--radius-pill);
   border: none;
@@ -267,10 +267,137 @@
   background-color: #fdeaea;
 }
 
+.googleBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: 2px solid rgba(91, 100, 120, 0.35);
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+}
+
+.googleBtn:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  background-color: #f6f9ff;
+}
+
+.googleBtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.googleIcon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.cloudBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.cloudAccountBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-12);
+  border-radius: var(--radius-sm);
+  background-color: #f6f9ff;
+  flex-wrap: wrap;
+}
+
+.cloudAccountMeta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cloudAccountName {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.cloudAccountEmail {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--color-text-muted);
+  word-break: break-word;
+}
+
+.cloudStatusPill {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background-color: #e7f8ef;
+  color: #166534;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cloudSyncTime {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-text-muted);
+}
+
+.cloudErrorBox {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background-color: #fdeaea;
+  border: 1.5px solid rgba(235, 87, 87, 0.45);
+  color: #b42323;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+.cloudDeleteCheck {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background-color: #fff5f5;
+  border: 1.5px solid rgba(235, 87, 87, 0.35);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.cloudDeleteCheck input {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
 .actionRow {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-12);
+  gap: var(--space-8);
 }
 
 .hiddenFileInput {
@@ -278,15 +405,15 @@
 }
 
 .dangerOutlineBtn {
-  min-height: 52px;
-  padding: var(--space-8) var(--space-24);
+  min-height: 48px;
+  padding: var(--space-8) var(--space-16);
   border-radius: var(--radius-pill);
   border: 2px solid var(--color-error);
   background-color: var(--color-surface);
   color: #b42323;
   font-family: var(--font-ui);
-  font-size: 17px;
-  line-height: 24px;
+  font-size: 16px;
+  line-height: 22px;
   font-weight: 700;
   cursor: pointer;
   box-shadow: var(--shadow-card);
@@ -338,12 +465,18 @@
   color: var(--color-text-muted);
 }
 
-.confirmActions {
+.confirmActions,
+.switchActions {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: var(--space-12);
   padding-top: var(--space-8);
+}
+
+.switchActions {
+  flex-direction: column;
+  align-items: stretch;
 }
 
 .dangerSolidBtn {
@@ -371,9 +504,9 @@
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -382,13 +515,12 @@
     padding: var(--space-12) var(--margin-mobile) var(--space-24);
   }
 
-  .card {
-    padding: var(--space-16);
+  .grid {
+    grid-template-columns: 1fr;
   }
 
-  .cardTitle {
-    font-size: 21px;
-    line-height: 27px;
+  .card {
+    padding: var(--space-16);
   }
 
   .confirmModal {

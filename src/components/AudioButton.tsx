@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import styles from './AudioButton.module.css';
 
 export type AudioButtonMode = 'normal' | 'slow';
@@ -57,7 +58,7 @@ export function AudioButton({
       aria-label={ariaLabel ?? meta.defaultLabel}
       aria-pressed={isPlaying}
     >
-      <img src={meta.src} alt="" className={styles.icon} aria-hidden="true" />
+      <img src={assetUrl(meta.src)} alt="" className={styles.icon} aria-hidden="true" />
       {label ? (
         <span className={styles.label} aria-hidden="true">
           {label}

@@ -10,7 +10,7 @@
       #0ea6d2 780px,
       #0b8db8 100%
     ),
-    url('/img/sea_sky.png');
+    var(--sea-sky-bg, none);
   background-position:
     center top,
     center top;

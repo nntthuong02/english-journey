@@ -17,14 +17,19 @@ export function createMistakesRepo(database: KiddoDatabase = db) {
         firstWrongAt: existing?.firstWrongAt ?? atIso,
         nextAsk,
         count: (existing?.count ?? 0) + 1,
+        updatedAt: atIso,
       };
       await database.mistakes.put(record);
       return record;
     },
 
     async save(record: MistakeRecord): Promise<MistakeRecord> {
-      await database.mistakes.put(record);
-      return record;
+      const stamped: MistakeRecord = {
+        ...record,
+        updatedAt: record.updatedAt ?? nowIso(),
+      };
+      await database.mistakes.put(stamped);
+      return stamped;
     },
 
     async markResolved(profileId: string, questionKey: string): Promise<void> {

@@ -1,3 +1,4 @@
+import { notifyLocalDataChanged } from '../../cloud/syncEvents';
 import { db, type KiddoDatabase } from '../dexie';
 import type { SessionItemRecord, SessionRecord, SessionType } from '../types';
 import { generateId, nowIso } from '../utils';
@@ -33,6 +34,9 @@ export function createSessionsRepo(database: KiddoDatabase = db) {
         items: input.items ?? [],
       };
       await database.sessions.put(record);
+      if (database === db && record.endedAt !== null) {
+        notifyLocalDataChanged();
+      }
       return record;
     },
 
@@ -48,6 +52,9 @@ export function createSessionsRepo(database: KiddoDatabase = db) {
         items: patch.items,
       };
       await database.sessions.put(updated);
+      if (database === db) {
+        notifyLocalDataChanged();
+      }
       return updated;
     },
 

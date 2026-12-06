@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { assetUrl } from '../app/assets';
 import { Button } from './Button';
 import styles from './RewardModal.module.css';
 
@@ -68,7 +69,7 @@ export function RewardModal({
       aria-modal={inline ? undefined : true}
       aria-label={headingText}
     >
-      <img src={imgSrc} alt={meta.alt} className={styles.artwork} />
+      <img src={assetUrl(imgSrc)} alt={meta.alt} className={styles.artwork} />
       <h3 className={styles.title}>{headingText}</h3>
       {subtitle ? <p className={styles.subtitle}>{subtitle}</p> : null}
       <Button variant="primary" onClick={onContinue}>

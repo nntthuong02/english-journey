@@ -1,4 +1,5 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { ClockBadgeSvg } from '../../assets/placeholder';
 import { Button } from '../../components';
 import styles from './ParentHeader.module.css';
@@ -34,7 +35,9 @@ export function ParentHeader({
           <div className={styles.titleWrap}>
             <h1 className={styles.title}>Khu vực phụ huynh</h1>
             <div className={styles.childChip}>
-              {childName ? <img src={avatarSrc} alt={childName} className={styles.avatar} /> : null}
+              {childName ? (
+                <img src={assetUrl(avatarSrc)} alt={childName} className={styles.avatar} />
+              ) : null}
               <span className={styles.childName}>{displayChildLabel}</span>
             </div>
           </div>

@@ -1,4 +1,5 @@
 import type { IslandNodeState, StationNodeState } from '../components';
+import { assetUrl } from './assets';
 import type { Topic, Word } from '../content/types';
 import type { SessionRecord, WordProgressRecord } from '../db/types';
 import { toIsoDate } from '../srs/leitner';
@@ -7,7 +8,7 @@ const AVAILABLE_ISLAND_ART = new Set(['t01', 't02', 't03', 't04', 't05', 't06', 
 
 export function getAvailableIslandArtSrc(topicId: string): string | null {
   const normalized = topicId.toLowerCase();
-  return AVAILABLE_ISLAND_ART.has(normalized) ? `/img/islands/${normalized}.png` : null;
+  return AVAILABLE_ISLAND_ART.has(normalized) ? assetUrl(`/img/islands/${normalized}.png`) : null;
 }
 
 /**
@@ -19,7 +20,7 @@ export function getWordImageSrc(word: Pick<Word, 'id' | 'image'>): string | null
     return null;
   }
   const fileName = (word.image.file ?? word.id).trim();
-  return fileName ? `/img/words/${fileName}.webp` : null;
+  return fileName ? assetUrl(`/img/words/${fileName}.webp`) : null;
 }
 
 export interface IslandProgressSummary {
@@ -247,7 +248,7 @@ export function computeTopicStations(
     },
   ];
 
-  const todayIcon = getAvailableIslandArtSrc(topicId) ?? '/img/ui/play_today.png';
+  const todayIcon = getAvailableIslandArtSrc(topicId) ?? assetUrl('/img/ui/play_today.png');
   let assignedToday = false;
   let completedCount = 0;
 

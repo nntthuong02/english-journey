@@ -1,5 +1,6 @@
 import { useEffect, useId, useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { PROFILE_AVATARS, useProfileStore } from '../../app/profileStore';
 import { player } from '../../audio';
 import { AudioButton, Button, Mascot, ProfileCard, type AudioButtonState } from '../../components';
@@ -161,7 +162,7 @@ export function ProfileSelectScreen() {
                       aria-label={avatar.label}
                     >
                       <img
-                        src={avatar.src}
+                        src={assetUrl(avatar.src)}
                         alt=""
                         className={styles.avatarImg}
                         aria-hidden="true"

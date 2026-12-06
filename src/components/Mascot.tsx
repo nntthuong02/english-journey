@@ -1,3 +1,4 @@
+import { assetUrl } from '../app/assets';
 import styles from './Mascot.module.css';
 
 export type MascotPose = 'hello' | 'cheer' | 'hint' | 'sad-soft' | 'sleep';
@@ -25,7 +26,7 @@ export function Mascot({ pose = 'hello', size = 'md', speech, alt, className }: 
   return (
     <figure className={`${styles.wrap} ${styles[size]} ${className ?? ''}`.trim()}>
       {speech ? <figcaption className={styles.speech}>{speech}</figcaption> : null}
-      <img src={asset.src} alt={alt ?? asset.alt} className={styles.img} />
+      <img src={assetUrl(asset.src)} alt={alt ?? asset.alt} className={styles.img} />
     </figure>
   );
 }

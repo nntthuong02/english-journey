@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { useProfileStore } from '../../app/profileStore';
 import { resolveProfileVoiceRate } from '../../app/studySessionHelpers';
 import { getTodayStudySeconds } from '../../app/studyTimer';
@@ -561,7 +562,7 @@ export function ParentOverviewScreen() {
                                   aria-pressed={active}
                                 >
                                   <img
-                                    src="/img/ui/star.png"
+                                    src={assetUrl('/img/ui/star.png')}
                                     alt=""
                                     className={styles.rateStarImg}
                                     aria-hidden="true"

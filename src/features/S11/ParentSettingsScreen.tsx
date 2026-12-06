@@ -1,9 +1,18 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
+import { assetUrl } from '../../app/assets';
 import { clearIoeAttempts } from '../../app/ioeState';
 import { clearPetProgress } from '../../app/petState';
 import { useProfileStore } from '../../app/profileStore';
 import { clearStudyTimers } from '../../app/studyTimer';
+import {
+  clearCloudAndOrLocal,
+  resolveAccountSwitch,
+  signInParentGoogle,
+  signOutParentGoogle,
+  syncNow,
+  useCloudSyncStore,
+} from '../../cloud';
 import { Button, FeedbackToast } from '../../components';
 import {
   clearAllDatabaseData,
@@ -18,6 +27,19 @@ import styles from './ParentSettingsScreen.module.css';
 
 const LIMIT_OPTIONS = [10, 15, 20, 30] as const;
 
+function formatLastSynced(iso: string | null): string {
+  if (!iso) return 'Chưa đồng bộ lần nào';
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return 'Chưa rõ';
+  return date.toLocaleString('vi-VN', {
+    hour: '2-digit',
+    minute: '2-digit',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+  });
+}
+
 export function ParentSettingsScreen() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
@@ -28,6 +50,13 @@ export function ParentSettingsScreen() {
   const hydrate = useProfileStore((s) => s.hydrate);
   const selectProfile = useProfileStore((s) => s.selectProfile);
   const clearActiveProfile = useProfileStore((s) => s.clearActiveProfile);
+
+  const cloudConfigured = useCloudSyncStore((s) => s.configured);
+  const cloudUser = useCloudSyncStore((s) => s.user);
+  const cloudStatus = useCloudSyncStore((s) => s.status);
+  const cloudLastSyncedAt = useCloudSyncStore((s) => s.lastSyncedAt);
+  const cloudError = useCloudSyncStore((s) => s.error);
+  const pendingSwitch = useCloudSyncStore((s) => s.pendingSwitch);
 
   const [dailyLimitMin, setDailyLimitMin] = useState<number>(20);
   const [voiceRate, setVoiceRate] = useState<'normal' | 'slow'>('normal');
@@ -42,6 +71,7 @@ export function ParentSettingsScreen() {
       : null,
   );
   const [showDeleteConfirm, setShowDeleteConfirm] = useState(() => stateParam === 'confirm-delete');
+  const [deleteCloudToo, setDeleteCloudToo] = useState(false);
   const [busy, setBusy] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -164,6 +194,7 @@ export function ParentSettingsScreen() {
   const handleConfirmClearAll = async () => {
     setBusy(true);
     try {
+      await clearCloudAndOrLocal({ includeCloud: Boolean(cloudUser && deleteCloudToo) });
       await clearAllDatabaseData(db);
       clearStudyTimers();
       clearPetProgress();
@@ -171,12 +202,58 @@ export function ParentSettingsScreen() {
       clearActiveProfile();
       await hydrate();
       setShowDeleteConfirm(false);
+      setDeleteCloudToo(false);
       setStatusToast({
         variant: 'hint',
-        message: 'Đã xoá toàn bộ dữ liệu học tập trên thiết bị này.',
+        message:
+          cloudUser && deleteCloudToo
+            ? 'Đã xoá toàn bộ dữ liệu trên máy và bản sao lưu trên đám mây.'
+            : 'Đã xoá toàn bộ dữ liệu học tập trên thiết bị này.',
+      });
+    } catch {
+      setStatusToast({
+        variant: 'try-again',
+        message: 'Không thể xoá dữ liệu đám mây lúc này. Vui lòng kiểm tra kết nối mạng.',
       });
     } finally {
       setBusy(false);
+    }
+  };
+
+  const handleGoogleSignIn = async () => {
+    const ok = await signInParentGoogle();
+    if (ok) {
+      setStatusToast({ variant: 'correct', message: 'Đã đăng nhập Google và đồng bộ tiến độ!' });
+    }
+  };
+
+  const handleSyncNow = async () => {
+    const ok = await syncNow();
+    if (ok) {
+      setStatusToast({ variant: 'correct', message: 'Đã đồng bộ dữ liệu lên đám mây!' });
+    }
+  };
+
+  const handleSignOut = async () => {
+    await signOutParentGoogle();
+    setStatusToast({
+      variant: 'hint',
+      message: 'Đã đăng xuất Google. Dữ liệu trên máy vẫn được giữ nguyên.',
+    });
+  };
+
+  const handleResolveSwitch = async (choice: 'merge' | 'replace-local' | 'cancel') => {
+    const ok = await resolveAccountSwitch(choice);
+    if (choice === 'cancel') {
+      setStatusToast({ variant: 'hint', message: 'Đã huỷ chuyển tài khoản đồng bộ.' });
+    } else if (ok) {
+      setStatusToast({
+        variant: 'correct',
+        message:
+          choice === 'merge'
+            ? 'Đã gộp dữ liệu và đồng bộ với tài khoản Google mới!'
+            : 'Đã tải dữ liệu của tài khoản Google mới về thiết bị!',
+      });
     }
   };
 
@@ -186,7 +263,7 @@ export function ParentSettingsScreen() {
         <ParentHeader
           activeTab="settings"
           childName={activeProfile?.name ?? null}
-          avatarSrc={activeProfile?.avatar ?? '/img/ui/avatar_kid.png'}
+          avatarSrc={assetUrl(activeProfile?.avatar ?? '/img/ui/avatar_kid.png')}
         />
 
         {statusToast ? (
@@ -286,7 +363,7 @@ export function ParentSettingsScreen() {
                     <li key={profile.id} className={styles.profileRow}>
                       <div className={styles.profileLeft}>
                         <img
-                          src={profile.avatar}
+                          src={assetUrl(profile.avatar)}
                           alt={profile.name}
                           className={styles.profileAvatar}
                         />
@@ -354,14 +431,109 @@ export function ParentSettingsScreen() {
             )}
           </section>
 
-          {/* 3. Backup & Restore */}
+          {/* 3. Cloud Sync (Firebase Google) */}
+          <section className={styles.card} aria-labelledby="s11-cloud-heading">
+            <h2 id="s11-cloud-heading" className={styles.cardTitle}>
+              Đồng bộ đám mây
+            </h2>
+
+            {!cloudConfigured ? (
+              <p className={styles.mutedText}>
+                Chưa bật đồng bộ đám mây (chưa cấu hình Firebase). Tiến độ vẫn được lưu trực tiếp
+                trên thiết bị này.
+              </p>
+            ) : !cloudUser ? (
+              <>
+                <p className={styles.mutedText}>
+                  Phụ huynh có thể đăng nhập Google để đồng bộ tiến độ giữa nhiều máy (không bắt
+                  buộc, không tải ghi âm).
+                </p>
+                <div className={styles.actionRow}>
+                  <button
+                    type="button"
+                    className={styles.googleBtn}
+                    disabled={cloudStatus === 'syncing' || busy}
+                    onClick={() => void handleGoogleSignIn()}
+                  >
+                    <svg className={styles.googleIcon} viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        fill="#4285F4"
+                        d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8Z"
+                      />
+                      <path
+                        fill="#34A853"
+                        d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1C3.3 21.4 7.4 24 12 24Z"
+                      />
+                      <path
+                        fill="#FBBC05"
+                        d="M5.3 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.3C.5 8.2 0 10 0 12s.5 3.8 1.3 5.4l4-3.1Z"
+                      />
+                      <path
+                        fill="#EA4335"
+                        d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.4 0 3.3 2.6 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9Z"
+                      />
+                    </svg>
+                    <span>
+                      {cloudStatus === 'syncing' ? 'Đang đăng nhập...' : 'Đăng nhập bằng Google'}
+                    </span>
+                  </button>
+                </div>
+              </>
+            ) : (
+              <div className={styles.cloudBody}>
+                <div className={styles.cloudAccountBox}>
+                  <div className={styles.cloudAccountMeta}>
+                    <span className={styles.cloudAccountName}>
+                      {cloudUser.displayName || 'Tài khoản phụ huynh'}
+                    </span>
+                    <span className={styles.cloudAccountEmail}>{cloudUser.email ?? cloudUser.uid}</span>
+                  </div>
+                  <span className={styles.cloudStatusPill}>
+                    {cloudStatus === 'syncing'
+                      ? 'Đang đồng bộ...'
+                      : cloudStatus === 'offline'
+                        ? 'Ngoại tuyến'
+                        : 'Đã kết nối'}
+                  </span>
+                </div>
+                <p className={styles.cloudSyncTime}>
+                  Lần đồng bộ cuối: {formatLastSynced(cloudLastSyncedAt)}
+                </p>
+                <div className={styles.actionRow}>
+                  <Button
+                    variant="primary"
+                    size="compact"
+                    disabled={cloudStatus === 'syncing' || busy}
+                    onClick={() => void handleSyncNow()}
+                  >
+                    {cloudStatus === 'syncing' ? 'Đang đồng bộ...' : 'Đồng bộ ngay'}
+                  </Button>
+                  <button
+                    type="button"
+                    className={styles.textBtn}
+                    disabled={cloudStatus === 'syncing' || busy}
+                    onClick={() => void handleSignOut()}
+                  >
+                    Đăng xuất
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {cloudError ? (
+              <p className={styles.cloudErrorBox} role="alert">
+                {cloudError}
+              </p>
+            ) : null}
+          </section>
+
+          {/* 4. Backup & Restore */}
           <section className={styles.card} aria-labelledby="s11-backup-heading">
             <h2 id="s11-backup-heading" className={styles.cardTitle}>
-              Sao lưu &amp; Khôi phục tiến độ
+              Sao lưu JSON
             </h2>
             <p className={styles.mutedText}>
-              Toàn bộ tiến độ, sticker và bản ghi âm được lưu trên thiết bị này. Ba mẹ có thể xuất
-              ra file JSON để lưu dự phòng hoặc khôi phục lại.
+              Xuất hoặc khôi phục tiến độ, sticker và ghi âm trên thiết bị bằng file JSON.
             </p>
             <div className={styles.actionRow}>
               <Button
@@ -391,7 +563,7 @@ export function ParentSettingsScreen() {
             </div>
           </section>
 
-          {/* 4. Danger Zone */}
+          {/* 5. Danger Zone */}
           <section
             className={`${styles.card} ${styles.dangerCard}`}
             aria-labelledby="s11-danger-heading"
@@ -400,8 +572,7 @@ export function ParentSettingsScreen() {
               Xoá dữ liệu trên máy
             </h2>
             <p className={styles.mutedText}>
-              Thao tác này sẽ xoá toàn bộ hồ sơ bé, từ đã học, sticker và bản ghi âm trong trình
-              duyệt. Nên xuất file JSON trước khi xoá.
+              Xoá toàn bộ hồ sơ bé, từ đã học, sticker và bản ghi âm trong trình duyệt này.
             </p>
             <div>
               <button
@@ -416,6 +587,53 @@ export function ParentSettingsScreen() {
           </section>
         </div>
       </div>
+
+      {pendingSwitch ? (
+        <div
+          className={styles.modalBackdrop}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="s11-switch-title"
+        >
+          <div className={styles.confirmModal}>
+            <h2 id="s11-switch-title" className={styles.confirmTitle}>
+              Đổi tài khoản đồng bộ?
+            </h2>
+            <p className={styles.confirmDesc}>
+              Thiết bị đang có dữ liệu học tập từ{' '}
+              <strong>{pendingSwitch.previousEmail ?? 'tài khoản trước'}</strong>. Ba mẹ muốn xử
+              lý thế nào khi chuyển sang{' '}
+              <strong>{pendingSwitch.nextUser.email ?? 'tài khoản mới'}</strong>?
+            </p>
+            <div className={styles.switchActions}>
+              <Button
+                variant="primary"
+                size="compact"
+                disabled={busy}
+                onClick={() => void handleResolveSwitch('merge')}
+              >
+                Gộp dữ liệu vào tài khoản mới
+              </Button>
+              <Button
+                variant="secondary"
+                size="compact"
+                disabled={busy}
+                onClick={() => void handleResolveSwitch('replace-local')}
+              >
+                Chỉ dùng dữ liệu của tài khoản mới
+              </Button>
+              <button
+                type="button"
+                className={styles.textBtn}
+                disabled={busy}
+                onClick={() => void handleResolveSwitch('cancel')}
+              >
+                Huỷ đăng nhập
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
 
       {showDeleteConfirm ? (
         <div
@@ -432,11 +650,26 @@ export function ParentSettingsScreen() {
               Mọi hồ sơ bé, số sao, tiến độ ôn tập SRS, sticker và bản ghi âm trên máy này sẽ bị xoá
               vĩnh viễn và không thể hoàn tác.
             </p>
+            {cloudUser ? (
+              <label className={styles.cloudDeleteCheck}>
+                <input
+                  type="checkbox"
+                  checked={deleteCloudToo}
+                  onChange={(e) => setDeleteCloudToo(e.target.checked)}
+                />
+                <span>
+                  Xoá cả bản sao lưu trên đám mây ({cloudUser.email ?? 'tài khoản Google'})
+                </span>
+              </label>
+            ) : null}
             <div className={styles.confirmActions}>
               <Button
                 variant="secondary"
                 size="compact"
-                onClick={() => setShowDeleteConfirm(false)}
+                onClick={() => {
+                  setShowDeleteConfirm(false);
+                  setDeleteCloudToo(false);
+                }}
               >
                 Huỷ, giữ lại dữ liệu
               </Button>

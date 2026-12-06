@@ -1,5 +1,7 @@
+import { notifyLocalDataChanged } from '../../cloud/syncEvents';
 import { db, type KiddoDatabase } from '../dexie';
 import type { MissionRecord } from '../types';
+import { nowIso } from '../utils';
 
 export function createMissionsRepo(database: KiddoDatabase = db) {
   return {
@@ -15,6 +17,7 @@ export function createMissionsRepo(database: KiddoDatabase = db) {
         missionId,
         doneByChild: existing?.doneByChild ?? false,
         confirmedByParent: existing?.confirmedByParent ?? false,
+        updatedAt: existing?.updatedAt ?? nowIso(),
       };
       await database.missions.put(record);
       return record;
@@ -32,8 +35,10 @@ export function createMissionsRepo(database: KiddoDatabase = db) {
       const updated: MissionRecord = {
         ...existing,
         doneByChild: done,
+        updatedAt: nowIso(),
       };
       await database.missions.put(updated);
+      if (database === db) notifyLocalDataChanged();
       return updated;
     },
 
@@ -49,8 +54,10 @@ export function createMissionsRepo(database: KiddoDatabase = db) {
       const updated: MissionRecord = {
         ...existing,
         confirmedByParent: confirmed,
+        updatedAt: nowIso(),
       };
       await database.missions.put(updated);
+      if (database === db) notifyLocalDataChanged();
       return updated;
     },
 

@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
+import { assetUrl } from '../app/assets';
 import styles from './WordImage.module.css';
 
 export interface WordImageProps {
@@ -20,7 +21,7 @@ export function WordImage({
   fallbackVisual,
   className,
 }: WordImageProps) {
-  const normalizedSrc = src?.trim() ? src : null;
+  const normalizedSrc = src?.trim() ? assetUrl(src) : null;
   const [prevSrc, setPrevSrc] = useState<string | null>(normalizedSrc);
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
 

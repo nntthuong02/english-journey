@@ -1,7 +1,7 @@
 .screen {
   min-height: 100dvh;
   width: 100%;
-  background: url('/img/sea_sky.png') center center / cover no-repeat;
+  background: var(--sea-sky-bg, none) center center / cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
